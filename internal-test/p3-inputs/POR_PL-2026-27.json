@@ -793,7 +793,23 @@
       "home_team": "马里迪莫",
       "away_team": "葡萄牙国民",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T20:15:00.000Z"
+      "kickoff_at": "2026-11-27T20:15:00Z"
+    },
+    {
+      "source_match_id": "5887682",
+      "match_id": "fotmob:5887682",
+      "home_team": "阿罗卡",
+      "away_team": "里奥阿维",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:30:00.000Z"
+    },
+    {
+      "source_match_id": "5887686",
+      "match_id": "fotmob:5887686",
+      "home_team": "莫雷拉人",
+      "away_team": "圣克拉拉",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:30:00.000Z"
     }
   ]
 }

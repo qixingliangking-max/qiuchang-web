@@ -1641,7 +1641,87 @@
       "home_team": "南安普敦",
       "away_team": "米德尔斯堡",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T20:00:00.000Z"
+      "kickoff_at": "2026-11-27T20:00:00Z"
+    },
+    {
+      "source_match_id": "5836959",
+      "match_id": "fotmob:5836959",
+      "home_team": "布莱克本",
+      "away_team": "查尔顿",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T12:30:00.000Z"
+    },
+    {
+      "source_match_id": "5836961",
+      "match_id": "fotmob:5836961",
+      "home_team": "林肯城",
+      "away_team": "狼队",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T12:30:00.000Z"
+    },
+    {
+      "source_match_id": "5836963",
+      "match_id": "fotmob:5836963",
+      "home_team": "普雷斯顿",
+      "away_team": "诺维奇",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T12:30:00.000Z"
+    },
+    {
+      "source_match_id": "5836958",
+      "match_id": "fotmob:5836958",
+      "home_team": "伯明翰",
+      "away_team": "博尔顿",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836960",
+      "match_id": "fotmob:5836960",
+      "home_team": "德比郡",
+      "away_team": "沃特福德",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836962",
+      "match_id": "fotmob:5836962",
+      "home_team": "米尔沃尔",
+      "away_team": "伯恩利",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836964",
+      "match_id": "fotmob:5836964",
+      "home_team": "女王公园巡游者",
+      "away_team": "谢菲尔德联",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836967",
+      "match_id": "fotmob:5836967",
+      "home_team": "西布罗姆维奇",
+      "away_team": "布里斯托尔城",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836968",
+      "match_id": "fotmob:5836968",
+      "home_team": "西汉姆联",
+      "away_team": "斯托克城",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5836969",
+      "match_id": "fotmob:5836969",
+      "home_team": "雷克瑟姆",
+      "away_team": "朴茨茅斯",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:00:00.000Z"
     }
   ]
 }

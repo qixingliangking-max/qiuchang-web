@@ -729,7 +729,39 @@
       "home_team": "云达不莱梅",
       "away_team": "门兴格拉德巴赫",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T19:30:00.000Z"
+      "kickoff_at": "2026-11-27T19:30:00Z"
+    },
+    {
+      "source_match_id": "5881234",
+      "match_id": "fotmob:5881234",
+      "home_team": "科隆",
+      "away_team": "埃尔弗斯堡",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T14:30:00.000Z"
+    },
+    {
+      "source_match_id": "5881236",
+      "match_id": "fotmob:5881236",
+      "home_team": "汉堡",
+      "away_team": "拜仁慕尼黑",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T14:30:00.000Z"
+    },
+    {
+      "source_match_id": "5881238",
+      "match_id": "fotmob:5881238",
+      "home_team": "美因茨",
+      "away_team": "柏林联合",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T14:30:00.000Z"
+    },
+    {
+      "source_match_id": "5881239",
+      "match_id": "fotmob:5881239",
+      "home_team": "帕德博恩",
+      "away_team": "沙尔克04",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T14:30:00.000Z"
     }
   ]
 }

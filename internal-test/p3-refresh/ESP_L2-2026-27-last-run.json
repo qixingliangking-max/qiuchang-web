@@ -1,29 +1,40 @@
 {
   "league_code": "ESP_L2",
   "season": "2026/27",
-  "run_at": "2026-11-28T11:38:37.140Z",
+  "run_at": "2026-11-28T19:11:04.168Z",
   "discovered_fixtures": 462,
-  "discovered_finished": 163,
-  "verified_past_finished": 163,
+  "discovered_finished": 166,
+  "verified_past_finished": 166,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 162,
+  "in_scope_finished": 165,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [
     "5868523"
   ],
   "baseline_finished_matches": 162,
-  "new_finished_matches": 0,
-  "added_source_match_ids": [],
+  "new_finished_matches": 3,
+  "added_source_match_ids": [
+    "5868558",
+    "5868562",
+    "5868565"
+  ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 162,
+  "mapped_finished": 165,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "NO_NEW_FINISHED"
+  "status": "PROMOTED",
+  "gate_status": "PASS",
+  "collection_coverage_pct": 100,
+  "strict_errors": 0,
+  "collection_failures": 0,
+  "quality_tier": "LIMITED",
+  "avg_team_depth_coverage_pct": 59.1,
+  "published_blob_sha": "48f63472403f727e98686575a93e2157a1c80244"
 }

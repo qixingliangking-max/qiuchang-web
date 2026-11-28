@@ -1041,7 +1041,23 @@
       "home_team": "莱万特",
       "away_team": "桑坦德竞技",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T20:00:00.000Z"
+      "kickoff_at": "2026-11-27T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868141",
+      "match_id": "fotmob:5868141",
+      "home_team": "皇家贝蒂斯",
+      "away_team": "巴列卡诺",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "5868147",
+      "match_id": "fotmob:5868147",
+      "home_team": "马拉加",
+      "away_team": "毕尔巴鄂竞技",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:15:00.000Z"
     }
   ]
 }

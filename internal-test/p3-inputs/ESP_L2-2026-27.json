@@ -1297,7 +1297,31 @@
       "home_team": "莱加内斯",
       "away_team": "萨瓦德尔",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T19:30:00.000Z"
+      "kickoff_at": "2026-11-27T19:30:00Z"
+    },
+    {
+      "source_match_id": "5868565",
+      "match_id": "fotmob:5868565",
+      "home_team": "拉斯帕尔马斯",
+      "away_team": "安道尔FC",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "5868558",
+      "match_id": "fotmob:5868558",
+      "home_team": "阿尔瓦塞特",
+      "away_team": "特内里费",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:15:00.000Z"
+    },
+    {
+      "source_match_id": "5868562",
+      "match_id": "fotmob:5868562",
+      "home_team": "埃登斯",
+      "away_team": "赫罗纳",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:15:00.000Z"
     }
   ]
 }

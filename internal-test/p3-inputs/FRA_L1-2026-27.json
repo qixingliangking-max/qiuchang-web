@@ -801,7 +801,15 @@
       "home_team": "布雷斯特",
       "away_team": "巴黎FC",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T19:45:00.000Z"
+      "kickoff_at": "2026-11-27T19:45:00Z"
+    },
+    {
+      "source_match_id": "5803000",
+      "match_id": "fotmob:5803000",
+      "home_team": "昂热",
+      "away_team": "朗斯",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T16:15:00.000Z"
     }
   ]
 }

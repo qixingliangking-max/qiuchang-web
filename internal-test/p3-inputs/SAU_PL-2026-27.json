@@ -873,7 +873,7 @@
       "home_team": "拉斯永恒",
       "away_team": "赛哈特海湾",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T12:15:00.000Z"
+      "kickoff_at": "2026-11-27T12:15:00Z"
     },
     {
       "source_match_id": "1000021476",
@@ -881,7 +881,7 @@
       "home_team": "卡迪西亚",
       "away_team": "费哈",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T14:20:00.000Z"
+      "kickoff_at": "2026-11-27T14:20:00Z"
     },
     {
       "source_match_id": "1000021473",
@@ -889,7 +889,23 @@
       "home_team": "吉达联合",
       "away_team": "新未来城",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T17:30:00.000Z"
+      "kickoff_at": "2026-11-27T17:30:00Z"
+    },
+    {
+      "source_match_id": "1000021472",
+      "match_id": "fotmob:1000021472",
+      "home_team": "哈森姆",
+      "away_team": "利雅得胜利",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T12:15:00.000Z"
+    },
+    {
+      "source_match_id": "1000021470",
+      "match_id": "fotmob:1000021470",
+      "home_team": "达曼协作",
+      "away_team": "利雅得新月",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T14:20:00.000Z"
     }
   ]
 }

@@ -945,7 +945,15 @@
       "home_team": "格罗宁根",
       "away_team": "威廉二世",
       "match_date": "2026-11-27",
-      "kickoff_at": "2026-11-27T19:00:00.000Z"
+      "kickoff_at": "2026-11-27T19:00:00Z"
+    },
+    {
+      "source_match_id": "5781816",
+      "match_id": "fotmob:5781816",
+      "home_team": "SBV精英",
+      "away_team": "特尔斯达",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T15:30:00.000Z"
     }
   ]
 }
