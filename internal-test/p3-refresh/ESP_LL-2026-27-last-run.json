@@ -1,21 +1,20 @@
 {
   "league_code": "ESP_LL",
   "season": "2026/27",
-  "run_at": "2026-11-28T19:11:13.139Z",
+  "run_at": "2026-11-28T20:18:35.046Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 132,
-  "verified_past_finished": 132,
+  "discovered_finished": 133,
+  "verified_past_finished": 133,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 132,
+  "in_scope_finished": 133,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 130,
-  "new_finished_matches": 2,
+  "baseline_finished_matches": 132,
+  "new_finished_matches": 1,
   "added_source_match_ids": [
-    "5868141",
-    "5868147"
+    "5868144"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -23,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 132,
+  "mapped_finished": 133,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -33,5 +32,5 @@
   "collection_failures": 0,
   "quality_tier": "LIMITED",
   "avg_team_depth_coverage_pct": 48.2,
-  "published_blob_sha": "3b7074cf2e2d40c51af6541456c684f53ba05d84"
+  "published_blob_sha": "6a3f2bf518f993737fa6b9e3b439b5e547461da9"
 }
