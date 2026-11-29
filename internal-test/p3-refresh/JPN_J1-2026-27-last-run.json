@@ -1,7 +1,7 @@
 {
   "league_code": "JPN_J1",
   "season": "2026/27",
-  "run_at": "2026-11-29T09:20:37.299Z",
+  "run_at": "2026-11-29T10:30:56.705Z",
   "discovered_fixtures": 380,
   "discovered_finished": 167,
   "verified_past_finished": 167,
@@ -11,13 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 164,
-  "new_finished_matches": 3,
-  "added_source_match_ids": [
-    "5803677",
-    "5803679",
-    "5803681"
-  ],
+  "baseline_finished_matches": 167,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -27,12 +23,5 @@
   "mapped_finished": 167,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 59.5,
-  "published_blob_sha": "5b333a1b04989d4df7b9b7f5af0715d8214daabe"
+  "status": "NO_NEW_FINISHED"
 }

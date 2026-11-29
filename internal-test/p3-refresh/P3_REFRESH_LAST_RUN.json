@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T09:21:07.130Z",
+  "run_at": "2026-11-29T10:31:33.790Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 27,
   "promoted_leagues": 1,
@@ -205,15 +205,15 @@
     {
       "league_code": "JPN_J1",
       "season": "2026/27",
-      "status": "PROMOTED",
+      "status": "NO_NEW_FINISHED",
       "discovered_finished": 167,
-      "baseline_finished_matches": 164,
-      "new_finished_matches": 3,
-      "gate_status": "PASS",
-      "collection_coverage_pct": 100,
+      "baseline_finished_matches": 167,
+      "new_finished_matches": 0,
+      "gate_status": null,
+      "collection_coverage_pct": null,
       "unmapped_count": 0,
-      "strict_errors": 0,
-      "collection_failures": 0,
+      "strict_errors": null,
+      "collection_failures": null,
       "exit_code": 0
     },
     {
@@ -233,15 +233,15 @@
     {
       "league_code": "KOR_K1",
       "season": "2026",
-      "status": "NO_NEW_FINISHED",
-      "discovered_finished": 221,
+      "status": "PROMOTED",
+      "discovered_finished": 222,
       "baseline_finished_matches": 221,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 1,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {

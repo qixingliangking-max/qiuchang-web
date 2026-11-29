@@ -12,12 +12,12 @@
       "quality_tier": "PILOT_FULL",
       "teams": 12,
       "published_path": "internal-test/p3-data/KOR_K1-2026.json",
-      "blob_sha": "b2cf30e03feecea2637655cf1ad1ee89133f0c27",
+      "blob_sha": "265f00fb5946abc2c72219110a6c49ad59e10058",
       "gate_status": "PASS",
       "avg_team_depth_coverage_pct": 93.9,
       "gate_report": "internal-test/p3-candidates/KOR_K1-2026-gate.json",
-      "last_incremental_refresh_at": "2026-11-29T07:17:52.410Z",
-      "finished_matches": 221,
+      "last_incremental_refresh_at": "2026-11-29T10:31:00.613Z",
+      "finished_matches": 222,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL"
     },
     {
