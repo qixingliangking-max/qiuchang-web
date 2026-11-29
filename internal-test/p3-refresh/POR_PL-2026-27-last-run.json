@@ -1,7 +1,7 @@
 {
   "league_code": "POR_PL",
   "season": "2026/27",
-  "run_at": "2026-11-29T01:26:59.713Z",
+  "run_at": "2026-11-29T02:19:24.287Z",
   "discovered_fixtures": 306,
   "discovered_finished": 103,
   "verified_past_finished": 103,
@@ -11,11 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 102,
-  "new_finished_matches": 1,
-  "added_source_match_ids": [
-    "5887689"
-  ],
+  "baseline_finished_matches": 103,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -25,12 +23,5 @@
   "mapped_finished": 103,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 19.7,
-  "published_blob_sha": "4747b63c4df65d9d0526d846cfb265506e8a60f3"
+  "status": "NO_NEW_FINISHED"
 }
