@@ -4541,7 +4541,7 @@ function jcRenderAiPanel(m,pools,model,analysis){
     '</section>'+
     '<section class="jc-ai-placeholder jc-ai-page jc-ai-article-page'+(reportPublished?'':' jc-ai-article-pending')+'">'+
       '<div class="jc-ai-article-head">'+
-        '<h2>'+qcEscape(m.home_team_name || '主队')+' vs '+qcEscape(m.away_team_name || '客队')+'｜赛前分析报告</h2>'+
+        '<h2>'+qcEscape(m.home_team_name || '主队')+' vs '+qcEscape(m.away_team_name || '客队')+'｜'+(reportPublished && String(analysis.analysis_version||'').endsWith('-POSTKICK-NOTE')?'赛前判断补充说明（开赛后整理）':'赛前分析报告')+'</h2>'+
       '</div>'+
       analysisHtml+
     '</section>'+
