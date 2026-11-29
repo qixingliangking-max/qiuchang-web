@@ -1,7 +1,7 @@
 {
   "league_code": "FRA_L1",
   "season": "2026/27",
-  "run_at": "2026-11-29T22:14:07.360Z",
+  "run_at": "2026-11-29T23:56:12.700Z",
   "discovered_fixtures": 306,
   "discovered_finished": 108,
   "verified_past_finished": 108,
@@ -11,11 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 107,
-  "new_finished_matches": 1,
-  "added_source_match_ids": [
-    "5803005"
-  ],
+  "baseline_finished_matches": 108,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -25,12 +23,5 @@
   "mapped_finished": 108,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 34.3,
-  "published_blob_sha": "fbd3fe56dd04b525c2f36188ffde17375ebffaf5"
+  "status": "NO_NEW_FINISHED"
 }

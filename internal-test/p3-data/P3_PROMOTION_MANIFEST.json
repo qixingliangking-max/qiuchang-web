@@ -219,14 +219,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/POR_PL-2026-27.json",
-      "blob_sha": "98c9728664de6403ff138ba1cc0aeea14015f022",
+      "blob_sha": "4e50a3e27031d6f86d40b10cae144e906b4ef124",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "avg_team_depth_coverage_pct": 19.7,
       "gate_report": "internal-test/p3-candidates/POR_PL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-11-29T20:43:09.706Z",
-      "finished_matches": 104
+      "last_incremental_refresh_at": "2026-11-29T23:56:35.767Z",
+      "finished_matches": 105
     },
     {
       "league_code": "ESP_LL",
@@ -339,12 +339,12 @@
       "quality_tier": "PILOT_FULL",
       "teams": 20,
       "published_path": "internal-test/p3-data/BRA_SA-2026.json",
-      "blob_sha": "65118bfab18c79e4e76e95a34c73c545ca89f23c",
+      "blob_sha": "57d1fcd39c3c86daeb7617aa31065a4997aa9ea9",
       "gate_status": "PASS",
       "avg_team_depth_coverage_pct": 90,
       "gate_report": "internal-test/p3-candidates/BRA_SA-2026-gate.json",
-      "last_incremental_refresh_at": "2026-11-29T22:13:24.673Z",
-      "finished_matches": 366,
+      "last_incremental_refresh_at": "2026-11-29T23:55:39.337Z",
+      "finished_matches": 369,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "model_read_rule": "P3_VALID + PILOT_FULL; standard P3 reading is allowed within the promoted static snapshot."
     },

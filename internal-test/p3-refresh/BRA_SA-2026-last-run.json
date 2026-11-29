@@ -1,21 +1,22 @@
 {
   "league_code": "BRA_SA",
   "season": "2026",
-  "run_at": "2026-11-29T22:13:24.673Z",
+  "run_at": "2026-11-29T23:55:39.337Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 366,
-  "verified_past_finished": 366,
+  "discovered_finished": 369,
+  "verified_past_finished": 369,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 366,
+  "in_scope_finished": 369,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 364,
-  "new_finished_matches": 2,
+  "baseline_finished_matches": 366,
+  "new_finished_matches": 3,
   "added_source_match_ids": [
-    "5103731",
-    "5103732"
+    "5103727",
+    "5103728",
+    "5103730"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -23,7 +24,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 366,
+  "mapped_finished": 369,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -33,5 +34,5 @@
   "collection_failures": 0,
   "quality_tier": "PILOT_FULL",
   "avg_team_depth_coverage_pct": 90,
-  "published_blob_sha": "65118bfab18c79e4e76e95a34c73c545ca89f23c"
+  "published_blob_sha": "57d1fcd39c3c86daeb7617aa31065a4997aa9ea9"
 }
