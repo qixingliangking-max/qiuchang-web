@@ -1,20 +1,20 @@
 {
   "league_code": "FRA_L1",
   "season": "2026/27",
-  "run_at": "2026-11-29T18:00:32.822Z",
+  "run_at": "2026-11-29T18:52:31.824Z",
   "discovered_fixtures": 306,
-  "discovered_finished": 106,
-  "verified_past_finished": 106,
+  "discovered_finished": 107,
+  "verified_past_finished": 107,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 106,
+  "in_scope_finished": 107,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 105,
+  "baseline_finished_matches": 106,
   "new_finished_matches": 1,
   "added_source_match_ids": [
-    "5803001"
+    "5803008"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -22,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 106,
+  "mapped_finished": 107,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -31,6 +31,6 @@
   "strict_errors": 0,
   "collection_failures": 0,
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 35.4,
-  "published_blob_sha": "3d9bbb1f67b80be68238e6ea7ef6b115e1075ac2"
+  "avg_team_depth_coverage_pct": 34.3,
+  "published_blob_sha": "948de665393d0d4d5338b245ba512e43bf8931d6"
 }
