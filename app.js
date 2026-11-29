@@ -4593,6 +4593,22 @@ function jcDetailCacheFresh(entry,maxAge=60000){
   return Boolean(entry && entry.savedAt && Date.now()-entry.savedAt<maxAge);
 }
 
+// Data reads only. Auth entitlement checks are unchanged; a timed-out
+// protected read is an error, not an empty/unlocked forecast.
+async function qcDetailRead(query,ms=5500){
+  const controller=new AbortController();
+  try{
+    const work=typeof query?.abortSignal==='function'
+      ? query.abortSignal(controller.signal) : query;
+    const result=await qcAuthDeadline(work,ms);
+    if(result.timeout){
+      controller.abort();
+      return {data:null,error:new Error('detail_read_timeout')};
+    }
+    return result.value||{data:null,error:new Error('detail_read_unavailable')};
+  }catch(error){return {data:null,error};}
+}
+
 function jcDetailSnapshotBundle(record){
   if(!record?.payload) return null;
   const payload=record.payload||{};
@@ -4612,19 +4628,22 @@ async function jcFetchDetailPredictionSnapshot(id,access){
     return jcDetailPredictionSnapshotCache.get(key);
   }
 
-  const {data,error}=await window.qcSupabase
+  const {data,error}=await qcDetailRead(window.qcSupabase
     .from('jc_detail_prediction_snapshots')
     .select('jc_match_id,payload,generated_at')
     .eq('jc_match_id',id)
-    .maybeSingle();
+    .maybeSingle());
 
   if(error){
-    console.warn('读取详情锁板快照失败，回退常规读取',error);
-    return null;
+    console.warn('读取详情锁板快照失败，可重试',error);
+    return {readFailed:true};
   }
 
   const bundle=jcDetailSnapshotBundle(data);
-  if(bundle) jcDetailPredictionSnapshotCache.set(key,bundle);
+  // Partial model-only snapshots may acquire a report later. Do not freeze
+  // those in the browser; only a complete approved report is cached.
+  if(bundle?.model && bundle.analysis?.status==='ready')
+    jcDetailPredictionSnapshotCache.set(key,bundle);
   return bundle;
 }
 
@@ -4638,10 +4657,10 @@ function jcPoolsFromCodes(codes){
 
 async function jcFetchDetailLatestSnapshots(id){
   if(!window.qcSupabase) return [];
-  const {data,error}=await window.qcSupabase
+  const {data,error}=await qcDetailRead(window.qcSupabase
     .from('jc_prekick_latest_market_snapshots')
     .select('jc_match_id,pool_code,goal_line,outcomes,captured_at,official_update_time')
-    .eq('jc_match_id',id);
+    .eq('jc_match_id',id));
   if(error){
     console.warn('读取详情最新赔率摘要失败',error);
     return [];
@@ -4657,13 +4676,13 @@ async function jcFetchDetailOddsHistory(id,kickoffAt){
   if(!window.qcSupabase) return [];
   const kickoffMs=new Date(kickoffAt||'').getTime();
   if(!Number.isFinite(kickoffMs)) return jcFetchDetailLatestSnapshots(id);
-  const {data,error}=await window.qcSupabase
+  const {data,error}=await qcDetailRead(window.qcSupabase
     .from('jc_market_snapshots')
     .select('jc_match_id,pool_code,goal_line,outcomes,captured_at,official_update_time')
     .eq('jc_match_id',id)
     .lte('captured_at',new Date(kickoffMs).toISOString())
     .order('captured_at',{ascending:false})
-    .limit(500);
+    .limit(500));
   if(error){
     console.warn('读取赛前赔率变化历史失败，保留最新赔率摘要',error);
     return jcFetchDetailLatestSnapshots(id);
@@ -4724,21 +4743,23 @@ async function jcFetchDetailFastData(id,access,force=false){
       .limit(1)
     : Promise.resolve({data:[],error:null});
 
-  const promise=Promise.all([latestPromise,modelPromise,aiPromise]).then(([latestResult,modelResult,aiResult])=>{
+  const promise=Promise.all([qcDetailRead(latestPromise),qcDetailRead(modelPromise),qcDetailRead(aiPromise)]).then(([latestResult,modelResult,aiResult])=>{
     if(latestResult.error) console.warn('读取详情最新赔率摘要失败',latestResult.error);
     if(modelResult.error) console.warn('读取详情模型失败',modelResult.error);
     if(aiResult.error) console.warn('读取详情AI分析失败',aiResult.error);
     const data={
       latestSnapshots:latestResult.data||[],
       model:(modelResult.data||[])[0]||null,
-      analysis:(aiResult.data||[])[0]||null
+      analysis:(aiResult.data||[])[0]||null,
+      readFailed:Boolean(modelResult.error || aiResult.error || latestResult.error)
     };
-    jcDetailFastDataCache.set(key,{data,savedAt:Date.now()});
+    if(data.readFailed) jcDetailFastDataCache.delete(key);
+    else jcDetailFastDataCache.set(key,{data,savedAt:Date.now()});
     return data;
   }).catch(error=>{
     jcDetailFastDataCache.delete(key);
     console.warn('读取详情快速数据失败',error);
-    return {latestSnapshots:[],model:null,analysis:null};
+    return {latestSnapshots:[],model:null,analysis:null,readFailed:true};
   });
 
   jcDetailFastDataCache.set(key,{promise,savedAt:Date.now()});
@@ -4920,11 +4941,11 @@ async function setupJcMatchDetail(options={}){
   let m=jcDetailMatchCache.get(String(id))||null;
   let error=null;
   if(!m){
-    const matchResult=await window.qcSupabase
+    const matchResult=await qcDetailRead(window.qcSupabase
       .from('jc_matches')
       .select('id,match_num,business_date,league_name,league_short_name,home_team_name,away_team_name,match_date,match_time,kickoff_at,match_status,raw')
       .eq('id',id)
-      .single();
+      .single());
     if(loadSeq!==jcDetailLoadSeq) return;
     m=matchResult.data||null;
     error=matchResult.error||null;
@@ -4932,7 +4953,8 @@ async function setupJcMatchDetail(options={}){
   }
 
   if(error || !m){
-    root.innerHTML='<div class="profile-card">这场比赛暂时无法读取。</div>';
+    root.innerHTML='<div class="profile-card" role="status">这场比赛暂时无法读取。 <button type="button" class="btn btn-outline" data-qc-detail-retry>重试</button></div>';
+    root.querySelector('[data-qc-detail-retry]')?.addEventListener('click',()=>setupJcMatchDetail({id,switching:true}));
     return;
   }
 
@@ -5012,6 +5034,7 @@ async function setupJcMatchDetail(options={}){
   let access={loggedIn:false,isPro:false};
   let canViewPremium=false;
   let detailAccessReady=false;
+  let detailReadFailed=false;
   let snapshotRowsFast=null;
   let pools=null;
   let model=null;
@@ -5062,11 +5085,11 @@ async function setupJcMatchDetail(options={}){
     if(jcDetailCacheFresh(cached,120000)) return cached.data;
     if(cached?.promise) return cached.promise;
 
-    const promise=window.qcSupabase.from('jc_match_details')
+    const promise=qcDetailRead(window.qcSupabase.from('jc_match_details')
       .select('detail_type,payload,source_endpoint,fetched_at')
-      .eq('jc_match_id',id)
+      .eq('jc_match_id',id))
       .then(({data,error})=>{
-        if(error) console.warn('读取竞彩详情数据失败',error);
+        if(error) throw error;
         const rows=data||[];
         jcDetailFactsCache.set(key,{data:rows,savedAt:Date.now()});
         return rows;
@@ -5074,7 +5097,7 @@ async function setupJcMatchDetail(options={}){
       .catch(error=>{
         jcDetailFactsCache.delete(key);
         console.warn('读取竞彩详情数据失败',error);
-        return [];
+        return null;
       });
     jcDetailFactsCache.set(key,{promise,savedAt:Date.now()});
     return promise;
@@ -5116,7 +5139,15 @@ async function setupJcMatchDetail(options={}){
     detailRows=detailRows || await ensureDetailRows();
     if(loadSeq!==jcDetailLoadSeq || currentTabToken!==detailTabToken ||
        activeDetailTab!=='facts') return;
-    sportteryDetails=sportteryDetails || jcSportteryDetailsMap(detailRows||[]);
+    if(!detailRows){
+      const content=$('#jcFactsContent',panel);
+      if(content){
+        content.innerHTML='<div class="profile-card" role="status">赛况资料暂时无法读取。 <button type="button" class="btn btn-outline" data-qc-facts-retry>重试</button></div>';
+        content.querySelector('[data-qc-facts-retry]')?.addEventListener('click',()=>renderMainTab('facts'));
+      }
+      return;
+    }
+    sportteryDetails=sportteryDetails || jcSportteryDetailsMap(detailRows);
     // Respect the subtab selected while the request was in flight.
     renderFactsTab(activeFactsTab);
   }
@@ -5145,6 +5176,11 @@ async function setupJcMatchDetail(options={}){
     if(tab==='ai'){
       if(!detailAccessReady){
         panel.innerHTML='<div class="jc-match-loading-shell compact" role="status" aria-live="polite">正在验证访问权限并读取固定报告…</div>';
+        return;
+      }
+      if(canViewPremium && detailReadFailed){
+        panel.innerHTML='<div class="profile-card" role="status">预测快照暂时无法读取。 <button type="button" class="btn btn-outline" data-qc-detail-retry>重试</button></div>';
+        panel.querySelector('[data-qc-detail-retry]')?.addEventListener('click',()=>setupJcMatchDetail({id,switching:true}));
         return;
       }
       panel.innerHTML=canViewPremium
@@ -5179,9 +5215,8 @@ async function setupJcMatchDetail(options={}){
     if(sidebar) sidebar.outerHTML=detailNavFor(rows);
     jcSyncDetailNavToCurrent(root);
     jcBindDetailMatchSwitches(root);
-    jcPrefetchDetailNeighbors(rows,m.id);
   }).catch(error=>console.warn('同日列表后台读取失败',error));
-  if(sameDay.length>1) jcPrefetchDetailNeighbors(sameDay,m.id);
+  // A clicked fixture is fetched on demand; no duplicate neighbor prefetch.
 
   // The navigation cache is only a first frame. Refresh the authoritative
   // public score/status after paint so a just-finished FT can never remain stale.
@@ -5225,7 +5260,9 @@ async function setupJcMatchDetail(options={}){
   const lockedSnapshot=await verifiedDetail.detailSnapshotPromise;
   if(loadSeq!==jcDetailLoadSeq) return;
 
-  if(canViewPremium && lockedSnapshot){
+  if(canViewPremium && lockedSnapshot?.readFailed){
+    detailReadFailed=true;
+  }else if(canViewPremium && lockedSnapshot){
     model=lockedSnapshot.model;
     aiAnalysis=lockedSnapshot.analysis;
     snapshotDetails=lockedSnapshot.details||[];
@@ -5234,6 +5271,7 @@ async function setupJcMatchDetail(options={}){
     // Existing authorized fallback; same FINAL and AI source, no new model.
     const fastData=await jcFetchDetailFastData(id,access);
     if(loadSeq!==jcDetailLoadSeq) return;
+    detailReadFailed=Boolean(fastData.readFailed);
     snapshotRowsFast=fastData.latestSnapshots||[];
     pools=jcLatestPools(snapshotRowsFast);
     model=fastData.model||null;
@@ -5247,8 +5285,8 @@ async function setupJcMatchDetail(options={}){
     renderMainTab('ai').catch(error=>console.warn('报告显示失败',error));
   }
 
-  // Immutable authorized neighboring snapshots remain memory-only.
-  setTimeout(()=>jcPrefetchDetailPredictionSnapshots(sameDay,m.id,access),120);
+  // Read a protected neighbor only on actual navigation. Avoid a burst
+  // of speculative requests immediately after the selected report paints.
 
   // Live score refresh is never allowed to hold up AI rendering.
   if(jcShouldFetchLive(m)){
