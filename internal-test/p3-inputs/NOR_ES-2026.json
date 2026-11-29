@@ -1737,7 +1737,7 @@
       "home_team": "博德闪耀",
       "away_team": "奥斯陆KFUM",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T15:00:00.000Z"
+      "kickoff_at": "2026-11-28T15:00:00Z"
     },
     {
       "source_match_id": "5105059",
@@ -1745,7 +1745,39 @@
       "home_team": "罗森博格",
       "away_team": "莫尔德",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T17:00:00.000Z"
+      "kickoff_at": "2026-11-28T17:00:00Z"
+    },
+    {
+      "source_match_id": "5105061",
+      "match_id": "fotmob:5105061",
+      "home_team": "腓特烈斯塔",
+      "away_team": "奥勒松",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T13:30:00.000Z"
+    },
+    {
+      "source_match_id": "5105060",
+      "match_id": "fotmob:5105060",
+      "home_team": "布兰",
+      "away_team": "克里斯蒂安松",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "source_match_id": "5105062",
+      "match_id": "fotmob:5105062",
+      "home_team": "桑德菲杰",
+      "away_team": "特罗姆瑟",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "source_match_id": "5105063",
+      "match_id": "fotmob:5105063",
+      "home_team": "斯达",
+      "away_team": "萨普斯堡",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T16:00:00.000Z"
     }
   ]
 }

@@ -1305,7 +1305,7 @@
       "home_team": "拉斯帕尔马斯",
       "away_team": "安道尔FC",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T13:00:00.000Z"
+      "kickoff_at": "2026-11-28T13:00:00Z"
     },
     {
       "source_match_id": "5868558",
@@ -1313,7 +1313,7 @@
       "home_team": "阿尔瓦塞特",
       "away_team": "特内里费",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T15:15:00.000Z"
+      "kickoff_at": "2026-11-28T15:15:00Z"
     },
     {
       "source_match_id": "5868562",
@@ -1321,7 +1321,7 @@
       "home_team": "埃登斯",
       "away_team": "赫罗纳",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T15:15:00.000Z"
+      "kickoff_at": "2026-11-28T15:15:00Z"
     },
     {
       "source_match_id": "5868561",
@@ -1329,7 +1329,7 @@
       "home_team": "埃瓦尔",
       "away_team": "布尔戈斯",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T17:30:00.000Z"
+      "kickoff_at": "2026-11-28T17:30:00Z"
     },
     {
       "source_match_id": "5868568",
@@ -1337,7 +1337,23 @@
       "home_team": "巴拉多利德",
       "away_team": "皇家社会B",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T20:00:00.000Z"
+      "kickoff_at": "2026-11-28T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868563",
+      "match_id": "fotmob:5868563",
+      "home_team": "格拉纳达",
+      "away_team": "休达",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "5868566",
+      "match_id": "fotmob:5868566",
+      "home_team": "马略卡",
+      "away_team": "卡斯特利翁",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T15:15:00.000Z"
     }
   ]
 }

@@ -737,7 +737,7 @@
       "home_team": "科隆",
       "away_team": "埃尔弗斯堡",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T14:30:00.000Z"
+      "kickoff_at": "2026-11-28T14:30:00Z"
     },
     {
       "source_match_id": "5881236",
@@ -745,7 +745,7 @@
       "home_team": "汉堡",
       "away_team": "拜仁慕尼黑",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T14:30:00.000Z"
+      "kickoff_at": "2026-11-28T14:30:00Z"
     },
     {
       "source_match_id": "5881238",
@@ -753,7 +753,7 @@
       "home_team": "美因茨",
       "away_team": "柏林联合",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T14:30:00.000Z"
+      "kickoff_at": "2026-11-28T14:30:00Z"
     },
     {
       "source_match_id": "5881239",
@@ -761,7 +761,7 @@
       "home_team": "帕德博恩",
       "away_team": "沙尔克04",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T14:30:00.000Z"
+      "kickoff_at": "2026-11-28T14:30:00Z"
     },
     {
       "source_match_id": "5881240",
@@ -769,7 +769,15 @@
       "home_team": "斯图加特",
       "away_team": "法兰克福",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T17:30:00.000Z"
+      "kickoff_at": "2026-11-28T17:30:00Z"
+    },
+    {
+      "source_match_id": "5881235",
+      "match_id": "fotmob:5881235",
+      "home_team": "弗赖堡",
+      "away_team": "莱比锡",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T14:30:00.000Z"
     }
   ]
 }
