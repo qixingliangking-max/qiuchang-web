@@ -1265,7 +1265,7 @@
       "home_team": "京都不死鸟",
       "away_team": "大阪樱花",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T05:00:00.000Z"
+      "kickoff_at": "2026-11-28T05:00:00Z"
     },
     {
       "source_match_id": "5803682",
@@ -1273,7 +1273,7 @@
       "home_team": "清水心跳",
       "away_team": "浦和红钻",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T05:00:00.000Z"
+      "kickoff_at": "2026-11-28T05:00:00Z"
     },
     {
       "source_match_id": "5803675",
@@ -1281,7 +1281,7 @@
       "home_team": "鹿岛鹿角",
       "away_team": "冈山绿雉",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T06:00:00.000Z"
+      "kickoff_at": "2026-11-28T06:00:00Z"
     },
     {
       "source_match_id": "5803683",
@@ -1289,7 +1289,7 @@
       "home_team": "神户胜利船",
       "away_team": "千叶市原",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T06:00:00.000Z"
+      "kickoff_at": "2026-11-28T06:00:00Z"
     },
     {
       "source_match_id": "5803676",
@@ -1297,7 +1297,23 @@
       "home_team": "柏太阳神",
       "away_team": "广岛三箭",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T07:00:00.000Z"
+      "kickoff_at": "2026-11-28T07:00:00Z"
+    },
+    {
+      "source_match_id": "5803680",
+      "match_id": "fotmob:5803680",
+      "home_team": "水户蜀葵",
+      "away_team": "长崎成功丸",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T05:00:00.000Z"
+    },
+    {
+      "source_match_id": "5803684",
+      "match_id": "fotmob:5803684",
+      "home_team": "横滨水手",
+      "away_team": "FC东京",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T05:00:00.000Z"
     }
   ]
 }
