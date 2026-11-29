@@ -4169,7 +4169,7 @@
       "home_team": "哥伦布机员",
       "away_team": "迈阿密国际",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T01:00:00.000Z"
+      "kickoff_at": "2026-11-28T01:00:00Z"
     },
     {
       "source_match_id": "6665016",
@@ -4177,7 +4177,7 @@
       "home_team": "皇家盐湖城",
       "away_team": "温哥华白帽",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T03:30:00.000Z"
+      "kickoff_at": "2026-11-28T03:30:00Z"
     },
     {
       "source_match_id": "6580841",
@@ -4185,7 +4185,7 @@
       "home_team": "夏洛特FC",
       "away_team": "芝加哥火焰",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T17:30:00.000Z"
+      "kickoff_at": "2026-11-28T17:30:00Z"
     },
     {
       "source_match_id": "6580843",
@@ -4193,7 +4193,15 @@
       "home_team": "休斯敦迪纳摩",
       "away_team": "圣何塞地震",
       "match_date": "2026-11-28",
-      "kickoff_at": "2026-11-28T19:30:00.000Z"
+      "kickoff_at": "2026-11-28T19:30:00Z"
+    },
+    {
+      "source_match_id": "6580845",
+      "match_id": "fotmob:6580845",
+      "home_team": "费城联合",
+      "away_team": "新英格兰革命",
+      "match_date": "2026-11-28",
+      "kickoff_at": "2026-11-28T21:30:00Z"
     }
   ]
 }

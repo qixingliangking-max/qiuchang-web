@@ -26,12 +26,12 @@
       "quality_tier": "PILOT_FULL",
       "teams": 30,
       "published_path": "internal-test/p3-data/USA_MLS-2026.json",
-      "blob_sha": "8642a6aa45a77fb66495a619619f69ad7f469607",
+      "blob_sha": "90d0db878fbbecc39d12fa2e7471cc8519596eba",
       "gate_status": "PASS",
       "avg_team_depth_coverage_pct": 87.6,
       "gate_report": "internal-test/p3-candidates/USA_MLS-2026-gate.json",
-      "last_incremental_refresh_at": "2026-11-28T22:14:34.199Z",
-      "finished_matches": 524,
+      "last_incremental_refresh_at": "2026-11-29T01:27:16.115Z",
+      "finished_matches": 525,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL"
     },
     {
@@ -219,14 +219,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/POR_PL-2026-27.json",
-      "blob_sha": "4c9d16437ca76dc194ce7d4a0ed21f0a7d405e84",
+      "blob_sha": "4747b63c4df65d9d0526d846cfb265506e8a60f3",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 18.7,
+      "avg_team_depth_coverage_pct": 19.7,
       "gate_report": "internal-test/p3-candidates/POR_PL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-11-28T20:19:17.702Z",
-      "finished_matches": 102
+      "last_incremental_refresh_at": "2026-11-29T01:26:59.713Z",
+      "finished_matches": 103
     },
     {
       "league_code": "ESP_LL",
