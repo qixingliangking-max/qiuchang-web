@@ -1345,7 +1345,7 @@
       "home_team": "格拉纳达",
       "away_team": "休达",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T13:00:00.000Z"
+      "kickoff_at": "2026-11-29T13:00:00Z"
     },
     {
       "source_match_id": "5868566",
@@ -1353,7 +1353,7 @@
       "home_team": "马略卡",
       "away_team": "卡斯特利翁",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T15:15:00.000Z"
+      "kickoff_at": "2026-11-29T15:15:00Z"
     },
     {
       "source_match_id": "5868560",
@@ -1361,7 +1361,7 @@
       "home_team": "加的斯",
       "away_team": "科尔多瓦",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T17:30:00.000Z"
+      "kickoff_at": "2026-11-29T17:30:00Z"
     },
     {
       "source_match_id": "5868559",
@@ -1369,7 +1369,15 @@
       "home_team": "阿尔梅里亚",
       "away_team": "希洪竞技",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T20:00:00.000Z"
+      "kickoff_at": "2026-11-29T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868567",
+      "match_id": "fotmob:5868567",
+      "home_team": "奥维耶多",
+      "away_team": "塞尔塔B",
+      "match_date": "2026-11-30",
+      "kickoff_at": "2026-11-30T19:30:00.000Z"
     }
   ]
 }

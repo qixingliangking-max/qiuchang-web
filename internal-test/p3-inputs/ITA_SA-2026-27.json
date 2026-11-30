@@ -1001,7 +1001,7 @@
       "home_team": "乌迪内斯",
       "away_team": "佛罗伦萨",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T11:30:00.000Z"
+      "kickoff_at": "2026-11-29T11:30:00Z"
     },
     {
       "source_match_id": "5749766",
@@ -1009,7 +1009,7 @@
       "home_team": "萨索洛",
       "away_team": "那不勒斯",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T14:00:00.000Z"
+      "kickoff_at": "2026-11-29T14:00:00Z"
     },
     {
       "source_match_id": "5749760",
@@ -1017,7 +1017,7 @@
       "home_team": "罗马",
       "away_team": "蒙扎",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T17:00:00.000Z"
+      "kickoff_at": "2026-11-29T17:00:00Z"
     },
     {
       "source_match_id": "5749762",
@@ -1025,7 +1025,23 @@
       "home_team": "科莫",
       "away_team": "尤文图斯",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T19:45:00.000Z"
+      "kickoff_at": "2026-11-29T19:45:00Z"
+    },
+    {
+      "source_match_id": "5749765",
+      "match_id": "fotmob:5749765",
+      "home_team": "莱切",
+      "away_team": "亚特兰大",
+      "match_date": "2026-11-30",
+      "kickoff_at": "2026-11-30T17:30:00.000Z"
+    },
+    {
+      "source_match_id": "5749761",
+      "match_id": "fotmob:5749761",
+      "home_team": "卡利亚里",
+      "away_team": "AC米兰",
+      "match_date": "2026-11-30",
+      "kickoff_at": "2026-11-30T19:45:00.000Z"
     }
   ]
 }

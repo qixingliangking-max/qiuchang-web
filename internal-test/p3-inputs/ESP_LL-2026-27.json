@@ -1081,7 +1081,7 @@
       "home_team": "瓦伦西亚",
       "away_team": "奥萨苏纳",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T13:00:00.000Z"
+      "kickoff_at": "2026-11-29T13:00:00Z"
     },
     {
       "source_match_id": "5868143",
@@ -1089,7 +1089,7 @@
       "home_team": "拉科鲁尼亚",
       "away_team": "巴塞罗那",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T15:15:00.000Z"
+      "kickoff_at": "2026-11-29T15:15:00Z"
     },
     {
       "source_match_id": "5868142",
@@ -1097,7 +1097,7 @@
       "home_team": "塞尔塔",
       "away_team": "比利亚雷亚尔",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T17:30:00.000Z"
+      "kickoff_at": "2026-11-29T17:30:00Z"
     },
     {
       "source_match_id": "5868149",
@@ -1105,7 +1105,15 @@
       "home_team": "皇家社会",
       "away_team": "塞维利亚",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T20:00:00.000Z"
+      "kickoff_at": "2026-11-29T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868145",
+      "match_id": "fotmob:5868145",
+      "home_team": "西班牙人",
+      "away_team": "赫塔费",
+      "match_date": "2026-11-30",
+      "kickoff_at": "2026-11-30T20:00:00.000Z"
     }
   ]
 }
