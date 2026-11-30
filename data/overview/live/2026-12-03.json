@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "business_date": "2026-12-03",
+  "match_count": 4,
+  "rows": [
+    {
+      "id": "958aab3a-b74e-451d-9c24-86453e0a1397",
+      "match_num": "周四001",
+      "business_date": "2026-12-03",
+      "league_name": "亚冠乙",
+      "league_short_name": "亚冠乙",
+      "home_team_name": "阿德莱德联",
+      "away_team_name": "巴吞联",
+      "match_date": "2026-12-03",
+      "match_time": "18:00:00",
+      "kickoff_at": "2026-12-03T10:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-5321.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-8519.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f25b17a9-ed82-4e4d-bb82-80a2f832d4fd",
+      "match_num": "周四002",
+      "business_date": "2026-12-03",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "托特纳姆热刺",
+      "away_team_name": "富勒姆",
+      "match_date": "2026-12-04",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-03T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-367.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9879.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b30feb7c-3e78-4091-a994-baa238c354cf",
+      "match_num": "周四003",
+      "business_date": "2026-12-03",
+      "league_name": "意大利杯",
+      "league_short_name": "意大利杯",
+      "home_team_name": "尤文图斯",
+      "away_team_name": "萨索洛",
+      "match_date": "2026-12-04",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-03T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9885.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-7943.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "a09bca76-3ab1-4051-aa4a-09b8c75a18fa",
+      "match_num": "周四004",
+      "business_date": "2026-12-03",
+      "league_name": "荷兰杯",
+      "league_short_name": "荷兰杯",
+      "home_team_name": "阿贾克斯",
+      "away_team_name": "登博思",
+      "match_date": "2026-12-04",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-03T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8593.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-271.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
