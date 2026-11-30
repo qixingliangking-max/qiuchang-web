@@ -2913,7 +2913,7 @@
       "home_team": "博塔弗戈",
       "away_team": "巴伊亚",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T00:00:00.000Z"
+      "kickoff_at": "2026-11-29T00:00:00Z"
     },
     {
       "source_match_id": "5103731",
@@ -2921,7 +2921,7 @@
       "home_team": "科里蒂巴",
       "away_team": "弗拉门戈",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T19:00:00.000Z"
+      "kickoff_at": "2026-11-29T19:00:00Z"
     },
     {
       "source_match_id": "5103732",
@@ -2929,7 +2929,7 @@
       "home_team": "维多利亚",
       "away_team": "桑托斯",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T19:00:00.000Z"
+      "kickoff_at": "2026-11-29T19:00:00Z"
     },
     {
       "source_match_id": "5103727",
@@ -2937,7 +2937,7 @@
       "home_team": "科林蒂安",
       "away_team": "格雷米奥",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T21:30:00.000Z"
+      "kickoff_at": "2026-11-29T21:30:00Z"
     },
     {
       "source_match_id": "5103728",
@@ -2945,7 +2945,7 @@
       "home_team": "米拉索尔",
       "away_team": "巴拉纳竞技",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T21:30:00.000Z"
+      "kickoff_at": "2026-11-29T21:30:00Z"
     },
     {
       "source_match_id": "5103730",
@@ -2953,7 +2953,15 @@
       "home_team": "巴西国际",
       "away_team": "布拉干蒂诺RB",
       "match_date": "2026-11-29",
-      "kickoff_at": "2026-11-29T21:30:00.000Z"
+      "kickoff_at": "2026-11-29T21:30:00Z"
+    },
+    {
+      "source_match_id": "5103729",
+      "match_id": "fotmob:5103729",
+      "home_team": "米内罗竞技",
+      "away_team": "瓦斯科达伽马",
+      "match_date": "2026-11-29",
+      "kickoff_at": "2026-11-29T22:30:00Z"
     }
   ]
 }
