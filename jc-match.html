@@ -42,6 +42,64 @@
     }
   </style>
   <style id="qcMemberNavGuestGuard">.qc-site-header .qc-desktop-nav > a[data-qc-member-nav="league"][hidden],.drawer a[data-qc-member-nav="league"][hidden]{display:none!important}</style>
+<!-- QC mobile navigation fast path: public page hints only; auth remains authoritative. -->
+<style id="qcMobileNavFastCss">
+@media(max-width:900px){
+  .drawer-backdrop{transition:opacity .09s ease}
+  #menuBtn:active{transform:scale(.97)}
+  .drawer a:active,.drawer a[data-qc-nav-pending]{background:var(--blue-soft,#e8eefb);color:#295ad0}
+}
+@media(prefers-reduced-motion:reduce){.drawer-backdrop{transition:none!important}}
+</style>
+<script id="qcMobileNavFast">
+(function(){
+  'use strict';
+  var timer=0,hintAdded=false;
+  function node(id){return document.getElementById(id)}
+  function close(){
+    var b=node('drawerBackdrop'),m=node('menuBtn');
+    if(b)b.classList.remove('open');
+    if(m)m.setAttribute('aria-expanded','false');
+    clearTimeout(timer);
+  }
+  function hint(){
+    if(hintAdded||document.visibilityState==='hidden')return;
+    if(!window.matchMedia('(max-width:900px)').matches)return;
+    var c=navigator.connection;
+    if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+    var b=node('drawerBackdrop');
+    if(!b||!b.classList.contains('open')||b.querySelector('[data-qc-nav-pending]'))return;
+    var current=location.pathname.split('/').pop()||'index.html';
+    var next=current==='index.html'?'football.html':'index.html';
+    var h=document.createElement('link');
+    if(!h.relList||!h.relList.supports||!h.relList.supports('prefetch'))return;
+    h.rel='prefetch';h.href=next;
+    h.fetchPriority='low';
+    document.head.appendChild(h);hintAdded=true;
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var b=node('drawerBackdrop'),m=node('menuBtn');
+    if(!b||!m)return;
+    if(t.closest('#menuBtn')===m){
+      e.preventDefault();e.stopImmediatePropagation();
+      if(b.classList.contains('open'))close();
+      else{b.classList.add('open');m.setAttribute('aria-expanded','true');clearTimeout(timer);timer=setTimeout(hint,350)}
+      return;
+    }
+    if(t===b){close();e.stopImmediatePropagation();return}
+    var a=t.closest('.drawer a[href]');
+    if(!a||!b.contains(a)||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||a.hasAttribute('download'))return;
+    if(!/^(?:index|football|league|profile)\.html(?:[?#].*)?$/.test(a.getAttribute('href')||''))return;
+    clearTimeout(timer);
+    a.setAttribute('data-qc-nav-pending','true');
+    setTimeout(function(){a.removeAttribute('data-qc-nav-pending')},1500);
+    // Native navigation is untouched; never intercept auth, logout or data access.
+  },true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  window.addEventListener('pageshow',function(){close();document.querySelectorAll('[data-qc-nav-pending]').forEach(function(a){a.removeAttribute('data-qc-nav-pending')})});
+})();
+</script>
 </head>
 <body class="jc-odds-page">
 <div class="shell">
@@ -57,7 +115,7 @@
       <a class="qc-desktop-auth-account" href="profile.html" id="desktopAccount" hidden style="display:none">个人中心</a>
       <button class="qc-desktop-auth-btn qc-desktop-logout-btn" type="button" id="desktopLogout" hidden style="display:none">退出</button>
     </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="打开导航"><span class="qc-menu-label">导航</span><span class="qc-menu-icon">☰</span></button>
+    <button class="menu-btn" id="menuBtn" aria-label="打开导航" aria-controls="drawerBackdrop" aria-expanded="false"><span class="qc-menu-label">导航</span><span class="qc-menu-icon">☰</span></button>
   </header>
   <main class="content" id="jcMatchDetailRoot">
     <div class="jc-match-loading-shell" role="status" aria-live="polite"><span class="jc-match-spinner" aria-hidden="true"></span><span>正在加载中…</span></div>
