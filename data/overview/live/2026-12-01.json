@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "business_date": "2026-12-01",
+  "match_count": 7,
+  "rows": [
+    {
+      "id": "b077942f-c8c5-4e14-88d4-0b6187f799e4",
+      "match_num": "周二001",
+      "business_date": "2026-12-01",
+      "league_name": "亚冠精英",
+      "league_short_name": "亚冠精英",
+      "home_team_name": "浦项制铁",
+      "away_team_name": "上海海港",
+      "match_date": "2026-12-01",
+      "match_time": "18:00:00",
+      "kickoff_at": "2026-12-01T10:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-109373.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-198616.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "90169b6f-8095-4bbf-b1b9-39e527961bb0",
+      "match_num": "周二002",
+      "business_date": "2026-12-01",
+      "league_name": "亚冠精英",
+      "league_short_name": "亚冠精英",
+      "home_team_name": "柔佛",
+      "away_team_name": "大田市民",
+      "match_date": "2026-12-01",
+      "match_time": "20:15:00",
+      "kickoff_at": "2026-12-01T12:15:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-17689.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-133900.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "d76328d6-8782-4e84-82b4-d124b2f063b2",
+      "match_num": "周二003",
+      "business_date": "2026-12-01",
+      "league_name": "亚冠精英",
+      "league_short_name": "亚冠精英",
+      "home_team_name": "北京国安",
+      "away_team_name": "叻武里",
+      "match_date": "2026-12-01",
+      "match_time": "20:15:00",
+      "kickoff_at": "2026-12-01T12:15:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-4177.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-17760.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "92d736cc-fec9-41e8-b9d0-c6b0a6dde2cd",
+      "match_num": "周二004",
+      "business_date": "2026-12-01",
+      "league_name": "德国杯",
+      "league_short_name": "德国杯",
+      "home_team_name": "基尔",
+      "away_team_name": "科隆",
+      "match_date": "2026-12-02",
+      "match_time": "01:00:00",
+      "kickoff_at": "2026-12-01T17:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-7884.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8722.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "403e6b4c-6792-425a-9ecb-7206860eaf26",
+      "match_num": "周二005",
+      "business_date": "2026-12-01",
+      "league_name": "荷兰杯",
+      "league_short_name": "荷兰杯",
+      "home_team_name": "威廉二世",
+      "away_team_name": "SBV精英",
+      "match_date": "2026-12-02",
+      "match_time": "03:00:00",
+      "kickoff_at": "2026-12-01T19:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8525.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10218.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "28c19ec4-206d-4b5b-b808-cf50a69b4073",
+      "match_num": "周二006",
+      "business_date": "2026-12-01",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "考文垂",
+      "away_team_name": "伊普斯维奇",
+      "match_date": "2026-12-02",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-01T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8669.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9902.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "a5c86276-b70c-4740-842b-6b1fa186ea50",
+      "match_num": "周二007",
+      "business_date": "2026-12-01",
+      "league_name": "意大利杯",
+      "league_short_name": "意大利杯",
+      "home_team_name": "国际米兰",
+      "away_team_name": "热那亚",
+      "match_date": "2026-12-02",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-01T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8636.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10233.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
