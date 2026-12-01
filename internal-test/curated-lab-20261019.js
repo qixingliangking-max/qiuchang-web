@@ -11,10 +11,13 @@ var types={direction:{label:'胜平负',desc:'胜平负组合观察。',color:'#
 var modes={balanced:'平均分配',hot:'常规优先',cold:'逆向观察',hybrid:'攻防平衡'};
 var state={day:null,type:'direction',budget:1000,mode:'balanced',month:null,open:null,origin:null,reveal:false};
 var dates=[];
+// Public launch display boundary; archive records remain unchanged in source data.
+var OFFICIAL_START_DATE='2026-12-01';
 function knownDates(){
- var persisted=Object.keys(db.selectedPlans||{}).filter(function(day){return day>='2026-10-19'});
- var indexed=Array.isArray(window.QC_CURATED_AVAILABLE_DATES)?window.QC_CURATED_AVAILABLE_DATES:[];
- return Array.from(new Set(persisted.concat(indexed,[currentBusinessDate()]))).sort().reverse();
+ var persisted=Object.keys(db.selectedPlans||{}).filter(function(day){return day>=OFFICIAL_START_DATE});
+ var indexed=(Array.isArray(window.QC_CURATED_AVAILABLE_DATES)?window.QC_CURATED_AVAILABLE_DATES:[]).filter(function(day){return typeof day==='string'&&day>=OFFICIAL_START_DATE});
+ var today=currentBusinessDate();
+ return Array.from(new Set(persisted.concat(indexed,today>=OFFICIAL_START_DATE?[today]:[]))).sort().reverse();
 }
 var all=[];
 var liveAutoFollow=true;
@@ -254,7 +257,7 @@ function renderHistory(){
  var rows=[],type=state.type,labels={direction:'胜平负',htft:'半全场',goals:'总进球',score:'比分'};
  var heading=$('historyHeading');
  if(heading){var title=heading.querySelector('h2');if(title)title.textContent='历史回看 · '+labels[type];}
- dates.filter(function(day){return day>='2026-10-19'&&day<state.day&&db.selectedPlans&&db.selectedPlans[day]}).forEach(function(day){
+ dates.filter(function(day){return day>=OFFICIAL_START_DATE&&day<state.day&&db.selectedPlans&&db.selectedPlans[day]}).forEach(function(day){
   plansFor(day,type).forEach(function(p){
     var planSet=db.selectedPlans[day],res=allocation(p,state.budget,state.mode),
       pending=p.prematch||p.unsettled,
@@ -374,11 +377,11 @@ function attach(){
  $('copyPlan').addEventListener('click',copyText);
 }
 
-/* Canonical lab presentation from 19 Oct onward. Preserve all archived
-   source assets but remove outdated links/controls from the rendered page. */
+/* Official member-facing presentation starts on 1 Dec 2026.
+   Older archive entries remain stored but are hidden from date navigation/history. */
 function showRealFrozenHistoryOnly(){
  var intro=document.querySelector('.hero p');
- if(intro)intro.textContent='10月19日起的精选方案与结算记录，按日期查看各场选择、赔率和结果。';
+ if(intro)intro.textContent='精选方案与结算记录，按日期查看各场选择、赔率和结果。';
 }
 function init(){
  showRealFrozenHistoryOnly();
