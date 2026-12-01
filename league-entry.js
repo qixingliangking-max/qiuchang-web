@@ -6,7 +6,7 @@
   const sdk=window.qcSupabase;
   if(!root) return;
   const $=s=>document.querySelector(s);
-  const leagueLinks=[...document.querySelectorAll('[data-qc-member-nav="league"]')];
+  const memberLinks=[...document.querySelectorAll('[data-qc-member-nav="league"],[data-qc-member-nav="curated"]')];
   let epoch=0, activeUser=null, started=false, authorized=false;
   let scriptsPromise=null;
   window.qcLeagueGateManaged=true;
@@ -21,7 +21,7 @@
 
   function display(session){
     const loggedIn=Boolean(session?.user);
-    for(const link of leagueLinks){
+    for(const link of memberLinks){
       link.hidden=!loggedIn;
       link.style.display=loggedIn?'':'none';
     }

@@ -5980,14 +5980,14 @@ async function setupAuthNav(){
   const registerLink=$('#navRegister');
   const profileLink=$('#navProfile');
   const logoutLink=$('#navLogout');
-  const leagueLinks=[...document.querySelectorAll('[data-qc-member-nav="league"]')];
-  if(!loginLink && !registerLink && !profileLink && !logoutLink && !leagueLinks.length) return;
+  const memberLinks=[...document.querySelectorAll('[data-qc-member-nav="league"],[data-qc-member-nav="curated"]')];
+  if(!loginLink && !registerLink && !profileLink && !logoutLink && !memberLinks.length) return;
 
   const apply=session=>{
     const loggedIn=Boolean(session?.user);
     // This feature is discoverable after sign-in, never before session
     // confirmation. Access to league data itself remains Pro/RLS-gated.
-    for(const link of leagueLinks){
+    for(const link of memberLinks){
       link.hidden=!loggedIn;
       link.style.display=loggedIn?'':'none';
     }
