@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://oqtloldkfjxildoribkf.supabase.co" crossorigin>
   <link rel="stylesheet" href="styles.css?v=20261117androidoverview1">
-  <style id="qcMemberNavGuestGuard">.qc-site-header .qc-desktop-nav > a[data-qc-member-nav="league"][hidden],.drawer a[data-qc-member-nav="league"][hidden]{display:none!important}</style>
+  <style id="qcMemberNavGuestGuard">.qc-site-header .qc-desktop-nav > a[data-qc-member-nav][hidden],.drawer a[data-qc-member-nav][hidden]{display:none!important}</style>
 <!-- QC mobile navigation fast path: public page hints only; auth remains authoritative. -->
 <style id="qcMobileNavFastCss">
 @media(max-width:900px){
@@ -153,12 +153,13 @@
   </div>
 
   <div class="drawer-backdrop" id="drawerBackdrop">
-    <nav class="drawer"><a href="index.html">今日速览</a><a href="football.html">竞彩足球</a><a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a><hr><a class="active" href="profile.html">个人中心</a><a class="logout" href="#" id="logoutBtn">退出登录</a></nav>
+    <nav class="drawer"><a href="index.html">今日速览</a><a href="football.html">竞彩足球</a><a href="curated.html" data-qc-member-nav="curated" hidden style="display:none">精选方案</a>
+<a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a><hr><a class="active" href="profile.html">个人中心</a><a class="logout" href="#" id="logoutBtn">退出登录</a></nav>
   </div>
 
   <script defer src="assets/vendor/supabase-js-2.117.3.js"></script>
   <script defer src="supabase-config.js"></script>
   <script defer src="supabase-client.js?v=20260927autologin1"></script>
-  <script defer src="app.js?v=20261129reportnote1"></script>
+  <script defer src="app.js?v=20261202curatednav1"></script>
 </body>
 </html>
