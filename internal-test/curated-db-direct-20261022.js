@@ -104,7 +104,7 @@ async function loadAvailableDates(){
  var dates=await rpc('qc_v2_available_dates_public',{});
  if(!Array.isArray(dates))throw Error('Invalid history date index');
  window.QC_CURATED_AVAILABLE_DATES=Array.from(new Set(dates.filter(function(day){
-  return typeof day==='string' && /^\d{4}-\d{2}-\d{2}$/.test(day) && day>='2026-10-22';
+  return typeof day==='string' && /^\d{4}-\d{2}-\d{2}$/.test(day) && day>='2026-12-01';
  }))).sort().reverse();
  window.dispatchEvent(new Event('qc-curated-db-update'));
  return window.QC_CURATED_AVAILABLE_DATES;
@@ -241,7 +241,7 @@ function recentDays(){
  var base=new Date(parts.year+'-'+parts.month+'-'+parts.day+'T12:00:00Z'),days=[];
  for(var i=0;i<7;i++){
   var d=new Date(base.getTime()-i*86400000).toISOString().slice(0,10);
-  if(d>='2026-10-21')days.push(d);
+  if(d>='2026-12-01')days.push(d);
  }
  return days;
 }
@@ -262,7 +262,7 @@ async function refresh(){
  }finally{refreshActive=false}
 }
 // Load the current live business day BEFORE the first visible render.
-// The old static archive remains available for historical browsing only.
+// Pre-launch archive remains stored for audit, but is not browsable in public UI.
 function businessDay(){
  var p={};
  new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'})
