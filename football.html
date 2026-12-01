@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles.css?v=20261117androidoverview1">
   <link rel="stylesheet" href="footer-compact.css?v=20261010footer1">
   <link rel="stylesheet" href="football-mobile-compact.css?v=20261019leagueonly1">
-  <style id="qcMemberNavGuestGuard">.qc-site-header .qc-desktop-nav > a[data-qc-member-nav="league"][hidden],.drawer a[data-qc-member-nav="league"][hidden]{display:none!important}</style>
+  <style id="qcMemberNavGuestGuard">.qc-site-header .qc-desktop-nav > a[data-qc-member-nav][hidden],.drawer a[data-qc-member-nav][hidden]{display:none!important}</style>
 <!-- QC mobile navigation fast path: public page hints only; auth remains authoritative. -->
 <style id="qcMobileNavFastCss">
 @media(max-width:900px){
@@ -77,7 +77,8 @@
     <nav class="qc-desktop-nav" aria-label="主导航">
       <a href="index.html">今日速览</a>
       <a class="active" href="football.html">竞彩足球</a>
-      <a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a>
+      <a href="curated.html" data-qc-member-nav="curated" hidden style="display:none">精选方案</a>
+<a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a>
       <span class="qc-desktop-account-divider" id="desktopAccountDivider" aria-hidden="true"></span>
       <a class="qc-desktop-auth-login" href="login.html?v=20261029authhandoff5" id="desktopLogin">登录</a>
       <button class="qc-desktop-auth-btn qc-desktop-redeem-btn" type="button" id="desktopRedeem" hidden style="display:none">激活兑换码</button>
@@ -144,7 +145,8 @@
   <nav class="drawer">
     <a href="index.html">今日速览</a>
     <a class="active" href="football.html">竞彩足球</a>
-    <a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a>
+    <a href="curated.html" data-qc-member-nav="curated" hidden style="display:none">精选方案</a>
+<a href="league.html" data-qc-member-nav="league" hidden style="display:none">联赛档案</a>
     <hr>
     <a href="profile.html" id="navProfile" hidden style="display:none">个人中心</a>
     <a href="login.html?v=20261029authhandoff5" id="navLogin">登录</a>
@@ -205,6 +207,6 @@
 
 <script defer src="assets/team-logos/catalog.js?v=20261027crestshared1"></script>
 <script defer src="overview-live-static.js?v=20261129datefix1"></script>
-<script defer src="app.js?v=20261129reportnote1"></script>
+<script defer src="app.js?v=20261202curatednav1"></script>
 </body>
 </html>
