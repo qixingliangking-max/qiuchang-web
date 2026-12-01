@@ -14,11 +14,11 @@
       "match_date": "2026-12-01",
       "match_time": "18:00:00",
       "kickoff_at": "2026-12-01T10:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "2:1",
+        "sectionsNo1": "2:0"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-109373.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-198616.png",
@@ -137,11 +137,11 @@
       "match_date": "2026-12-01",
       "match_time": "20:15:00",
       "kickoff_at": "2026-12-01T12:15:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "3:1",
+        "sectionsNo1": "1:1"
       },
       "_homeLogoUrl": "assets/team-logos/espn-soccer-17689.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-133900.png",
@@ -260,11 +260,11 @@
       "match_date": "2026-12-01",
       "match_time": "20:15:00",
       "kickoff_at": "2026-12-01T12:15:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "0:1",
+        "sectionsNo1": "0:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-4177.png",
       "_awayLogoUrl": "assets/team-logos/espn-soccer-17760.png",
@@ -383,11 +383,11 @@
       "match_date": "2026-12-02",
       "match_time": "01:00:00",
       "kickoff_at": "2026-12-01T17:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "5:2",
+        "sectionsNo1": "2:1"
       },
       "_homeLogoUrl": "assets/team-logos/espn-soccer-7884.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-8722.png",
