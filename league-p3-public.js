@@ -241,6 +241,27 @@
     try{
       const p3=await fetchTeam(code,season,team);
       host.innerHTML=p3?.ok?render(p3,{quality:m.quality,generated_at:p3?.generated_at}):'<div class="p3-loading">当前暂无可展示的阵容数据。</div>';
+      // Verified factual lineup additions are separate from the gated P3 ability snapshot.
+      // The same Pro-only P4 bridge reports freshness, without replacing historical P3 ratings.
+      if(p3?.ok && window.qcLeagueVerifiedAccess?.()===true){
+        try{
+          const {data:fresh,error:freshError}=await window.qcSupabase.rpc('get_league_team_p4',{
+            p_team_query:team,p_league_code:code,p_season:season
+          });
+          if(!freshError && fresh?.ok && window.qcLeagueVerifiedAccess?.()===true){
+            const e=fresh.p3_link||{};
+            if(Number(e.postmatch_roster_matches||0)>0){
+              const source=String(e.latest_roster_source||'官方赛后来源').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+              const count=Number(e.postmatch_roster_matches)||0;
+              host.insertAdjacentHTML('beforeend','<section class="p3-section"><div class="p3-head"><strong>P3增量｜赛后真实阵容已核验</strong><span>新增事实，正式能力评分仍按审核快照</span></div><div class="p3-summary">'+
+                small('最近已核验球队场次',count)+small('来源',source)+
+                small('P4使用P3能力数据',e.used?'是':'否')+
+                small('评分质量',e.low_confidence_baseline?'低置信·历史基线':'正式快照基线')+
+                '</div></section>');
+            }
+          }
+        }catch(_){ /* P3's formal snapshot remains available when optional freshness fails. */ }
+      }
       host.dataset.loaded='1';
     }catch(err){
       console.error('P3 snapshot load failed',code,team,err);
