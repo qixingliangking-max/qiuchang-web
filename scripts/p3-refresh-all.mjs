@@ -27,7 +27,9 @@ for(const name of configs){
   results.push({
     league_code:report.league_code||name,
     season:report.season||null,
-    status:report.status||'UNKNOWN',
+    // A failed collection cannot be reported as NO_NEW_FINISHED using stale prior JSON.
+    status:run.status===0?(report.status||'UNKNOWN'):'SOURCE_COLLECTION_FAILED',
+    last_report_status:report.status||null,
     discovered_finished:report.discovered_finished??null,
     baseline_finished_matches:report.baseline_finished_matches??null,
     new_finished_matches:report.new_finished_matches??null,
@@ -43,7 +45,7 @@ for(const name of configs){
   await new Promise(resolve=>setTimeout(resolve,1000));
 }
 
-const blocked=results.filter(x=>!['PROMOTED','NO_NEW_FINISHED'].includes(x.status));
+const blocked=results.filter(x=>!['PROMOTED','NO_NEW_FINISHED'].includes(x.status)||x.exit_code!==0);
 const promoted=results.filter(x=>x.status==='PROMOTED');
 const noops=results.filter(x=>x.status==='NO_NEW_FINISHED');
 const summary={
@@ -62,4 +64,5 @@ console.log('\n[P3-REFRESH] summary',JSON.stringify({
   noop:summary.noop_leagues,
   blocked:summary.blocked_leagues
 }));
-process.exit(0);
+// A failed upstream fetch must fail the job and preserve the last successful promoted snapshot.
+process.exit(blocked.length?1:0);
