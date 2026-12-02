@@ -14,6 +14,7 @@ on:
       - "scripts/p3-fixture-safety.mjs"
       - "scripts/p3-fixture-safety.test.mjs"
       - "scripts/p3-offline-refresh-one.mjs"
+      - "scripts/p3-refresh-all.mjs"
 
 permissions:
   contents: write
@@ -75,7 +76,7 @@ jobs:
           node - <<'NODE'
           const r=require('./internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json');
           console.log('P3 refresh:',{total:r.total_leagues,promoted:r.promoted_leagues,noop:r.noop_leagues,blocked:r.blocked_leagues});
-          if(r.blocked_leagues>0){
+          if(r.blocked_leagues>0 || r.results.some(x=>Number(x.exit_code)!==0)){
             console.error('Blocked leagues:',r.results.filter(x=>!['PROMOTED','NO_NEW_FINISHED'].includes(x.status)));
             process.exit(1);
           }
