@@ -349,6 +349,10 @@
           const host=body.querySelector('[data-p3-host]');
           if(host && window.QCP3) window.QCP3.load(host);
         }
+        if(!open && key==='p4'){
+          const host=body.querySelector('[data-p4-host]');
+          if(host && window.QCP4) window.QCP4.load(host);
+        }
       });
     });
   }
@@ -513,6 +517,12 @@
             'P3｜阵容结构＋球员影响',
             window.QCP3.subtitle(comp.code,stat.season),
             window.QCP3.hostHtml(comp,teamName,stat.season)
+          ):'')+
+          (window.QCP4?stagingLayerHtml(
+            'p4',
+            'P4｜球队综合评级（影子参考）',
+            '27联赛评级｜仅Pro可读｜不参与正式预测',
+            window.QCP4.hostHtml(comp,teamName,stat.season)
           ):'');
         wireStagingLayers(detail);
          wireTeamHtftScopes(detail);
