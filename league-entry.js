@@ -56,7 +56,7 @@
   function beginLeagueModules(){
     if(!scriptsPromise){
       // P3 and P4 only define UI helpers; all P3/P4 data remains on-demand.
-      scriptsPromise=loadScript('league-p3-public.js?v=20261127p3new3v1')
+      scriptsPromise=loadScript('league-p3-public.js?v=20261202postmatch1')
         .then(()=>loadScript('league-p4-public.js?v=20261202p4shadow1'))
         .then(()=>loadScript('league-archive-snapshot-v2.js?v=20261202p4shadow1'));
     }
