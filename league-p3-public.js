@@ -79,7 +79,7 @@
       if(!window.qcSupabase) throw new Error('P3 data connection unavailable');
       const sessionResult=await window.qcSupabase.auth.getSession();
       if(sessionResult.error || !sessionResult.data?.session) throw new Error('P3 requires an active session');
-      const {data,error}=await window.qcSupabase.rpc('get_league_team_p3',{
+      const {data,error}=await window.qcSupabase.rpc('get_league_team_p3_web_auto',{
         p_team_query:team,p_league_code:code,p_season:season
       });
       if(error) throw error;
@@ -241,26 +241,20 @@
     try{
       const p3=await fetchTeam(code,season,team);
       host.innerHTML=p3?.ok?render(p3,{quality:m.quality,generated_at:p3?.generated_at}):'<div class="p3-loading">当前暂无可展示的阵容数据。</div>';
-      // Verified factual lineup additions are separate from the gated P3 ability snapshot.
-      // The same Pro-only P4 bridge reports freshness, without replacing historical P3 ratings.
-      if(p3?.ok && window.qcLeagueVerifiedAccess?.()===true){
-        try{
-          const {data:fresh,error:freshError}=await window.qcSupabase.rpc('get_league_team_p4',{
-            p_team_query:team,p_league_code:code,p_season:season
-          });
-          if(!freshError && fresh?.ok && window.qcLeagueVerifiedAccess?.()===true){
-            const e=fresh.p3_link||{};
-            if(Number(e.postmatch_roster_matches||0)>0){
-              const source=String(e.latest_roster_source||'官方赛后来源').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-              const count=Number(e.postmatch_roster_matches)||0;
-              host.insertAdjacentHTML('beforeend','<section class="p3-section"><div class="p3-head"><strong>P3增量｜赛后真实阵容已核验</strong><span>新增事实，正式能力评分仍按审核快照</span></div><div class="p3-summary">'+
-                small('最近已核验球队场次',count)+small('来源',source)+
-                small('P4使用P3能力数据',e.used?'是':'否')+
-                small('评分质量',e.low_confidence_baseline?'低置信·历史基线':'正式快照基线')+
-                '</div></section>');
-            }
-          }
-        }catch(_){ /* P3's formal snapshot remains available when optional freshness fails. */ }
+      // Factual roster evidence is auto-synchronized independently of the
+      // formally audited P3 ability scores. It is returned by the same Pro-only RPC.
+      if(p3?.ok && p3.postmatch_verified?.available===true &&
+          window.qcLeagueVerifiedAccess?.()===true){
+        const e=p3.postmatch_verified;
+        const clean=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        const source=clean(e.latest_source||'官方赛后来源');
+        const synced=e.auto_sync_at?new Date(e.auto_sync_at).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}):'—';
+        host.insertAdjacentHTML('beforeend','<section class="p3-section"><div class="p3-head"><strong>P3自动增量｜已核验赛后阵容</strong><span>新来源自动同步，能力评分仍按审核快照</span></div><div class="p3-summary">'+
+          small('已核验本队场次',Number(e.roster_matches)||0)+
+          small('首发可比场次',Number(e.comparable_pairs)||0)+
+          small('来源',source)+
+          small('同步时间（北京时间）',clean(synced))+
+          '</div></section>');
       }
       host.dataset.loaded='1';
     }catch(err){
