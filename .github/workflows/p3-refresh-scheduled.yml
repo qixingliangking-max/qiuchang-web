@@ -1,20 +1,15 @@
-name: P3 Scheduled Offline Refresh
+name: P3 FotMob Legacy Backup (manual only)
 
+# The verified ESPN / J.League / K League database collectors are primary.
+# This FotMob collector is preserved strictly as a disabled-by-default manual backup.
 on:
-  # Reusable entry point: invoked only after the final-score publisher confirms new results.
-  workflow_call:
-  schedule:
-    # Beijing time 08:30 and 23:30 every day (UTC 00:30 / 15:30).
-    - cron: "30 0,15 * * *"
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths:
-      - ".github/workflows/p3-refresh-scheduled.yml"
-      - "scripts/p3-fixture-safety.mjs"
-      - "scripts/p3-fixture-safety.test.mjs"
-      - "scripts/p3-offline-refresh-one.mjs"
-      - "scripts/p3-refresh-all.mjs"
+    inputs:
+      run_legacy_backup:
+        description: "Explicitly enable old FotMob retry (source currently HTTP 401)"
+        required: true
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +20,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: ${{ inputs.run_legacy_backup == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
