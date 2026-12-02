@@ -1,4 +1,4 @@
-/* Fast entry for league archive. No league/P2/P3 bundles or archive queries
+/* Fast entry for league archive. No league/P2/P3/P4 bundles or archive queries
    are loaded for guests or ordinary accounts. Supabase RLS remains authoritative. */
 (()=>{
   'use strict';
@@ -55,9 +55,10 @@
   }
   function beginLeagueModules(){
     if(!scriptsPromise){
-      // P3 only defines UI helpers; actual P3 data remains on-demand.
+      // P3 and P4 only define UI helpers; all P3/P4 data remains on-demand.
       scriptsPromise=loadScript('league-p3-public.js?v=20261127p3new3v1')
-        .then(()=>loadScript('league-archive-snapshot-v2.js?v=20261127asiafix1'));
+        .then(()=>loadScript('league-p4-public.js?v=20261202p4shadow1'))
+        .then(()=>loadScript('league-archive-snapshot-v2.js?v=20261202p4shadow1'));
     }
     return scriptsPromise;
   }
