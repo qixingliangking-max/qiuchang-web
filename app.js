@@ -1634,7 +1634,11 @@ function qcPrepareHistoryOverviewRows(record){
 
 // Public, finalized match history can be reused across separate page visits.
 // Do not persist incomplete dates or protected current-day predictions.
-function qcFinalHistoryKey(ds){ return 'qc-public-final-history-v2:'+ds; }
+function qcFinalHistoryKey(ds){
+  // A verified regulation-time correction must invalidate only the affected
+  // final-history cache, while retaining other immutable dates.
+  return 'qc-public-final-history-v2:'+ds+(ds==='2026-12-02'?':regulation-r1':'');
+}
 function qcReadFinalHistoryFromStorage(ds){
   try{
     const record=JSON.parse(localStorage.getItem(qcFinalHistoryKey(ds))||'null');
