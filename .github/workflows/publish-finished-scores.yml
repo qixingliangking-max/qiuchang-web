@@ -73,10 +73,5 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
-  refresh-p3-after-new-finals:
-    name: Refresh P3 after new confirmed final scores
-    needs: publish-confirmed-final
-    if: needs.publish-confirmed-final.outputs.has_new_finals == 'true'
-    uses: ./.github/workflows/p3-refresh-scheduled.yml
-    permissions:
-      contents: write
+  # P3 now has independent verified ESPN / official DB collectors.
+  # Keep the old FotMob refresh offline; final-score publication remains unchanged.
