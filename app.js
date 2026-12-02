@@ -695,12 +695,19 @@ function jcDisplaySingleSuffix(model,m){
   return '｜'+(Number.isFinite(n)?n.toFixed(precision):String(p))+'%';
 }
 
+function jcUsesHandicapDirection(model,m){
+  const choices=jcCompactHandicapPick(model?.direction).split('/').map(x=>x.trim()).filter(Boolean);
+  if(choices.length && choices.every(x=>/^让[胜平负]$/.test(x))) return true;
+  return !jcHasOrdinaryResult(m);
+}
+
 function jcOverviewActualDirection(model,m,score){
   const reviewOverride=String(model?.raw_input?.review_direction_result||'').trim();
   if(reviewOverride) return reviewOverride;
-  if(jcHasOrdinaryResult(m)) return jcShortResultByScore(score?.ft);
+  if(!jcUsesHandicapDirection(model,m)) return jcShortResultByScore(score?.ft);
   const hhad=jcLatestPools(m?.jc_market_snapshots||[]).hhad;
-  const line=hhad?.goal_line ?? model?.raw_input?.handicap_line;
+  const line=model?.raw_input?.handicap_line ?? hhad?.goal_line;
+  if(line==null || String(line).trim()==='') return '';
   const full=jcHandicapResult(score?.ft,line);
   return String(full||'').replace(/^[+-]?\d+(?:\.\d+)?/,'');
 }
@@ -708,14 +715,14 @@ function jcOverviewActualDirection(model,m,score){
 function jcOverviewDirectionChoices(model,m){
   // Keep grading/hit logic on the locked raw choices; public labels such as
   // “让球双选” and “让球单选” are display-only.
-  const raw=jcHasOrdinaryResult(m)
-    ? jcCompactResultPick(model?.direction,m)
-    : jcCompactHandicapPick(model?.direction);
+  const raw=jcUsesHandicapDirection(model,m)
+    ? jcCompactHandicapPick(model?.direction)
+    : jcCompactResultPick(model?.direction,m);
   let choices=String(raw||'').split('/').map(x=>x.trim()).filter(Boolean);
   if(!choices.length) return [];
-  const single=jcHasOrdinaryResult(m)
-    ? jcCompactResultPick(model?.single_pick,m)
-    : jcCompactHandicapPick(model?.single_pick);
+  const single=jcUsesHandicapDirection(model,m)
+    ? jcCompactHandicapPick(model?.single_pick)
+    : jcCompactResultPick(model?.single_pick,m);
   if(single && !String(single).includes('/')){
     const idx=choices.indexOf(single);
     if(idx>0) choices=[choices[idx],...choices.filter((_,i)=>i!==idx)];
@@ -743,14 +750,14 @@ function jcFootballHitOddsHtml(m,model,score){
   // Ordinary HAD and handicap-only HHAD are two different official plays.
   // A handicap-only match has no HAD odds: grade its locked main direction
   // against the handicap result, never against the ordinary FT result.
-  if(jcHasOrdinaryResult(m)){
+  if(!jcUsesHandicapDirection(model,m)){
     const hadKey={胜:'h',平:'d',负:'a'}[actual];
     const hadOdd=hadKey?jcPoolNumber(pools.had,hadKey):null;
     if(directionChoices.includes(actual) && hadOdd!=null){
       hits.push({kind:'胜平负',label:actual,odds:hadOdd});
     }
   }else if(hhad?.goal_line!=null){
-    const handicapActual=String(jcHandicapResult(score.ft,hhad.goal_line)||'')
+    const handicapActual=String(jcHandicapResult(score.ft,model?.raw_input?.handicap_line ?? hhad.goal_line)||'')
       .replace(/^[+-]?\d+(?:\.\d+)?/,'');
     const handicapKey={让胜:'h',让平:'d',让负:'a'}[handicapActual];
     const directionOdd=handicapKey?jcPoolNumber(hhad,handicapKey):null;
