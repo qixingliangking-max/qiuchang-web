@@ -56,9 +56,11 @@
   function beginLeagueModules(){
     if(!scriptsPromise){
       // P3 and P4 only define UI helpers; all P3/P4 data remains on-demand.
-      scriptsPromise=loadScript('league-p3-public.js?v=20261203p3round1')
-        .then(()=>loadScript('league-p4-public.js?v=20261202p4shadow1'))
-        .then(()=>loadScript('league-archive-snapshot-v2.js?v=20261202p4shadow1'));
+      scriptsPromise=Promise.all([
+        loadScript('league-p3-public.js?v=20261203p3round1'),
+        loadScript('league-p4-public.js?v=20261202p4shadow1')
+      ]).then(()=>loadScript('league-archive-snapshot-v2.js?v=20261202p4shadow1'))
+        .catch(error=>{scriptsPromise=null;throw error;});
     }
     return scriptsPromise;
   }
