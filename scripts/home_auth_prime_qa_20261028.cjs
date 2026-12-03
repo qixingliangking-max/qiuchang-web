@@ -81,6 +81,25 @@ test('session error cannot trigger privileged RPC',async()=>{
  assert.equal(state.isPro,false);
  assert.equal(h.counts.entitlement,0);
 });
+test('restored Pro session event bypasses a queued SDK session read',async()=>{
+ const listeners=[];let reads=0,checks=0;
+ const cards={dataset:{},innerHTML:'',querySelector(){return null;}};
+ const sdk={auth:{getSession(){reads++;return new Promise(()=>{});},
+   onAuthStateChange(fn){listeners.push(fn);}},
+   rpc(){checks++;return Promise.resolve({data:true,error:null});},
+   from(){return {select(){return this;},eq(){return this;},
+     limit(){return Promise.resolve({data:[],error:null});}};}};
+ const window={qcSupabase:sdk};
+ vm.runInNewContext(prime,{window,document:{getElementById(id){
+   return id==='jcLiveCards'?cards:{textContent:''};
+ }},location:{pathname:'/index.html',search:''},
+ Date,Intl,URLSearchParams,Promise,setTimeout,clearTimeout,encodeURIComponent,console:{warn(){}}});
+ for(const emit of listeners)emit('INITIAL_SESSION',{user:{id:'pro'}});
+ const access=await window.qcHomeEarlyAccessPromise;
+ assert.equal(access.isPro,true);
+ assert.equal(checks,1);
+ assert.equal(reads,1);
+});
 test('main auth has no nested retry or duplicate homepage Pro check',()=>{
  assert.match(app,/qcGetSharedSession\(force\)/);
  assert.match(app,/rpc\('has_active_pro_access'\)/);
@@ -90,10 +109,10 @@ test('main auth has no nested retry or duplicate homepage Pro check',()=>{
 });
 test('lightweight two-step primer loads before app with shared session',()=>{
  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
- const p=html.indexOf('home-auth-prime.js?v=20261029parallelrls4');
- const a=html.indexOf('app.js?v=20261117navcache1');
+ const p=html.indexOf('home-auth-prime.js?v=20261203sessionrace1');
+ const a=html.indexOf('app.js?v=20261203handicap90v2');
  assert.ok(p>0&&a>p);
- assert.match(prime,/window\.qcHomeEarlySession=Promise\.resolve\(\)\.then/);
+ assert.match(prime,/window\.qcHomeEarlySession=Promise\.race/);
  assert.equal((prime.match(/rpc\('has_active_pro_access'\)/g)||[]).length,1);
  assert.match(app,/const accessPromise=qcGetAccessState\(\);/);
 });
