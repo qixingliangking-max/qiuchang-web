@@ -256,6 +256,28 @@
           small('同步时间（北京时间）',clean(synced))+
           '</div></section>');
       }
+      if(p3?.ok && p3.postmatch_round?.available===true &&
+          window.qcLeagueVerifiedAccess?.()===true){
+        const round=p3.postmatch_round;
+        const date=round.kickoff_at?new Date(round.kickoff_at).toLocaleString('zh-CN',{
+          timeZone:'Asia/Shanghai',hour12:false
+        }):'—';
+        const players=Array.isArray(round.players)?round.players:[];
+        const played=players.filter(p=>Number(p.minutes)>0);
+        const stat=v=>v==null?'—':String(v);
+        const rows=played.map(p=>'<div class="p3-round-player">'+
+          '<b>'+esc(p.player_name||'—')+'</b><span>'+esc(p.is_starter?'首发':'替补')+'</span>'+
+          '<span>'+esc(stat(p.minutes))+'分钟</span><span>'+esc(stat(p.goals))+'球</span>'+
+          '<span>'+esc(stat(p.assists))+'助</span><span>xG '+esc(stat(p.xg))+'</span>'+
+          '<span>xA '+esc(stat(p.xa))+'</span></div>').join('');
+        host.insertAdjacentHTML('beforeend','<section class="p3-section">'+
+          '<div class="p3-head"><strong>P3完赛增量｜'+esc(date)+'</strong><span>本场数据独立更新，能力评分沿用审核快照</span></div>'+
+          '<div class="p3-summary">'+small('对手',round.opponent)+
+          small('主客场',round.is_home?'主场':'客场')+
+          small('阵型',round.formation||'—')+
+          small('出场球员',played.length+'人')+'</div>'+
+          '<details class="p3-round-details"><summary>查看本场逐球员数据</summary>'+rows+'</details></section>');
+      }
       host.dataset.loaded='1';
     }catch(err){
       console.error('P3 snapshot load failed',code,team,err);

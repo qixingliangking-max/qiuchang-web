@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { classifyFixtureStatus, reconcilePriorFixtures, canSkipP3Build, dedupeAuditedFixtureAliases } from './p3-fixture-safety.mjs';
+import { fetchLeagueFixtures } from './p3-fotmob-page.mjs';
 
 const configPath=process.argv[2];
 if(!configPath){
@@ -21,25 +22,6 @@ const publishedPath=path.join('internal-test','p3-data',league+'-'+slugSeason+'.
 const manifestPath=path.join('internal-test','p3-data','P3_PROMOTION_MANIFEST.json');
 const reportPath=path.join('internal-test','p3-refresh',league+'-'+slugSeason+'-last-run.json');
 
-function sleep(ms){ return new Promise(r=>setTimeout(r,ms)); }
-async function fetchJson(url){
-  let last;
-  for(let i=1;i<=3;i++){
-    try{
-      const res=await fetch(url,{headers:{
-        'accept':'application/json,text/plain,*/*',
-        'user-agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/129 Safari/537.36',
-        'referer':'https://www.fotmob.com/'
-      }});
-      if(!res.ok) throw new Error('HTTP_'+res.status);
-      return await res.json();
-    }catch(e){
-      last=e;
-      if(i<3) await sleep(800*i);
-    }
-  }
-  throw last;
-}
 function blobSha(buf){
   const head=Buffer.from('blob '+buf.length+'\0');
   return crypto.createHash('sha1').update(head).update(buf).digest('hex');
@@ -47,12 +29,7 @@ function blobSha(buf){
 
 const all=new Map();
 for(const leagueId of cfg.fotmob_league_ids||[]){
-  const url='https://www.fotmob.com/api/data/leagues?id='+encodeURIComponent(leagueId)+
-    '&ccode3='+encodeURIComponent(cfg.fotmob_ccode3)+
-    '&season='+encodeURIComponent(season);
-  const data=await fetchJson(url);
-  const fixtures=data?.fixtures?.allMatches;
-  if(!Array.isArray(fixtures)) throw new Error('fixtures.allMatches missing for '+leagueId);
+  const fixtures=await fetchLeagueFixtures(leagueId,season);
   for(const m of fixtures){
     if(m?.id==null) continue;
     all.set(String(m.id),m);
@@ -95,6 +72,7 @@ for(const m of scopedFinished){
   const kickoff=m?.status?.utcTime||null;
   matches.push({
     source_match_id:String(m.id),
+    page_url:m.pageUrl,
     match_id:'fotmob:'+String(m.id),
     home_team:home,
     away_team:away,

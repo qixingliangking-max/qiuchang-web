@@ -1,0 +1,27 @@
+{
+  "league_code": "ESP_LL",
+  "season": "2026/27",
+  "competition_id": "af4b24c2-7282-48b5-be5d-33f62e6aa3e0",
+  "matches": [
+    {
+      "source_match_id": "5868239",
+      "page_url": "/matches/real-sociedad-vs-real-madrid/2g087q#5868239",
+      "match_id": "fotmob:5868239",
+      "home_team": "皇家社会",
+      "away_team": "皇家马德里",
+      "match_date": "2026-12-02",
+      "kickoff_at": "2026-12-02T18:00:00Z",
+      "round": "23"
+    },
+    {
+      "source_match_id": "5868237",
+      "page_url": "/matches/barcelona-vs-atletico-madrid/2uc3ao#5868237",
+      "match_id": "fotmob:5868237",
+      "home_team": "巴塞罗那",
+      "away_team": "马德里竞技",
+      "match_date": "2026-12-02",
+      "kickoff_at": "2026-12-02T20:30:00Z",
+      "round": "23"
+    }
+  ]
+}

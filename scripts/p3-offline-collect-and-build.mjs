@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { fetchMatchDetails } from './p3-fotmob-page.mjs';
 
 await import('./p3-offline-builder-core.js');
 if (typeof globalThis.buildP3Snapshot !== 'function') {
@@ -63,20 +64,11 @@ function positionGroup(usual, x, y, isStarter) {
 function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
-async function fetchDetail(sourceMatchId) {
-  const url = 'https://www.fotmob.com/api/data/matchDetails?matchId=' + encodeURIComponent(String(sourceMatchId).replaceAll(' ', ''));
+async function fetchDetail(match) {
   let lastErr = null;
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
     try {
-      const res = await fetch(url, {
-        headers: {
-          'accept': 'application/json,text/plain,*/*',
-          'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/129 Safari/537.36',
-          'referer': 'https://www.fotmob.com/'
-        }
-      });
-      if (!res.ok) throw new Error('HTTP_' + res.status);
-      return await res.json();
+      return await fetchMatchDetails(match);
     } catch (err) {
       lastErr = err;
       if (attempt < MAX_RETRIES) await sleep(700 * attempt);
@@ -202,7 +194,7 @@ for (const inputPath of inputs) {
   console.log('[P3] collect', league, season, 'matches=', input.matches.length);
   const results = await mapLimit(input.matches, CONCURRENCY, async (match, idx) => {
     try {
-      const data = await fetchDetail(match.source_match_id);
+      const data = await fetchDetail(match);
       if (data?.general?.finished !== true) return { status:'not_finished', match };
       const homeObj = data?.content?.lineup?.homeTeam;
       const awayObj = data?.content?.lineup?.awayTeam;
@@ -237,6 +229,18 @@ for (const inputPath of inputs) {
     t.players.sort((a,b)=>String(a.match_id).localeCompare(String(b.match_id)) || Number(a.player_id)-Number(b.player_id));
   }
 
+  if (process.env.P3_EXTRACT_ONLY === '1') {
+    const output = process.env.P3_EXTRACT_OUTPUT;
+    if (!output) throw new Error('P3_EXTRACT_OUTPUT required');
+    fs.mkdirSync(path.dirname(output), {recursive:true});
+    fs.writeFileSync(output, JSON.stringify({league_code:league,season,source:'FotMob public match page',
+      extracted_at:new Date().toISOString(),input_matches:input.matches.length,collected_matches:lineupCount,
+      failures,raw_by_team:rawByTeam},null,2));
+    console.log('[P3] extracted',league,lineupCount,'/',input.matches.length,'failures=',failures.length);
+    if (failures.length) process.exitCode=1;
+    continue;
+  }
+
   const version = 'P3_V5_' + league + '_PILOT';
   const built = globalThis.buildP3Snapshot(rawByTeam, {
     league_code: league,
@@ -262,7 +266,7 @@ for (const inputPath of inputs) {
     league_code: league,
     season,
     build_mode: 'P3_SAFE_BUILD_R2_GITHUB_ACTIONS',
-    source: 'FotMob matchDetails',
+    source: 'FotMob public match page',
     input_matches: input.matches.length,
     collected_matches: lineupCount,
     collection_coverage_pct: collectionCoverage,

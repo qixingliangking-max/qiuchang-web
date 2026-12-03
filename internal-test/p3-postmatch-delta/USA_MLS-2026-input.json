@@ -1,0 +1,37 @@
+{
+  "league_code": "USA_MLS",
+  "season": "2026",
+  "competition_id": "d460c08a-3354-4902-8828-4666cdd39899",
+  "matches": [
+    {
+      "source_match_id": "6833996",
+      "page_url": "/matches/new-england-revolution-vs-philadelphia-union/915i9ls#6833996",
+      "match_id": "fotmob:6833996",
+      "home_team": "新英格兰革命",
+      "away_team": "费城联合",
+      "match_date": "2026-12-03",
+      "kickoff_at": "2026-12-03T00:00:00.000Z",
+      "round": "1/8"
+    },
+    {
+      "source_match_id": "6833997",
+      "page_url": "/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6833997",
+      "match_id": "fotmob:6833997",
+      "home_team": "圣路易斯城",
+      "away_team": "洛杉矶FC",
+      "match_date": "2026-12-03",
+      "kickoff_at": "2026-12-03T01:30:00.000Z",
+      "round": "1/8"
+    },
+    {
+      "source_match_id": "6833998",
+      "page_url": "/matches/san-jose-earthquakes-vs-houston-dynamo-fc/1trfsc#6833998",
+      "match_id": "fotmob:6833998",
+      "home_team": "圣何塞地震",
+      "away_team": "休斯敦迪纳摩",
+      "match_date": "2026-12-03",
+      "kickoff_at": "2026-12-03T03:00:00.000Z",
+      "round": "1/8"
+    }
+  ]
+}
