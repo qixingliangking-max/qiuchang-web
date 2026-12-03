@@ -2,18 +2,861 @@
   "league_code": "ENG_PL",
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
-  "source": "FotMob matchDetails",
+  "source": "FotMob public match page",
   "input_matches": 120,
-  "collected_matches": 120,
-  "collection_coverage_pct": 100,
-  "collection_failures": [],
-  "teams": 20,
-  "aggregate_players": 550,
+  "collected_matches": 0,
+  "collection_coverage_pct": 0,
+  "collection_failures": [
+    {
+      "status": "error",
+      "source_match_id": "5795363",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795364",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795365",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795366",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795367",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795368",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795369",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795370",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795371",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795372",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795429",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795431",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795425",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795428",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795434",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795427",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795430",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795433",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795432",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795426",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795441",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795443",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795436",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795437",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795439",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795442",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795444",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795440",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795438",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795435",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795445",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795446",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795447",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795449",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795451",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795454",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795453",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795448",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795452",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795450",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795456",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795464",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795457",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795458",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795462",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795463",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795455",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795460",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795461",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795459",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795465",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795466",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795467",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795471",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795474",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795473",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795469",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795470",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795472",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795468",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795478",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795476",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795479",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795481",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795482",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795475",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795477",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795480",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795483",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795484",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795491",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795486",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795485",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795488",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795487",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795489",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795490",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795492",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795493",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795494",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795498",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795495",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795497",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795499",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795500",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795502",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795504",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795496",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795501",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795503",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795508",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795511",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795505",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795509",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795513",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795506",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795507",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795510",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795514",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795512",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795522",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795515",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795516",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795518",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795519",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795524",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795523",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795520",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795521",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795517",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795533",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795531",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795532",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795530",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795528",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795526",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795527",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795529",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795534",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "5795525",
+      "error": "FotMob match page URL missing"
+    }
+  ],
+  "teams": 0,
+  "aggregate_players": 0,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
-  "strict_gate_ok": true,
-  "strict_errors": [],
+  "strict_gate_ok": false,
+  "strict_errors": [
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "top_level",
+      "expected": [
+        "A_player_base",
+        "B_player_performance",
+        "C_lineup_structure",
+        "D_squad_depth",
+        "E_availability_impact",
+        "identity",
+        "model_factors",
+        "ok",
+        "sample_context",
+        "status",
+        "version"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "identity",
+      "expected": [
+        "competition_id",
+        "league_code",
+        "season",
+        "team_name"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "sample_context",
+      "expected": [
+        "recommended_use",
+        "sample_level",
+        "team_matches",
+        "usage_mode"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "A_player_base",
+      "expected": [
+        "actual_position_counts",
+        "appearances",
+        "bench_listings",
+        "importance_score",
+        "minute_share_pct",
+        "minutes",
+        "player_id",
+        "player_name",
+        "primary_position",
+        "recent10_usage_pct",
+        "recent5_usage_pct",
+        "secondary_positions",
+        "squad_listings",
+        "start_rate_pct",
+        "starts",
+        "tactical_usage_stability_pct"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "B_player_performance",
+      "expected": [
+        "aerials_won",
+        "assists",
+        "avg_rating",
+        "chances_created",
+        "clearances",
+        "defensive_actions",
+        "duels_lost",
+        "duels_won",
+        "goals",
+        "goals_conceded",
+        "interceptions",
+        "passes_into_final_third",
+        "per90",
+        "performance_confidence",
+        "performance_score",
+        "performance_score_legacy",
+        "player_id",
+        "player_name",
+        "primary_position",
+        "recoveries",
+        "role_quality",
+        "save_pct",
+        "saves",
+        "shots",
+        "shots_on_target",
+        "tackles",
+        "touches_opp_box",
+        "xa",
+        "xg"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "C_lineup_structure",
+      "expected": [
+        "attack_core_strength",
+        "attacking_bench_strength",
+        "avg_changes_per_match",
+        "avg_starter_continuity",
+        "bench_strength",
+        "core_starters",
+        "defense_core_strength",
+        "defensive_bench_strength",
+        "depth_data_coverage_pct",
+        "formation_coverage_pct",
+        "formation_samples",
+        "formation_source",
+        "formation_stability_pct",
+        "last10_lineup_continuity",
+        "last5_lineup_continuity",
+        "midfield_bench_strength",
+        "midfield_core_strength",
+        "most_used_formation",
+        "p3_version",
+        "performance_model_version",
+        "season",
+        "second_formation",
+        "squad_depth",
+        "squad_matches",
+        "starting_xi_strength",
+        "team_name",
+        "unique_players",
+        "unique_starters"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_squad_depth",
+      "expected": [
+        "absence_scenarios",
+        "avg_slots",
+        "confidence",
+        "data_status",
+        "emergency_shift_options",
+        "multi_position_coverage",
+        "position_code",
+        "position_coverage",
+        "position_depth_score",
+        "primary_unit",
+        "raw_replacement_gap",
+        "replacement_chain",
+        "replacement_gap",
+        "replacement_loss",
+        "replacement_quality",
+        "replacement_role_quality",
+        "required_slots",
+        "starter_quality",
+        "starter_role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_primary_unit_item",
+      "expected": [
+        "fit_weight",
+        "importance_score",
+        "performance_confidence",
+        "performance_score",
+        "player_id",
+        "player_name",
+        "position_starts",
+        "role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_replacement_chain_item",
+      "expected": [
+        "adjusted_quality",
+        "adjusted_role_quality",
+        "availability_role",
+        "fit_type",
+        "fit_weight",
+        "importance_score",
+        "performance_confidence",
+        "performance_score",
+        "player_id",
+        "player_name",
+        "position_starts",
+        "replacement_rank",
+        "role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_absence_scenario_item",
+      "expected": [
+        "absent_player_id",
+        "absent_player_name",
+        "expected_replacement",
+        "player_importance",
+        "player_performance",
+        "player_role_quality",
+        "raw_replacement_gap",
+        "replacement_gap",
+        "replacement_loss"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "E_availability_impact",
+      "expected": [
+        "availability_source",
+        "day_status_fields",
+        "mode",
+        "note"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "model_factors",
+      "expected": [
+        "ATTACK_CORE_STRENGTH",
+        "AVAILABILITY_IMPACT",
+        "BENCH_STRENGTH",
+        "DEFENSE_CORE_STRENGTH",
+        "FORMATION_STABILITY",
+        "LINEUP_CONTINUITY",
+        "MIDFIELD_CORE_STRENGTH",
+        "RECENT10_LINEUP_CONTINUITY",
+        "RECENT5_LINEUP_CONTINUITY",
+        "REPLACEMENT_GAP",
+        "SQUAD_DEPTH",
+        "STARTING_XI_STRENGTH"
+      ],
+      "actual": []
+    }
+  ],
   "strict_warnings": [],
-  "gate_status": "PASS",
+  "gate_status": "FAIL",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 26.8
+  "avg_team_depth_coverage_pct": null
 }

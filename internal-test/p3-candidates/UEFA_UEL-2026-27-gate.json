@@ -2,199 +2,711 @@
   "league_code": "UEFA_UEL",
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
-  "source": "FotMob matchDetails",
+  "source": "FotMob public match page",
   "input_matches": 90,
-  "collected_matches": 90,
-  "collection_coverage_pct": 100,
-  "collection_failures": [],
-  "teams": 36,
-  "aggregate_players": 971,
-  "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
-  "strict_gate_ok": true,
-  "strict_errors": [],
-  "strict_warnings": [
+  "collected_matches": 0,
+  "collection_coverage_pct": 0,
+  "collection_failures": [
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "AC米兰",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112344",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "OFI克里特",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112383",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "伯恩茅斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112244",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "凯尔特人",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112254",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "利勒斯特罗姆",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112268",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "勒沃库森",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112310",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "圣吉罗斯联合",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112315",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "塞尔塔",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112330",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "奈梅亨",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112363",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "奥林匹亚科斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112373",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "奥莫尼亚",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112379",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "安德莱赫特",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112253",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "尤文图斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112272",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "布拉格斯巴达",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112283",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "托伦斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112299",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "本菲卡",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112324",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "格拉茨风暴",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112354",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "桑德兰",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112377",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "比尔森胜利",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112260",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "水晶宫",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112265",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "波兹南莱赫",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112286",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "皇家社会",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112294",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "索非亚列夫斯基",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112305",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "萨尔茨堡",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112318",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "萨格勒布迪纳摩",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112336",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "贝尔谢巴工人",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112360",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "贝西克塔斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112247",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "费伦茨瓦罗斯",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112274",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "采列",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112279",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "里昂",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112291",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "阿尔克马尔",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112309",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "阿拉拉特亚美尼亚",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112328",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "雅盖隆",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112341",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "雷恩",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112346",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "霍芬海姆",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112353",
+      "error": "FotMob match page URL missing"
     },
     {
-      "type": "LIMITED_SAMPLE",
-      "team": "马赛",
-      "matches": 5
+      "status": "error",
+      "source_match_id": "6112369",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112251",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112281",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112289",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112293",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112314",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112320",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112370",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112382",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112267",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112285",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112300",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112326",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112335",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112339",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112342",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112350",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112356",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112374",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112306",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112255",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112270",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112304",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112311",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112325",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112368",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112375",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112380",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112242",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112248",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112262",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112301",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112316",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112331",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112347",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112361",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112365",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112266",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112277",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112282",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112288",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112290",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112297",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112348",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112357",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112252",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112261",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112280",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112302",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112322",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112332",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112352",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112359",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112367",
+      "error": "FotMob match page URL missing"
+    },
+    {
+      "status": "error",
+      "source_match_id": "6112371",
+      "error": "FotMob match page URL missing"
     }
   ],
-  "gate_status": "PASS",
+  "teams": 0,
+  "aggregate_players": 0,
+  "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
+  "strict_gate_ok": false,
+  "strict_errors": [
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "top_level",
+      "expected": [
+        "A_player_base",
+        "B_player_performance",
+        "C_lineup_structure",
+        "D_squad_depth",
+        "E_availability_impact",
+        "identity",
+        "model_factors",
+        "ok",
+        "sample_context",
+        "status",
+        "version"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "identity",
+      "expected": [
+        "competition_id",
+        "league_code",
+        "season",
+        "team_name"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "sample_context",
+      "expected": [
+        "recommended_use",
+        "sample_level",
+        "team_matches",
+        "usage_mode"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "A_player_base",
+      "expected": [
+        "actual_position_counts",
+        "appearances",
+        "bench_listings",
+        "importance_score",
+        "minute_share_pct",
+        "minutes",
+        "player_id",
+        "player_name",
+        "primary_position",
+        "recent10_usage_pct",
+        "recent5_usage_pct",
+        "secondary_positions",
+        "squad_listings",
+        "start_rate_pct",
+        "starts",
+        "tactical_usage_stability_pct"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "B_player_performance",
+      "expected": [
+        "aerials_won",
+        "assists",
+        "avg_rating",
+        "chances_created",
+        "clearances",
+        "defensive_actions",
+        "duels_lost",
+        "duels_won",
+        "goals",
+        "goals_conceded",
+        "interceptions",
+        "passes_into_final_third",
+        "per90",
+        "performance_confidence",
+        "performance_score",
+        "performance_score_legacy",
+        "player_id",
+        "player_name",
+        "primary_position",
+        "recoveries",
+        "role_quality",
+        "save_pct",
+        "saves",
+        "shots",
+        "shots_on_target",
+        "tackles",
+        "touches_opp_box",
+        "xa",
+        "xg"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "C_lineup_structure",
+      "expected": [
+        "attack_core_strength",
+        "attacking_bench_strength",
+        "avg_changes_per_match",
+        "avg_starter_continuity",
+        "bench_strength",
+        "core_starters",
+        "defense_core_strength",
+        "defensive_bench_strength",
+        "depth_data_coverage_pct",
+        "formation_coverage_pct",
+        "formation_samples",
+        "formation_source",
+        "formation_stability_pct",
+        "last10_lineup_continuity",
+        "last5_lineup_continuity",
+        "midfield_bench_strength",
+        "midfield_core_strength",
+        "most_used_formation",
+        "p3_version",
+        "performance_model_version",
+        "season",
+        "second_formation",
+        "squad_depth",
+        "squad_matches",
+        "starting_xi_strength",
+        "team_name",
+        "unique_players",
+        "unique_starters"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_squad_depth",
+      "expected": [
+        "absence_scenarios",
+        "avg_slots",
+        "confidence",
+        "data_status",
+        "emergency_shift_options",
+        "multi_position_coverage",
+        "position_code",
+        "position_coverage",
+        "position_depth_score",
+        "primary_unit",
+        "raw_replacement_gap",
+        "replacement_chain",
+        "replacement_gap",
+        "replacement_loss",
+        "replacement_quality",
+        "replacement_role_quality",
+        "required_slots",
+        "starter_quality",
+        "starter_role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_primary_unit_item",
+      "expected": [
+        "fit_weight",
+        "importance_score",
+        "performance_confidence",
+        "performance_score",
+        "player_id",
+        "player_name",
+        "position_starts",
+        "role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_replacement_chain_item",
+      "expected": [
+        "adjusted_quality",
+        "adjusted_role_quality",
+        "availability_role",
+        "fit_type",
+        "fit_weight",
+        "importance_score",
+        "performance_confidence",
+        "performance_score",
+        "player_id",
+        "player_name",
+        "position_starts",
+        "replacement_rank",
+        "role_quality"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "D_absence_scenario_item",
+      "expected": [
+        "absent_player_id",
+        "absent_player_name",
+        "expected_replacement",
+        "player_importance",
+        "player_performance",
+        "player_role_quality",
+        "raw_replacement_gap",
+        "replacement_gap",
+        "replacement_loss"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "E_availability_impact",
+      "expected": [
+        "availability_source",
+        "day_status_fields",
+        "mode",
+        "note"
+      ],
+      "actual": []
+    },
+    {
+      "type": "SCHEMA_DRIFT",
+      "bucket": "model_factors",
+      "expected": [
+        "ATTACK_CORE_STRENGTH",
+        "AVAILABILITY_IMPACT",
+        "BENCH_STRENGTH",
+        "DEFENSE_CORE_STRENGTH",
+        "FORMATION_STABILITY",
+        "LINEUP_CONTINUITY",
+        "MIDFIELD_CORE_STRENGTH",
+        "RECENT10_LINEUP_CONTINUITY",
+        "RECENT5_LINEUP_CONTINUITY",
+        "REPLACEMENT_GAP",
+        "SQUAD_DEPTH",
+        "STARTING_XI_STRENGTH"
+      ],
+      "actual": []
+    }
+  ],
+  "strict_warnings": [],
+  "gate_status": "FAIL",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 0
+  "avg_team_depth_coverage_pct": null
 }
