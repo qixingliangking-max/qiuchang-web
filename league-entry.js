@@ -135,9 +135,9 @@
   // this same page in place without a duplicate auth call.
   let receivedEvent=false;
   sdk.auth.onAuthStateChange((event,session)=>{
-    if(event==='SIGNED_OUT'){
+    if(event==='INITIAL_SESSION' || event==='SIGNED_OUT'){
       receivedEvent=true;
-      useSession(null);
+      useSession(event==='SIGNED_OUT'?null:session);
     }else if(event==='SIGNED_IN'){
       receivedEvent=true;
       useSession(session);
