@@ -10,7 +10,18 @@
   // the single-date RLS-protected SELECT. The SELECT's database policy
   // independently enforces has_active_pro_access() for every row.
   // Private predictions are never rendered until the RPC also confirms Pro.
-  window.qcHomeEarlySession=Promise.resolve().then(()=>sdk.auth.getSession());
+  // The SDK's restored-session event can arrive before getSession clears a
+  // mobile auth lock. Both sources are SDK-authenticated session state.
+  let resolveSessionEvent;
+  const sessionEvent=new Promise(resolve=>{resolveSessionEvent=resolve;});
+  sdk.auth.onAuthStateChange?.((event,session)=>{
+    if(event==='INITIAL_SESSION'||event==='SIGNED_IN'||event==='SIGNED_OUT'){
+      resolveSessionEvent({data:{session:event==='SIGNED_OUT'?null:session},error:null});
+    }
+  });
+  window.qcHomeEarlySession=Promise.race([
+    Promise.resolve().then(()=>sdk.auth.getSession()),sessionEvent
+  ]);
   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{
     timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'
   }).formatToParts(new Date()).map(item=>[item.type,item.value]));
