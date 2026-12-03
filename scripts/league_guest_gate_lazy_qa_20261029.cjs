@@ -21,7 +21,7 @@ function boot({session=null,isPro=false,lateSession=false,latePro=false}={}){
   const document={
     getElementById(id){return elements['#'+id]||null;},
     querySelector(sel){return elements[sel]||null;},
-    querySelectorAll(sel){return sel==='[data-qc-member-nav="league"]'?leagueLinks:[];},
+    querySelectorAll(sel){return sel==='[data-qc-member-nav="league"],[data-qc-member-nav="curated"]'?leagueLinks:[];},
     body:{appendChild(el){
       requested.push(el.src);
       if(el.src.startsWith('league-archive-snapshot-v2.js')){
@@ -61,6 +61,7 @@ function boot({session=null,isPro=false,lateSession=false,latePro=false}={}){
     releasePro:val=>resolvePro?.({data:val,error:null}),
     signOut:()=>authCb('SIGNED_OUT',null),
     signIn:nextSession=>authCb('SIGNED_IN',nextSession),
+    initialSession:nextSession=>authCb('INITIAL_SESSION',nextSession),
     async settle(){for(let i=0;i<18;i++) await Promise.resolve();}
   };
 }
@@ -78,13 +79,14 @@ test('ordinary signed-in user sees Pro rights explanation, no archive scripts',a
  assert.equal(h.counters.rpc,1);assert.equal(h.requested.length,0);
  assert.ok(h.links.every(x=>!x.hidden));
 });
-test('server-verified Pro alone loads P3 helpers and archive in sequence',async()=>{
+test('server-verified Pro loads P3/P4 helpers before archive',async()=>{
  const h=boot({session:{user:{id:'pro'}},isPro:true});await h.settle();
  assert.equal(h.counters.rpc,1);
- assert.equal(h.requested.length,2);
+ assert.equal(h.requested.length,3);
  assert.equal(h.counters.archive,1);
  assert.match(h.requested[0],/^league-p3-public\.js/);
- assert.match(h.requested[1],/^league-archive-snapshot-v2\.js/);
+ assert.match(h.requested[1],/^league-p4-public\.js/);
+ assert.match(h.requested[2],/^league-archive-snapshot-v2\.js/);
  assert.equal(h.ctx.window.qcLeagueVerifiedAccess(),true);
  assert.ok(h.links.every(x=>!x.hidden));
 });
@@ -96,6 +98,16 @@ test('slow session shows login guidance without blocking eventual member reveal'
  h.releaseSession({user:{id:'late-basic'}});await h.settle();
  assert.match(h.root.innerHTML,/Pro会员专享/);
  assert.ok(h.links.every(x=>!x.hidden));
+});
+test('restored session event verifies member while getSession remains queued',async()=>{
+ const h=boot({lateSession:true,isPro:true});
+ h.initialSession({user:{id:'restored-pro'}});await h.settle();
+ assert.equal(h.counters.rpc,1);
+ assert.equal(h.counters.archive,1);
+ assert.equal(h.requested.length,3);
+ h.releaseSession(null);await h.settle();
+ assert.equal(h.counters.rpc,1,'late empty SDK read does not downgrade verified session');
+ assert.equal(h.counters.archive,1);
 });
 test('sign out while Pro RPC is in-flight cancels protected script loading',async()=>{
  const h=boot({session:{user:{id:'pro'}},latePro:true});
@@ -125,11 +137,11 @@ test('all customer-facing links default hidden; shared session reveals them',()=
    const links=[...source.matchAll(/<a[^>]*href="league\.html"[^>]*>联赛档案<\/a>/g)];
    assert.ok(links.length>0,file);
    assert.match(source,/id="qcMemberNavGuestGuard"/,file);
-   assert.match(source,/a\[data-qc-member-nav="league"\]\[hidden\]\{display:none!important\}/,file);
+   assert.match(source,/\.drawer a\[data-qc-member-nav\]\[hidden\]\{display:none!important\}/,file);
    assert.ok(links.every(x=>x[0].includes('data-qc-member-nav="league"')&&
      x[0].includes('hidden')&&x[0].includes('display:none')),file);
  }
- assert.ok(app.includes("const leagueLinks=[...document.querySelectorAll('[data-qc-member-nav=\"league\"]')]"));
+ assert.ok(app.includes("document.querySelectorAll('[data-qc-member-nav=\"league\"],[data-qc-member-nav=\"curated\"]')"));
  assert.match(app,/link\.hidden=!loggedIn/);
 });
 
@@ -137,13 +149,13 @@ test('returning Pro within same tab re-initializes archive without duplicate scr
  const h=boot({session:{user:{id:'pro'}},isPro:true});
  await h.settle();
  assert.equal(h.counters.archive,1);
- assert.equal(h.requested.length,2);
+ assert.equal(h.requested.length,3);
  h.signOut();
  await h.settle();
  assert.match(h.root.innerHTML,/请先登录/);
  h.signIn({user:{id:'pro'}});
  await h.settle();
  assert.equal(h.counters.archive,2,'directory is reinitialized for renewed session');
- assert.equal(h.requested.length,2,'modules reused, not fetched again');
+ assert.equal(h.requested.length,3,'modules reused, not fetched again');
  assert.ok(h.ctx.window.qcLeagueVerifiedAccess());
 });
