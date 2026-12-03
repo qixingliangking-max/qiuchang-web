@@ -57,6 +57,10 @@
       return "CB";
     }
     if(usual===2){
+      if(back===5 && y!=null && y<=0.55){
+        if(x!=null && x<=0.24) return "RB_RWB";
+        if(x!=null && x>=0.76) return "LB_LWB";
+      }
       if(back===3 && (y==null?0:y)>=0.50 && (y==null?0:y)<=0.72){
         if(x!=null && x<=0.24) return "RB_RWB";
         if(x!=null && x>=0.76) return "LB_LWB";
@@ -407,6 +411,32 @@
       var req=modeInt(mm);
       if(req>0) slots.push({position_code:pos,required_slots:req,avg_slots:roundN(avg(all),2)});
     });
+    // Independent per-position modes can add up to fewer than eleven when
+    // several formations share the same frequency. Use one real, complete
+    // starting XI from the modal formation as the representative structure.
+    if(sum(slots.map(function(s){ return s.required_slots; }))!==11){
+      var complete=mainMatches.map(function(l){
+        var starters=byMatch.get(String(l.match_id))||[];
+        var counts=POS.map(function(pos){ return starters.filter(function(r){ return r.actual_position===pos; }).length; });
+        return {lineup:l,counts:counts};
+      }).filter(function(v){ return sum(v.counts)===11; });
+      if(complete.length){
+        var target=POS.map(function(pos){
+          return avg(mainMatches.map(function(l){
+            return (byMatch.get(String(l.match_id))||[]).filter(function(r){ return r.actual_position===pos; }).length;
+          }));
+        });
+        complete.sort(function(a,b){
+          var da=sum(a.counts.map(function(v,i){ return Math.abs(v-target[i]); }));
+          var db=sum(b.counts.map(function(v,i){ return Math.abs(v-target[i]); }));
+          return da-db || lexical(String(b.lineup.kickoff_at||b.lineup.match_date),String(a.lineup.kickoff_at||a.lineup.match_date));
+        });
+        slots=POS.map(function(pos,i){
+          var prior=slots.find(function(s){ return s.position_code===pos; });
+          return complete[0].counts[i]>0 ? {position_code:pos,required_slots:complete[0].counts[i],avg_slots:prior?prior.avg_slots:roundN(target[i],2)} : null;
+        }).filter(Boolean);
+      }
+    }
 
     var depth=[];
     slots.forEach(function(s){
