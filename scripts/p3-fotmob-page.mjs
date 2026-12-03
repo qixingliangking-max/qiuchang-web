@@ -34,8 +34,11 @@ export async function fetchLeagueFixtures(leagueId, season) {
 }
 
 export async function fetchMatchDetails(match) {
-  if (!match.page_url) throw new Error('FotMob match page URL missing');
-  const props = await fetchPage(match.page_url);
+  const id = String(match.source_match_id ?? '');
+  if (!/^\d+$/.test(id)) throw new Error('FotMob match ID missing or invalid');
+  // Rivalry URLs select the latest fixture on the server; their #matchId is
+  // handled only in the browser. The ID route redirects to the exact fixture.
+  const props = await fetchPage(`/match/${id}`);
   if (String(props.general?.matchId) !== String(match.source_match_id)) {
     throw new Error(`FotMob match ID mismatch: expected ${match.source_match_id}, received ${props.general?.matchId}`);
   }

@@ -72,7 +72,7 @@ for(const m of scopedFinished){
   const kickoff=m?.status?.utcTime||null;
   matches.push({
     source_match_id:String(m.id),
-    page_url:m.pageUrl,
+    page_url:'/match/'+String(m.id),
     match_id:'fotmob:'+String(m.id),
     home_team:home,
     away_team:away,

@@ -24,7 +24,7 @@ for (const m of all) {
   const key=identity(m.status.utcTime,home,away);
   if (already.has(key)) continue;
   if (unique.has(key)) throw new Error(`Duplicate new fixture ${m.id}`);
-  unique.set(key,{source_match_id:String(m.id),page_url:m.pageUrl,match_id:`fotmob:${m.id}`,
+  unique.set(key,{source_match_id:String(m.id),page_url:`/match/${m.id}`,match_id:`fotmob:${m.id}`,
     home_team:home,away_team:away,match_date:m.status.utcTime.slice(0,10),kickoff_at:m.status.utcTime,round:String(m.round)});
 }
 const matches=[...unique.values()].sort((a,b)=>a.kickoff_at.localeCompare(b.kickoff_at));
