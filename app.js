@@ -2896,8 +2896,25 @@ async function loadJcFrontend(){
     // Pro predictions upgrade this same table in qcApplyMemberAccess only after
     // the server approves access. A missing public file retains the full
     // existing date/Pro fallback; this is never a shortcut to private rows.
-    const fastPublic=initialDate===candidateDate && candidatePublicSchedulePromise
-      ? await qcAuthDeadline(candidatePublicSchedulePromise,1600) : null;
+    // Race the complete authorized snapshot with the public schedule instead
+    // of serially delaying a returning Pro member behind the public manifest.
+    const earlyMember=initialDate===window.qcHomeEarlyProDate && window.qcHomeEarlyProSnapshotPromise
+      ? Promise.all([accessPromise,window.qcHomeEarlyProSnapshotPromise]).then(([a,r])=>{
+          if(!a?.isPro || !r || r.business_date!==initialDate ||
+             Number(r.match_count)<=0 || Number(r.model_count)!==Number(r.match_count) ||
+             r.payload?.rows?.length!==Number(r.match_count))return null;
+          if(window.qcPageSessionSnapshot && window.qcPageSessionSnapshot.data?.session?.user?.id!==a.userId)return null;
+          if(!r.payload.rows.every(m=>m?.id&&jcBusinessDate(m)===initialDate&&
+             m.jc_model_outputs?.some(x=>x.stage==='FINAL'&&x.is_locked&&x.is_current)))return null;
+          return qcCacheProOverviewSnapshot(r);
+        }).catch(()=>null) : null;
+    const publicFirst=initialDate===candidateDate && candidatePublicSchedulePromise
+      ? candidatePublicSchedulePromise : null;
+    const firstReady=earlyMember&&publicFirst
+      ? Promise.race([earlyMember.then(v=>v?.data?.length?v:publicFirst),
+          publicFirst.then(v=>v?.data?.length?v:earlyMember)])
+      : (earlyMember||publicFirst);
+    const fastPublic=firstReady?await qcAuthDeadline(firstReady,1600):null;
     if(fastPublic && !fastPublic.timeout && !fastPublic.value?.error &&
        Array.isArray(fastPublic.value?.data) && fastPublic.value.data.length){
       initialCurrent=fastPublic;
@@ -3842,7 +3859,7 @@ async function loadJcFrontend(){
       const token=loadToken;
       try{
         const current=await fetchOverviewDatePreferred(ds);
-        if(token!==loadToken || selectedDate!==ds) return;
+        if(token!==loadToken || selectedDate!==ds || epoch!==qcMemberAuthEpoch) return;
         const authorized=(!current?.error && Array.isArray(current?.data) &&
           current.data.length>0 && current.data.some(m=>
             Array.isArray(m.jc_model_outputs) && m.jc_model_outputs.length>0));

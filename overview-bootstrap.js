@@ -114,6 +114,10 @@
     window.qcFetchProOverviewDate=async function(dateStr){
       const ds=String(dateStr||'');
       if(onOverview()){
+        // Never wait behind a heavier history bundle when the one-day
+        // authenticated snapshot is already in flight or available.
+        if(ds===window.qcHomeEarlyProDate && window.qcHomeEarlyProSnapshotPromise)
+          return oldPro(dateStr);
         const entry=cache.get(ds);
         // The day's public+Pro bootstrap may already be in flight. Share that
         // request instead of issuing a second protected-snapshot roundtrip.

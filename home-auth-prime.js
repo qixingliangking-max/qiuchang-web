@@ -1,15 +1,14 @@
-/* Lightweight homepage auth: same two checks as September's original
-   implementation. Member predictions remain server-protected. */
+/* Homepage fast path: the date-specific RLS-protected read proves Pro access
+   when a row is returned. An absent row still requires the normal Pro RPC. */
 (()=>{
   'use strict';
   const cards=document.getElementById('jcLiveCards');
   const sdk=window.qcSupabase;
   if(!cards || !sdk) return;
 
-  // Reuse the one SDK session, then overlap the membership RPC and
-  // the single-date RLS-protected SELECT. The SELECT's database policy
-  // independently enforces has_active_pro_access() for every row.
-  // Private predictions are never rendered until the RPC also confirms Pro.
+  // Reuse one SDK session. The authenticated SELECT policy independently
+  // enforces has_active_pro_access() for every returned row. No local hint
+  // can authorize protected predictions; an empty result proves nothing.
   // The SDK's restored-session event can arrive before getSession clears a
   // mobile auth lock. Both sources are SDK-authenticated session state.
   let resolveSessionEvent;
@@ -53,6 +52,16 @@
       const session=sessionData?.session||null;
       if(!session) return {loggedIn:false,isPro:false};
       knownUserId=session.user?.id||null;
+      const record=await window.qcHomeEarlyProSnapshotPromise;
+      // RLS on this table admits ONLY authenticated active Pro users.
+      // Never treat an empty result, network error or navigation hint as proof.
+      if(record?.business_date===proDay && Array.isArray(record.payload?.rows)){
+        const current=window.qcPageSessionSnapshot;
+        if(!validMember || (current && current.data?.session?.user?.id!==knownUserId))
+          return {loggedIn:false,isPro:false,verificationPending:true};
+        window.qcNoteProAccess?.(knownUserId,true);
+        return {loggedIn:true,isPro:true,userId:knownUserId};
+      }
       const {data:isPro,error:proError}=await (window.qcGetPageProAccess?window.qcGetPageProAccess():sdk.rpc('has_active_pro_access'));
       if(proError) throw proError;
       return {loggedIn:true,isPro:isPro===true,userId:knownUserId};
@@ -63,16 +72,16 @@
     }
   })();
 
-  // The 4s budget controls only the user-facing slow-network notice.
-  // It must never throw away the eventual success or force a second query.
+  // A slow protected read may show a neutral notice, but never discard a
+  // later successful server authorization.
   window.qcHomeEarlyAccessPromise=check;
   const timer=setTimeout(()=>{
     if(cards.dataset.qcAuthPaintReady==='1') return;
     const meta=document.getElementById('jcPredictionMeta');
-    if(meta) meta.textContent='连接较慢，正在继续确认会员';
+    if(meta) meta.textContent='连接较慢，正在读取赛事';
     if(cards.dataset.qcEarlyProPainted!=='1'){
       cards.innerHTML='<div class="profile-card" role="status">'+
-        '会员验证响应较慢，仍在继续加载。 '+
+        '赛事数据响应较慢，仍在继续加载。 '+
         '<button type="button" id="qcRetryMemberStatus" class="btn btn-outline">重新验证</button></div>';
       const retry=cards.querySelector('#qcRetryMemberStatus');
       if(retry)retry.onclick=()=>cards.__qcRetryMemberAccess?.();
@@ -171,8 +180,12 @@
 
   // A signed-out event must invalidate an in-flight early paint.
   let validMember=true;
-  sdk.auth.onAuthStateChange?.(event=>{
-    if(event!=='SIGNED_OUT')return;
+  let observedUser=null;
+  sdk.auth.onAuthStateChange?.((event,session)=>{
+    const next=session?.user?.id||null;
+    const changed=observedUser&&next&&observedUser!==next;
+    if(next)observedUser=next;
+    if(event!=='SIGNED_OUT'&&!changed)return;
     validMember=false;
     window.qcHomeEarlyProValidatedRecord=null;
     if(cards.dataset.qcEarlyProPainted==='1'){
@@ -181,9 +194,14 @@
     }
   });
   window.qcHomeEarlyProSnapshotPromise.then(async record=>{
-    if(!validMember || cards.dataset.qcAuthPaintReady==='1')return;
+    if(!validMember)return;
     const access=await window.qcHomeEarlyAccessPromise;
-    if(!access?.isPro || !validMember || cards.dataset.qcAuthPaintReady==='1')return;
+    if(!access?.isPro || !validMember)return;
+    // Keep the main renderer authoritative once it has a real table, but
+    // never let a neutral placeholder suppress this verified fast paint.
+    if(cards.dataset.qcAuthPaintReady==='1' && cards.querySelector('.jc-overview-row[data-match-id]'))return;
+    const selected=new URLSearchParams(location.search).get('date')||calendarDay;
+    if(selected!==proDay)return;
     const markup=quickPredictionTable(record);
     if(!markup)return; // Partial/no FINAL: existing complete public path takes over.
     window.qcHomeEarlyProValidatedRecord=record;
