@@ -7,7 +7,6 @@ window.QC_CURATED_AVAILABLE_DATES=window.QC_CURATED_AVAILABLE_DATES||[];
 window.QC_CURATED_DAY_LOADING=window.QC_CURATED_DAY_LOADING||{};
 var cachePrefix='qcda-curated-approved-v24:';
 function restoreVerifiedDay(day){
- if(window.qcCuratedMemberManaged)return false;
  try{
   var raw=localStorage.getItem(cachePrefix+day);
   if(!raw)return false;
@@ -23,7 +22,6 @@ function restoreVerifiedDay(day){
  }catch(e){return false;}
 }
 function rememberVerifiedDay(day,pack){
- if(window.qcCuratedMemberManaged)return;
  try{localStorage.setItem(cachePrefix+day,JSON.stringify({at:Date.now(),pack:pack}));}catch(e){}
 }
 function updated(day){
@@ -88,12 +86,6 @@ function buildAddonEntry(day,g){
  })};
 }
 async function rpc(name,args){
- // Official member page uses authenticated server-authorized data only.
- // Preserve independent legacy/test clients without changing their interfaces.
- if(window.qcCuratedMemberManaged){
-  if(typeof window.qcCuratedMemberRead!=='function')throw Error('PRO_REQUIRED');
-  return window.qcCuratedMemberRead(name,args);
- }
  var url=(window.QC_SUPABASE_URL||'').replace(/\/$/,'')+'/rest/v1/rpc/'+name;
  var key=window.QC_SUPABASE_PUBLISHABLE_KEY;
  if(!url||!key)throw Error('Supabase public config missing');
@@ -255,7 +247,7 @@ function recentDays(){
 }
 var refreshActive=false;
 async function refresh(){
- if(refreshActive||(window.qcCuratedMemberManaged&&!window.qcCuratedVerifiedAccess?.()))return;
+ if(refreshActive)return;
  refreshActive=true;
  try{
   var days=recentDays();
@@ -323,15 +315,14 @@ window.QC_CURATED_RETRY_DAY=function(day){
 };
 var cached=restoreVerifiedDay(initialDay);
 window.QC_CURATED_DB_READY=cached?Promise.resolve(true):
- fetchSelectedDay(initialDay).catch(function(error){if(window.qcCuratedMemberManaged){window.QC_CURATED_INITIAL_ERROR=String(error);return false;}return new Promise(function(resolve){
+ fetchSelectedDay(initialDay).catch(function(){return new Promise(function(resolve){
   setTimeout(function(){fetchSelectedDay(initialDay).then(resolve).catch(function(error){
    window.QC_CURATED_INITIAL_ERROR=String(error);
    resolve(false);
   });},350);
  });});
 if(cached)setTimeout(function(){window.QC_CURATED_RETRY_DAY(initialDay);},120);
-window.QC_CURATED_DB_READY.then(function(ok){
- if(window.qcCuratedMemberManaged&&(!ok||!window.qcCuratedVerifiedAccess?.()))return;
+window.QC_CURATED_DB_READY.then(function(){
  setTimeout(refresh,2500);
  loadAvailableDates().then(function(dates){
   setTimeout(function(){warmHistoricalDays(dates);},4000);

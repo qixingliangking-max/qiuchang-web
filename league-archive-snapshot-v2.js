@@ -530,7 +530,7 @@
     });
   }
 
-  async function setup(expectedEpoch,initialRows){
+  async function setup(expectedEpoch){
     const root=$('#leagueRecordRoot');
     const valid=()=>!window.qcLeagueGateManaged ||
       (window.qcLeagueVerifiedAccess?.()===true &&
@@ -554,9 +554,7 @@
         }
       }
       // RLS still independently enforces the Pro entitlement on this table.
-      // Managed entry already received the server-authorized directory.
-      // Standalone legacy entry retains its existing protected read.
-      const snapRes=managed&&Array.isArray(initialRows)?{data:initialRows,error:null}:await window.qcSupabase
+      const snapRes=await window.qcSupabase
         .from('league_archive_snapshots')
         .select('competition_id,season,code,name_cn,name_en,country_cn,tier,season_cycle,priority,matches_played,total_goals,avg_total_goals,home_wins,draws,away_wins,generated_at')
         .eq('is_current',true)
@@ -573,7 +571,6 @@
       }
       if(snapRes.error) throw snapRes.error;
 
-      leagueSnapshotCache.clear();
       const rows=(snapRes.data||[]).slice().sort((a,b)=>{
         const au=['UEFA_UCL','UEFA_UEL','UEFA_UNL'].includes(a.code)?0:1;
         const bu=['UEFA_UCL','UEFA_UEL','UEFA_UNL'].includes(b.code)?0:1;

@@ -478,7 +478,7 @@ function qcGetSharedSession(forceFresh=false){
     // Neither route grants Pro: has_active_pro_access remains mandatory.
     const sdkRead=(window.qcHomeEarlySession
       ? Promise.resolve(window.qcHomeEarlySession)
-      : (window.qcReadPageSession ? window.qcReadPageSession() : Promise.resolve().then(()=>window.qcSupabase.auth.getSession())))
+      : Promise.resolve().then(()=>window.qcSupabase.auth.getSession()))
       .catch(error=>({data:{session:null},error}));
     qcSharedSessionPromise=Promise.race([sdkRead,qcInitialAuthEventPromise]);
   }
@@ -521,7 +521,7 @@ async function qcGetAccessState(force=false,_unusedBundle=null){
         if(!session) return {loggedIn:false,isPro:false};
         knownUserId=session.user?.id||null;
         const {data:isPro,error:proError}=
-          await (window.qcGetPageProAccess?window.qcGetPageProAccess(force):window.qcSupabase.rpc('has_active_pro_access'));
+          await window.qcSupabase.rpc('has_active_pro_access');
         if(proError) throw proError;
         return {loggedIn:true,isPro:isPro===true,userId:session.user?.id||null};
       })(),4000);
@@ -2716,9 +2716,8 @@ async function loadJcFrontend(){
   // Protected models are still rendered by the existing checked-access path.
   accessPromise.then(earlyAccess=>{
     if(cards.dataset.qcAuthPaintReady==='1') return;
-    const pending=cards.textContent?.includes('正在确认登录状态')||cards.dataset.qcInitialPlaceholder==='1';
-    if(!pending||cards.dataset.qcEarlyProPainted==='1') return;
-    delete cards.dataset.qcInitialPlaceholder;
+    const pending=cards.textContent?.includes('正在确认登录状态');
+    if(!pending) return;
     const meta=$('#jcPredictionMeta');
     if(earlyAccess?.verificationPending){
       if(meta) meta.textContent='会员状态暂时无法验证';
@@ -2728,8 +2727,9 @@ async function loadJcFrontend(){
       const retry=cards.querySelector('#qcRetryMemberStatus');
       if(retry) retry.onclick=()=>cards.__qcRetryMemberAccess?.();
     }else if(earlyAccess?.isPro){
-      if(meta) meta.textContent='';
-      cards.innerHTML='<div class="jc-review-empty" role="status">正在读取当日赛事…</div>';
+      if(meta) meta.textContent='会员已验证';
+      cards.innerHTML='<div class="profile-card" role="status">'+
+        '会员已验证，正在载入今日赛事…</div>';
     }else{
       if(meta) meta.textContent='';
       cards.innerHTML=qcPremiumGateHtml(earlyAccess||{},'prediction','today');
@@ -2896,25 +2896,8 @@ async function loadJcFrontend(){
     // Pro predictions upgrade this same table in qcApplyMemberAccess only after
     // the server approves access. A missing public file retains the full
     // existing date/Pro fallback; this is never a shortcut to private rows.
-    // Race the complete authorized snapshot with the public schedule instead
-    // of serially delaying a returning Pro member behind the public manifest.
-    const earlyMember=initialDate===window.qcHomeEarlyProDate && window.qcHomeEarlyProSnapshotPromise
-      ? Promise.all([accessPromise,window.qcHomeEarlyProSnapshotPromise]).then(([a,r])=>{
-          if(!a?.isPro || !r || r.business_date!==initialDate ||
-             Number(r.match_count)<=0 || Number(r.model_count)!==Number(r.match_count) ||
-             r.payload?.rows?.length!==Number(r.match_count))return null;
-          if(window.qcPageSessionSnapshot && window.qcPageSessionSnapshot.data?.session?.user?.id!==a.userId)return null;
-          if(!r.payload.rows.every(m=>m?.id&&jcBusinessDate(m)===initialDate&&
-             m.jc_model_outputs?.some(x=>x.stage==='FINAL'&&x.is_locked&&x.is_current)))return null;
-          return qcCacheProOverviewSnapshot(r);
-        }).catch(()=>null) : null;
-    const publicFirst=initialDate===candidateDate && candidatePublicSchedulePromise
-      ? candidatePublicSchedulePromise : null;
-    const firstReady=earlyMember&&publicFirst
-      ? Promise.race([earlyMember.then(v=>v?.data?.length?v:publicFirst),
-          publicFirst.then(v=>v?.data?.length?v:earlyMember)])
-      : (earlyMember||publicFirst);
-    const fastPublic=firstReady?await qcAuthDeadline(firstReady,1600):null;
+    const fastPublic=initialDate===candidateDate && candidatePublicSchedulePromise
+      ? await qcAuthDeadline(candidatePublicSchedulePromise,1600) : null;
     if(fastPublic && !fastPublic.timeout && !fastPublic.value?.error &&
        Array.isArray(fastPublic.value?.data) && fastPublic.value.data.length){
       initialCurrent=fastPublic;
@@ -3619,7 +3602,7 @@ async function loadJcFrontend(){
         : accessDisplayPhase==='unavailable'
         ? '会员状态暂时无法验证'
         : accessDisplayPhase==='verifying'
-        ? ''
+        ? (window.qcOverviewKnownGuestFirstPaint ? '' : '正在确认登录状态…')
         : selectedDate===today && !dateRows.length
         ? '当日暂无赛程'
         : selectedDate>today && !dateRows.length
@@ -3691,7 +3674,7 @@ async function loadJcFrontend(){
         if(!alreadyVisible) qcReconcileOverviewTable(cards,
           window.qcOverviewKnownGuestFirstPaint
             ? qcPremiumGateHtml({loggedIn:false,isPro:false},'prediction','today')
-            : '<div class="jc-review-empty" role="status" aria-live="polite">正在读取当日赛事…</div>');
+            : '<div class="profile-card" role="status" aria-live="polite">正在确认登录状态…</div>');
       }else if(predictionRestricted){
         // The login/subscription gate depends only on verified access.
         // No-fixture days and public schedule failures must not hide it.
@@ -3859,7 +3842,7 @@ async function loadJcFrontend(){
       const token=loadToken;
       try{
         const current=await fetchOverviewDatePreferred(ds);
-        if(token!==loadToken || selectedDate!==ds || epoch!==qcMemberAuthEpoch) return;
+        if(token!==loadToken || selectedDate!==ds) return;
         const authorized=(!current?.error && Array.isArray(current?.data) &&
           current.data.length>0 && current.data.some(m=>
             Array.isArray(m.jc_model_outputs) && m.jc_model_outputs.length>0));
@@ -6077,8 +6060,7 @@ async function setupAuthNav(){
     const loggedIn=Boolean(session?.user);
     // This feature is discoverable after sign-in, never before session
     // confirmation. Access to league data itself remains Pro/RLS-gated.
-    if(window.qcPaintMemberNav)window.qcPaintMemberNav(session);
-    else for(const link of memberLinks){
+    for(const link of memberLinks){
       link.hidden=!loggedIn;
       link.style.display=loggedIn?'':'none';
     }
@@ -6087,9 +6069,8 @@ async function setupAuthNav(){
     if(profileLink){profileLink.hidden=!loggedIn;profileLink.style.display=loggedIn?'block':'none';}
     if(logoutLink){logoutLink.hidden=!loggedIn;logoutLink.style.display=loggedIn?'block':'none';}
   };
-  // Do not reset a session already restored by the lightweight shared client.
-  if(window.qcPageSessionSnapshot && !window.qcPageSessionSnapshot.error)
-    apply(window.qcPageSessionSnapshot.data.session);
+  // Hide protected navigation immediately, before Safari resolves a session.
+  apply(null);
   if(logoutLink){
     logoutLink.textContent='退出登录';
     logoutLink.onclick=async e=>{
@@ -6099,10 +6080,10 @@ async function setupAuthNav(){
       location.href='index.html';
     };
   }
-  let eventSeen=false;
-  window.qcSupabase.auth.onAuthStateChange((_event,session)=>{eventSeen=true;apply(session);});
   const {data,error}=await qcGetSharedSession();
-  if(!eventSeen&&!error)apply(data?.session||null);
+  apply(!error?data?.session:null);
+  // An expired or restored session must update the menu without a page reload.
+  window.qcSupabase.auth.onAuthStateChange((_event,session)=>apply(session));
 }
 
 function qcEnsureDesktopRedeemModal(){
@@ -6242,13 +6223,10 @@ async function setupAuthTickerVisibility(){
     document.body.classList.toggle('qc-ticker-authenticated',Boolean(session));
   };
 
-  // Football's early confirmed session may already have painted the ticker.
-  // Do not reset it to guest during the second cosmetic initializer.
-  if(!document.documentElement.dataset.qcFootballAuth)
-    document.body.classList.remove('qc-ticker-authenticated');
+  document.body.classList.remove('qc-ticker-authenticated');
 
   const {data,error}=await qcGetSharedSession();
-  if(!error && data)apply(data.session);
+  apply(!error && data ? data.session : null);
 
   window.qcSupabase.auth.onAuthStateChange((_event,session)=>{
     apply(session);
@@ -6329,9 +6307,8 @@ async function setupDesktopAccountNav(){
     };
   }
 
-  // Reuse the early SDK-verified navigation without flashing guest controls.
-  if(window.qcPageSessionSnapshot&&!window.qcPageSessionSnapshot.error)
-    apply(window.qcPageSessionSnapshot.data.session);
+  // Start with a safe guest navigation, then reuse the single shared session.
+  apply(null);
   let authEventObserved=false;
   window.qcSupabase.auth.onAuthStateChange((event,session)=>{
     if(!['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','TOKEN_REFRESHED','USER_UPDATED'].includes(event))return;
@@ -6342,7 +6319,7 @@ async function setupDesktopAccountNav(){
   });
   try{
     const {data,error}=await qcGetSharedSession();
-    if(!authEventObserved&&!error&&data) apply(data.session);
+    if(!authEventObserved) apply(!error?data?.session:null);
   }catch(err){
     console.warn('顶部账号状态读取失败',err);
   }

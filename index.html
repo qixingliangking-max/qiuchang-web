@@ -7,18 +7,17 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20261008logo3">
   <title>球场档案｜今日速览</title>
   <link rel="preconnect" href="https://oqtloldkfjxildoribkf.supabase.co" crossorigin>
-  <script defer src="overview-live-static.js?v=20261204publicwarm1"></script>
   <link rel="stylesheet" href="styles.css?v=20261117androidoverview1">
   <link rel="stylesheet" href="footer-compact.css?v=20261010footer1">
   <!-- Start fetching deferred dependencies early; keep execution order after HTML parsing. -->
   <script defer src="assets/vendor/supabase-js-2.117.3.js"></script>
   <script defer src="supabase-config.js"></script>
-  <script defer src="supabase-client.js?v=20261204homefast5"></script>
-  <script defer src="home-auth-prime.js?v=20261204homefast5"></script>
+  <script defer src="supabase-client.js?v=20260927autologin1"></script>
+  <script defer src="home-auth-prime.js?v=20261203sessionrace1"></script>
   <script defer src="assets/team-logos/catalog.js?v=20261027crestshared1"></script>
-  
-  <script defer src="app.js?v=20261204homefast5"></script>
-  <script defer src="overview-bootstrap.js?v=20261204homefast5"></script>
+  <script defer src="overview-live-static.js?v=20261129datefix1"></script>
+  <script defer src="app.js?v=20261203handicap90v2"></script>
+  <script defer src="overview-bootstrap.js?v=20261017historyfast2"></script>
   <!-- Static review rows must respond before the deferred app bundle loads. -->
   <script>
 (function(){
@@ -222,9 +221,9 @@
       <div class="section-title jc-home-section-title jc-prediction-heading">
         <span class="bar"></span>
         <span id="jcPredictionTitle">今日预测</span>
-        <span class="section-meta" id="jcPredictionMeta"></span>
+        <span class="section-meta" id="jcPredictionMeta">正在确认登录状态…</span>
       </div>
-      <div class="jc-live-cards" id="jcLiveCards" data-qc-initial-placeholder="1"><div class="jc-review-empty" role="status" aria-live="polite">正在读取当日赛事…</div></div>
+      <div class="jc-live-cards" id="jcLiveCards"><div class="profile-card" role="status" aria-live="polite">正在确认登录状态…</div></div>
 <script>
 /* Anonymous display fast path only. Entitlements remain server verified. */
 (function(){
