@@ -192,5 +192,11 @@
     }
   };
   window.qcFetchLiveScheduleDate=qcFetchLiveScheduleDate;
+  // Start the small public manifest before heavyweight deferred app/auth
+  // initialization. Reuse its existing promise and 12-second cache; do not
+  // read member data or render anything here.
+  if(typeof location!=='undefined' && /^(?:\/|\/index\.html|\/football\.html)$/.test(location.pathname)){
+    loadManifest(false).catch(()=>{});
+  }
 
 })();
