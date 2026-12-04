@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '30 4,16 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/p3-refresh-scheduled.yml'
+      - '.github/p3-round-repair-trigger.txt'
 
 permissions:
   contents: write
@@ -41,10 +46,22 @@ jobs:
           node --check scripts/p3-offline-builder-core.js
           node --check scripts/p3-promotion-gate.mjs
 
-      - name: Check 24 competitions and refresh only changed leagues
+      - name: Check all competitions and refresh only changed leagues
+        if: github.event_name != 'push'
         run: node scripts/p3-refresh-all.mjs
 
+      - name: Recover English and Saudi latest finished-round gaps
+        if: github.event_name == 'push'
+        run: |
+          set +e
+          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/ENG_PL-2026-27.json
+          eng=$?
+          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/SAU_PL-2026-27.json
+          sau=$?
+          if [ "$eng" -ne 0 ] || [ "$sau" -ne 0 ]; then exit 1; fi
+
       - name: Commit successful refreshes and reports
+        if: always() && !cancelled()
         run: |
           git config user.name "qiuchang-p3-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -61,6 +78,7 @@ jobs:
           fi
 
       - name: Enforce refresh isolation gates
+        if: github.event_name != 'push'
         run: |
           node - <<'NODE'
           const r=require('./internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json');
@@ -68,5 +86,18 @@ jobs:
           if(r.blocked_leagues>0 || r.results.some(x=>Number(x.exit_code)!==0)){
             console.error('Blocked leagues:',r.results.filter(x=>!['PROMOTED','NO_NEW_FINISHED'].includes(x.status)));
             process.exit(1);
+          }
+          NODE
+
+      - name: Verify targeted refresh gates
+        if: github.event_name == 'push'
+        run: |
+          node - <<'NODE'
+          const fs=require('fs');
+          for(const code of ['ENG_PL','SAU_PL']){
+            const r=JSON.parse(fs.readFileSync('internal-test/p3-refresh/'+code+'-2026-27-last-run.json','utf8'));
+            console.log(code,r.status,r.mapped_finished,r.gate_status,r.collection_coverage_pct);
+            if(!['PROMOTED','NO_NEW_FINISHED'].includes(r.status))process.exit(1);
+            if(r.status==='PROMOTED'&&(r.gate_status!=='PASS'||Number(r.collection_coverage_pct)!==100||r.strict_errors||r.collection_failures))process.exit(1);
           }
           NODE
