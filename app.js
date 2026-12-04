@@ -478,7 +478,7 @@ function qcGetSharedSession(forceFresh=false){
     // Neither route grants Pro: has_active_pro_access remains mandatory.
     const sdkRead=(window.qcHomeEarlySession
       ? Promise.resolve(window.qcHomeEarlySession)
-      : Promise.resolve().then(()=>window.qcSupabase.auth.getSession()))
+      : (window.qcReadPageSession ? window.qcReadPageSession() : Promise.resolve().then(()=>window.qcSupabase.auth.getSession())))
       .catch(error=>({data:{session:null},error}));
     qcSharedSessionPromise=Promise.race([sdkRead,qcInitialAuthEventPromise]);
   }
@@ -6069,8 +6069,9 @@ async function setupAuthNav(){
     if(profileLink){profileLink.hidden=!loggedIn;profileLink.style.display=loggedIn?'block':'none';}
     if(logoutLink){logoutLink.hidden=!loggedIn;logoutLink.style.display=loggedIn?'block':'none';}
   };
-  // Hide protected navigation immediately, before Safari resolves a session.
-  apply(null);
+  // Do not reset a session already restored by the lightweight shared client.
+  if(window.qcPageSessionSnapshot && !window.qcPageSessionSnapshot.error)
+    apply(window.qcPageSessionSnapshot.data.session);
   if(logoutLink){
     logoutLink.textContent='退出登录';
     logoutLink.onclick=async e=>{
@@ -6080,10 +6081,10 @@ async function setupAuthNav(){
       location.href='index.html';
     };
   }
+  let eventSeen=false;
+  window.qcSupabase.auth.onAuthStateChange((_event,session)=>{eventSeen=true;apply(session);});
   const {data,error}=await qcGetSharedSession();
-  apply(!error?data?.session:null);
-  // An expired or restored session must update the menu without a page reload.
-  window.qcSupabase.auth.onAuthStateChange((_event,session)=>apply(session));
+  if(!eventSeen&&!error)apply(data?.session||null);
 }
 
 function qcEnsureDesktopRedeemModal(){
@@ -6307,8 +6308,9 @@ async function setupDesktopAccountNav(){
     };
   }
 
-  // Start with a safe guest navigation, then reuse the single shared session.
-  apply(null);
+  // Reuse the early SDK-verified navigation without flashing guest controls.
+  if(window.qcPageSessionSnapshot&&!window.qcPageSessionSnapshot.error)
+    apply(window.qcPageSessionSnapshot.data.session);
   let authEventObserved=false;
   window.qcSupabase.auth.onAuthStateChange((event,session)=>{
     if(!['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','TOKEN_REFRESHED','USER_UPDATED'].includes(event))return;

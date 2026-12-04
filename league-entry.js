@@ -108,7 +108,11 @@
         loginUrl,'立即登录');
       return;
     }
-    authorize(session,token);
+    // Preload public code, not member data. Execute modules only after Pro validation.
+    for(const src of ['league-p3-public.js?v=20261203p3round1','league-p4-public.js?v=20261202p4shadow1','league-archive-snapshot-v2.js?v=20261202p4shadow1']){
+      const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head.appendChild(link);
+    }
+    setTimeout(()=>{if(token===epoch&&activeUser===id)authorize(session,token);},0);
   }
   if(!sdk){
     display(null);
@@ -149,7 +153,7 @@
       '登录后可查看联赛档案。如已登录，正在继续确认账号状态。',
       loginUrl,'立即登录');
   },900);
-  Promise.resolve().then(()=>sdk.auth.getSession()).then(({data,error})=>{
+  (window.qcReadPageSession?window.qcReadPageSession():Promise.resolve().then(()=>sdk.auth.getSession())).then(({data,error})=>{
     clearTimeout(timer);
     if(receivedEvent) return;
     if(error) throw error;

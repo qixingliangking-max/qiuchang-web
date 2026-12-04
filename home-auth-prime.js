@@ -19,7 +19,7 @@
       resolveSessionEvent({data:{session:event==='SIGNED_OUT'?null:session},error:null});
     }
   });
-  window.qcHomeEarlySession=Promise.race([
+  window.qcHomeEarlySession=window.qcReadPageSession?window.qcReadPageSession():Promise.race([
     Promise.resolve().then(()=>sdk.auth.getSession()),sessionEvent
   ]);
   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{

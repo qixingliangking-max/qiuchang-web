@@ -87,7 +87,11 @@
   const token=++authEpoch;
   verified=false;showNav(session);hideCurated();
   if(!next){makeGate('请先登录','登录并开通 Pro 会员后，即可查看精选方案。',loginUrl,'立即登录');return;}
-  verify(token);
+  // Preload UI code only. Do not preload curated data or execute modules yet.
+  for(const src of ['internal-test/curated-db-direct-20261022.js?v=20261202officialstart1','internal-test/curated-lab-20261019.js?v=20261202officialstart1']){
+   const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head.appendChild(link);
+  }
+  setTimeout(()=>{if(token===authEpoch&&userId===next)verify(token);},0);
  }
  for(const id of ['navLogout','desktopLogout']){
   const b=$('#'+id);if(!b)continue;
@@ -105,12 +109,12 @@
  let receivedEvent=false;
  sdk.auth.onAuthStateChange((event,session)=>{
   if(event==='SIGNED_OUT'){receivedEvent=true;useSession(null);}
-  else if(event==='SIGNED_IN'){receivedEvent=true;useSession(session);}
+  else if(event==='INITIAL_SESSION'||event==='SIGNED_IN'){receivedEvent=true;useSession(session);}
  });
  const notice=setTimeout(()=>{
   if(!initialized)makeGate('正在确认登录状态','账号服务响应较慢；如未登录可前往登录页。',loginUrl,'前往登录');
  },1200);
- Promise.resolve().then(()=>sdk.auth.getSession()).then(({data,error})=>{
+ (window.qcReadPageSession?window.qcReadPageSession():Promise.resolve().then(()=>sdk.auth.getSession())).then(({data,error})=>{
   clearTimeout(notice);if(receivedEvent)return;if(error)throw error;
   useSession(data?.session||null);
  }).catch(err=>{
