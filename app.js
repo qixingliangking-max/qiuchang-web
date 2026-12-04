@@ -6242,10 +6242,13 @@ async function setupAuthTickerVisibility(){
     document.body.classList.toggle('qc-ticker-authenticated',Boolean(session));
   };
 
-  document.body.classList.remove('qc-ticker-authenticated');
+  // Football's early confirmed session may already have painted the ticker.
+  // Do not reset it to guest during the second cosmetic initializer.
+  if(!document.documentElement.dataset.qcFootballAuth)
+    document.body.classList.remove('qc-ticker-authenticated');
 
   const {data,error}=await qcGetSharedSession();
-  apply(!error && data ? data.session : null);
+  if(!error && data)apply(data.session);
 
   window.qcSupabase.auth.onAuthStateChange((_event,session)=>{
     apply(session);
@@ -6339,7 +6342,7 @@ async function setupDesktopAccountNav(){
   });
   try{
     const {data,error}=await qcGetSharedSession();
-    if(!authEventObserved) apply(!error?data?.session:null);
+    if(!authEventObserved&&!error&&data) apply(data.session);
   }catch(err){
     console.warn('顶部账号状态读取失败',err);
   }

@@ -151,11 +151,13 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     snapshot={data:{session:session||null},error};
     window.qcPageSessionSnapshot=snapshot;
     if(!error){
+      window.qcFootballPaintSession?.(session);
       paint(session);
       const memberPage=document.getElementById('leagueRecordRoot')||document.getElementById('curatedMemberGate')||document.getElementById('jcLiveCards');
       if(after&&!memberPage&&document.querySelectorAll('[data-qc-member-nav]').length)
         setTimeout(()=>{if(snapshot?.data?.session?.user?.id===after)window.qcGetPageProAccess().catch(()=>{});},0);
     }
+    if(error)window.qcFootballAuthUnavailable?.();
     if(resolveReady){
       clearTimeout(timer);
       const done=resolveReady;resolveReady=null;
