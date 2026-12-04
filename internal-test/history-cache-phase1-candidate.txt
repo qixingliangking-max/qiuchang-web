@@ -1,0 +1,79 @@
+// Candidate only: public, versioned, completed history; no private cache.
+const QC_FROZEN_PUBLIC_PREFIX='qc-public-frozen-history-v1:';
+function qcCanCacheFrozenPublic(ds,file,payload){
+  const version=String(file||'').match(/^data\/overview\/(\d{4}-\d{2}-\d{2})\.history\.v(\d+)\.json$/);
+  const count=Number(payload?.match_count);
+  return Boolean(version && version[1]===ds && Number(version[2])===Number(payload?.version) &&
+    payload?.business_date===ds && payload?.is_final===true && payload?.frozen===true &&
+    payload?.archived_for_browsing===true && Number.isInteger(count) && count>0 &&
+    Number(payload?.finished_count)===count && Array.isArray(payload?.rows) &&
+    payload.rows.length===count && new Set(payload.rows.map(m=>m?.id)).size===count &&
+    payload.rows.every(m=>m?.id && m.business_date===ds && jcScoreInfo(m).finished));
+}
+function qcReadFrozenPublicCache(ds,file){
+  try{
+    const value=JSON.parse(sessionStorage.getItem(QC_FROZEN_PUBLIC_PREFIX+ds)||'null');
+    return value?.file===file && qcCanCacheFrozenPublic(ds,file,value.payload) ? value.payload : null;
+  }catch(_){return null;}
+}
+function qcWriteFrozenPublicCache(ds,file,payload){
+  try{
+    if(!qcCanCacheFrozenPublic(ds,file,payload)) return;
+    const value=JSON.stringify({file,payload});
+    if(value.length>131072) return;
+    const key=QC_FROZEN_PUBLIC_PREFIX+ds;
+    const keys=[];
+    for(let i=0;i<sessionStorage.length;i++){
+      const k=sessionStorage.key(i);
+      if(k && k.startsWith(QC_FROZEN_PUBLIC_PREFIX) && k!==key) keys.push(k);
+    }
+    keys.sort();
+    while(keys.length>=6) sessionStorage.removeItem(keys.shift());
+    sessionStorage.setItem(key,value);
+  }catch(_){}
+}
+async function qcFetchFrozenOverviewDate(dateStr){
+  const key=String(dateStr||'');
+  let cached=qcFrozenOverviewRowsCache.get(key);
+  const resultFromCache=entry=>({data:entry.data,error:null,fromFrozen:true,
+    historyFinal:Boolean(entry.historyFinal),matchCount:entry.matchCount,
+    finishedCount:entry.finishedCount});
+  if(cached?.data) return resultFromCache(cached);
+  if(cached?.promise) return cached.promise;
+  const manifest=await qcLoadFrozenOverviewManifest();
+  const file=manifest?.dates?.[key];
+  if(!file) return null;
+  // Recheck after the shared manifest resolves; avoid duplicate cold reads.
+  cached=qcFrozenOverviewRowsCache.get(key);
+  if(cached?.data) return resultFromCache(cached);
+  if(cached?.promise) return cached.promise;
+  const promise=Promise.resolve().then(async()=>{
+    // Always consult the existing fresh manifest before accepting a stored version.
+    const saved=qcReadFrozenPublicCache(key,file);
+    if(saved) return saved;
+    const res=await fetch(file,{cache:'force-cache'});
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const payload=await res.json();
+    qcWriteFrozenPublicCache(key,file,payload);
+    return payload;
+  }).then(payload=>{
+    const rows=qcPrepareFrozenOverviewRows(payload?.rows||[]);
+    // Retain legacy rendering/fallback behavior for non-cacheable archives.
+    const finalFlag=payload?.is_final!==false &&
+      (!Number.isFinite(Number(payload?.match_count)) ||
+       Number(payload?.match_count)===rows.length) &&
+      rows.every(m=>jcScoreInfo(m).finished);
+    const matchCount=Number(payload?.match_count||rows.length);
+    const finishedCount=Number(payload?.finished_count||rows.length);
+    const entry={data:rows,savedAt:Date.now(),file,historyFinal:finalFlag,matchCount,finishedCount};
+    qcFrozenOverviewRowsCache.set(key,entry);
+    return resultFromCache(entry);
+  }).catch(error=>{
+    qcFrozenOverviewRowsCache.delete(key);
+    console.warn('读取历史冻结快照失败 '+key,error);
+    return null;
+  });
+  qcFrozenOverviewRowsCache.set(key,{promise,savedAt:Date.now(),file});
+  return promise;
+}
+
