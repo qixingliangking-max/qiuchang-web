@@ -1036,7 +1036,7 @@
       "home_team": "利雅得青年",
       "away_team": "达曼协作",
       "match_date": "2026-12-03",
-      "kickoff_at": "2026-12-03T14:40:00.000Z"
+      "kickoff_at": "2026-12-03T14:40:00Z"
     },
     {
       "source_match_id": "1000021484",
@@ -1045,7 +1045,16 @@
       "home_team": "布赖代合作",
       "away_team": "艾卜哈",
       "match_date": "2026-12-03",
-      "kickoff_at": "2026-12-03T14:45:00.000Z"
+      "kickoff_at": "2026-12-03T14:45:00Z"
+    },
+    {
+      "source_match_id": "1000021479",
+      "page_url": "/match/1000021479",
+      "match_id": "fotmob:1000021479",
+      "home_team": "利雅得新月",
+      "away_team": "德里耶",
+      "match_date": "2026-12-03",
+      "kickoff_at": "2026-12-03T17:30:00Z"
     }
   ]
 }
