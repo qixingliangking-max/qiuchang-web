@@ -2716,8 +2716,9 @@ async function loadJcFrontend(){
   // Protected models are still rendered by the existing checked-access path.
   accessPromise.then(earlyAccess=>{
     if(cards.dataset.qcAuthPaintReady==='1') return;
-    const pending=cards.textContent?.includes('正在确认登录状态');
-    if(!pending) return;
+    const pending=cards.textContent?.includes('正在确认登录状态')||cards.dataset.qcInitialPlaceholder==='1';
+    if(!pending||cards.dataset.qcEarlyProPainted==='1') return;
+    delete cards.dataset.qcInitialPlaceholder;
     const meta=$('#jcPredictionMeta');
     if(earlyAccess?.verificationPending){
       if(meta) meta.textContent='会员状态暂时无法验证';
@@ -2727,9 +2728,8 @@ async function loadJcFrontend(){
       const retry=cards.querySelector('#qcRetryMemberStatus');
       if(retry) retry.onclick=()=>cards.__qcRetryMemberAccess?.();
     }else if(earlyAccess?.isPro){
-      if(meta) meta.textContent='会员已验证';
-      cards.innerHTML='<div class="profile-card" role="status">'+
-        '会员已验证，正在载入今日赛事…</div>';
+      if(meta) meta.textContent='';
+      cards.innerHTML='<div class="jc-review-empty" role="status">正在读取当日赛事…</div>';
     }else{
       if(meta) meta.textContent='';
       cards.innerHTML=qcPremiumGateHtml(earlyAccess||{},'prediction','today');
@@ -3602,7 +3602,7 @@ async function loadJcFrontend(){
         : accessDisplayPhase==='unavailable'
         ? '会员状态暂时无法验证'
         : accessDisplayPhase==='verifying'
-        ? (window.qcOverviewKnownGuestFirstPaint ? '' : '正在确认登录状态…')
+        ? ''
         : selectedDate===today && !dateRows.length
         ? '当日暂无赛程'
         : selectedDate>today && !dateRows.length
@@ -3674,7 +3674,7 @@ async function loadJcFrontend(){
         if(!alreadyVisible) qcReconcileOverviewTable(cards,
           window.qcOverviewKnownGuestFirstPaint
             ? qcPremiumGateHtml({loggedIn:false,isPro:false},'prediction','today')
-            : '<div class="profile-card" role="status" aria-live="polite">正在确认登录状态…</div>');
+            : '<div class="jc-review-empty" role="status" aria-live="polite">正在读取当日赛事…</div>');
       }else if(predictionRestricted){
         // The login/subscription gate depends only on verified access.
         // No-fixture days and public schedule failures must not hide it.

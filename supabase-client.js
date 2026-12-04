@@ -92,6 +92,24 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     try{sessionStorage.setItem(hintKey,JSON.stringify(known));}catch(_){}
     window.qcPaintMemberNav(snapshot.data.session);
   };
+  // Authenticated read-only requests avoid the SDK auth-lock queue.
+  // Membership is still checked on the server, and no private data is cached.
+  let authGeneration=0;
+  window.qcReadAuthorized=async(path,options={},session=null)=>{
+    const current=snapshot?.data?.session;
+    const s=current||session;
+    if(!s?.user?.id||!s.access_token||(snapshot&&!current)||(session&&current&&session.user?.id!==current.user?.id))throw Error('SESSION_CHANGED');
+    const id=s.user.id,gen=authGeneration;
+    if(!['/rpc/has_active_pro_access','/rpc/qc_member_league_directory_v1'].includes(path)&&!path.startsWith('/jc_overview_prediction_snapshots?'))throw Error('UNSUPPORTED_READ');
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),path==='/rpc/has_active_pro_access'?4000:8000);
+    try{
+      const res=await fetch(window.QC_SUPABASE_URL.replace(/\/$/,'')+'/rest/v1'+path,{method:options.method||'GET',body:options.body,cache:'no-store',signal:controller.signal,headers:{apikey:window.QC_SUPABASE_PUBLISHABLE_KEY,Authorization:'Bearer '+s.access_token,'Content-Type':'application/json',Accept:'application/json'}});
+      if(!res.ok)throw Error('MEMBER_READ_HTTP_'+res.status);
+      const data=await res.json();
+      if(gen!==authGeneration||snapshot?.data?.session?.user?.id!==id)throw Error('SESSION_CHANGED');
+      return {data,error:null};
+    }finally{clearTimeout(timer);}
+  };
   // Cache only the navigation display hint. The protected reads always verify
   // Pro on the server, and the hint cannot authorize any protected payload.
   window.qcGetPageProAccess=async(force=false)=>{
@@ -101,7 +119,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     if(!id)return {data:false,error:null};
     if(!force&&proRead&&proReadUser===id&&Date.now()-proReadAt<30000)return proRead;
     proReadUser=id;proReadAt=Date.now();
-    proRead=Promise.resolve().then(()=>sdk.rpc('has_active_pro_access')).then(res=>{
+    proRead=Promise.resolve().then(()=>window.qcReadAuthorized('/rpc/has_active_pro_access',{method:'POST',body:'{}'},result.data.session)).then(res=>{
       if(!res.error)window.qcNoteProAccess(id,res.data===true);return res;
     }).catch(error=>({data:null,error}));
     return proRead;
@@ -128,6 +146,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
   }
   function settle(session,error=null){
     const before=snapshot?.data?.session?.user?.id||null,after=session?.user?.id||null;
+    if(before!==after)authGeneration++;
     if(!after||before&&before!==after){known=null;proRead=null;try{sessionStorage.removeItem(hintKey);}catch(_){}}
     snapshot={data:{session:session||null},error};
     window.qcPageSessionSnapshot=snapshot;
@@ -154,4 +173,5 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
       if(!snapshot)settle(data?.session||null,error||null);
     }).catch(error=>{if(!snapshot)settle(null,error);});
   },800);
+  setTimeout(()=>{if(!snapshot)settle(null,Error('SESSION_RESTORE_TIMEOUT'));},5000);
 })();

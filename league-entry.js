@@ -67,10 +67,10 @@
   }
 
   async function authorize(session,token){
-    root.innerHTML=gate('正在载入联赛档案','正在读取最新联赛数据…');
+    root.innerHTML='<div class="qc-league-loading" role="status">正在读取联赛目录…</div>';
     try{
       // The directory RPC authorizes and returns RLS-protected rows together.
-      const {data,error}=await sdk.rpc('qc_member_league_directory_v1');
+      const {data,error}=window.qcReadAuthorized?await window.qcReadAuthorized('/rpc/qc_member_league_directory_v1',{method:'POST',body:'{}'},session):await sdk.rpc('qc_member_league_directory_v1');
       if(token!==epoch) return;
       if(error) throw error;
       if(data?.ok!==true){
@@ -116,7 +116,7 @@
     for(const src of ['league-p3-public.js?v=20261203p3round1','league-p4-public.js?v=20261202p4shadow1','league-archive-snapshot-v2.js?v=20261204memberread2']){
       const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head?.appendChild(link);
     }
-    Promise.resolve().then(()=>{if(token===epoch&&activeUser===id)authorize(session,token);});
+    setTimeout(()=>{if(token===epoch&&activeUser===id)authorize(session,token);},0);
   }
   if(!sdk){
     display(null);
@@ -153,9 +153,7 @@
   });
   const timer=setTimeout(()=>{
     if(started) return;
-    root.innerHTML=gate('请先登录',
-      '登录后可查看联赛档案。如已登录，正在继续确认账号状态。',
-      loginUrl,'立即登录');
+    root.innerHTML='<div class="qc-league-loading" role="status">正在读取联赛目录…</div>';
   },900);
   (window.qcReadPageSession?window.qcReadPageSession():Promise.resolve().then(()=>sdk.auth.getSession())).then(({data,error})=>{
     clearTimeout(timer);
@@ -175,7 +173,7 @@
     if(document.hidden||!authorized||!activeUser||checking||Date.now()-verifiedAt<60000)return;
     checking=true;const token=epoch;
     try{
-      const {data,error}=await sdk.rpc('has_active_pro_access');
+      const {data,error}=window.qcReadAuthorized?await window.qcReadAuthorized('/rpc/has_active_pro_access',{method:'POST',body:'{}'}):await sdk.rpc('has_active_pro_access');
       if(token!==epoch)return;
       if(error||data!==true){authorized=false;window.qcNoteProAccess?.(activeUser,false);root.innerHTML=gate('联赛档案｜Pro会员专享','会员权限需要重新确认。','profile.html','查看会员服务');}
       else{verifiedAt=Date.now();window.qcNoteProAccess?.(activeUser,true);}

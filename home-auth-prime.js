@@ -35,9 +35,9 @@
   window.qcHomeEarlyProSnapshotPromise=window.qcHomeEarlySession.then(async reply=>{
     if(reply?.error) throw reply.error;
     if(!reply?.data?.session?.user?.id) return null;
-    const {data,error}=await sdk.from('jc_overview_prediction_snapshots')
-      .select('business_date,payload,match_count,model_count,generated_at')
-      .eq('business_date',proDay).limit(1);
+    const {data,error}=window.qcReadAuthorized
+      ? await window.qcReadAuthorized('/jc_overview_prediction_snapshots?select=business_date,payload,match_count,model_count,generated_at&business_date=eq.'+encodeURIComponent(proDay)+'&limit=1',{},reply.data.session)
+      : await sdk.from('jc_overview_prediction_snapshots').select('business_date,payload,match_count,model_count,generated_at').eq('business_date',proDay).limit(1);
     if(error) throw error;
     return (data||[])[0]||null;
   }).catch(error=>{
@@ -191,14 +191,14 @@
     cards.dataset.qcEarlyProDate=proDay;
     cards.innerHTML=markup;
     const meta=document.getElementById('jcPredictionMeta');
-    if(meta)meta.textContent='会员已验证 · '+record.match_count+'场';
+    if(meta)meta.textContent=record.match_count+'场';
     window.qcHomeProFirstPaintAt=Date.now();
   }).catch(error=>console.warn('会员首屏预显示失败，继续使用正式渲染',error));
 
   // Show the result before the large app initializes. This never renders
   // protected predictions; those still require server-verified Pro access.
   window.qcHomeEarlyAccessPromise.then(access=>{
-    if(cards.dataset.qcAuthPaintReady==='1') return;
+    if(cards.dataset.qcAuthPaintReady==='1'||cards.dataset.qcEarlyProPainted==='1'||!validMember) return;
     const meta=document.getElementById('jcPredictionMeta');
     if(access.verificationPending){
       if(meta) meta.textContent='会员状态暂时无法验证';
@@ -208,9 +208,8 @@
       const retry=cards.querySelector('#qcRetryMemberStatus');
       if(retry)retry.onclick=()=>cards.__qcRetryMemberAccess?.();
     }else if(access.isPro){
-      if(meta)meta.textContent='会员已验证';
-      cards.innerHTML='<div class="profile-card" role="status">'+
-        '会员已验证，正在显示今日预测…</div>';
+      if(meta)meta.textContent='';
+      cards.innerHTML='<div class="jc-review-empty" role="status">正在读取当日赛事…</div>';
     }else if(access.loggedIn){
       if(meta)meta.textContent='';
       cards.innerHTML='<div class="qc-premium-gate"><div class="qc-premium-lock" aria-hidden="true">🔒</div>'+
