@@ -2,8 +2,8 @@ name: P3 Finished Round Refresh
 
 on:
   schedule:
-    # UTC: Beijing 08:30, 12:30, 00:30; morning build before daily site refresh.
-    - cron: '30 0,4,16 * * *'
+    # UTC: Beijing 08:30 and 23:30, following P1/P2 at 08:10 and 23:10.
+    - cron: '30 0,15 * * *'
   workflow_dispatch:
   push:
     branches: [main]
