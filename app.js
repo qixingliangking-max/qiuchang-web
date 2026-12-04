@@ -521,7 +521,7 @@ async function qcGetAccessState(force=false,_unusedBundle=null){
         if(!session) return {loggedIn:false,isPro:false};
         knownUserId=session.user?.id||null;
         const {data:isPro,error:proError}=
-          await window.qcSupabase.rpc('has_active_pro_access');
+          await (window.qcGetPageProAccess?window.qcGetPageProAccess(force):window.qcSupabase.rpc('has_active_pro_access'));
         if(proError) throw proError;
         return {loggedIn:true,isPro:isPro===true,userId:session.user?.id||null};
       })(),4000);
@@ -6060,7 +6060,8 @@ async function setupAuthNav(){
     const loggedIn=Boolean(session?.user);
     // This feature is discoverable after sign-in, never before session
     // confirmation. Access to league data itself remains Pro/RLS-gated.
-    for(const link of memberLinks){
+    if(window.qcPaintMemberNav)window.qcPaintMemberNav(session);
+    else for(const link of memberLinks){
       link.hidden=!loggedIn;
       link.style.display=loggedIn?'':'none';
     }
