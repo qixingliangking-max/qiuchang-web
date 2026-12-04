@@ -255,7 +255,7 @@ function recentDays(){
 }
 var refreshActive=false;
 async function refresh(){
- if(refreshActive)return;
+ if(refreshActive||(window.qcCuratedMemberManaged&&!window.qcCuratedVerifiedAccess?.()))return;
  refreshActive=true;
  try{
   var days=recentDays();
@@ -323,14 +323,15 @@ window.QC_CURATED_RETRY_DAY=function(day){
 };
 var cached=restoreVerifiedDay(initialDay);
 window.QC_CURATED_DB_READY=cached?Promise.resolve(true):
- fetchSelectedDay(initialDay).catch(function(){return new Promise(function(resolve){
+ fetchSelectedDay(initialDay).catch(function(error){if(window.qcCuratedMemberManaged){window.QC_CURATED_INITIAL_ERROR=String(error);return false;}return new Promise(function(resolve){
   setTimeout(function(){fetchSelectedDay(initialDay).then(resolve).catch(function(error){
    window.QC_CURATED_INITIAL_ERROR=String(error);
    resolve(false);
   });},350);
  });});
 if(cached)setTimeout(function(){window.QC_CURATED_RETRY_DAY(initialDay);},120);
-window.QC_CURATED_DB_READY.then(function(){
+window.QC_CURATED_DB_READY.then(function(ok){
+ if(window.qcCuratedMemberManaged&&(!ok||!window.qcCuratedVerifiedAccess?.()))return;
  setTimeout(refresh,2500);
  loadAvailableDates().then(function(dates){
   setTimeout(function(){warmHistoricalDays(dates);},4000);
