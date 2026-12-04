@@ -5,6 +5,7 @@ on:
     paths:
       - 'internal-test/history-cache-phase1-candidate.txt'
       - 'scripts/history_cache_phase1_qa.cjs'
+      - 'scripts/history_cache_browser_qa.cjs'
       - '.github/workflows/history-cache-isolated-qa.yml'
 permissions:
   contents: read
@@ -20,3 +21,24 @@ jobs:
         with:
           node-version: '20'
       - run: node --test scripts/history_cache_phase1_qa.cjs
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install isolated browsers
+        run: |
+          mkdir -p /tmp/history-cache-browser
+          cd /tmp/history-cache-browser
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+      - name: Compare real historical file reader in three browser engines
+        env:
+          NODE_PATH: /tmp/history-cache-browser/node_modules
+        run: node scripts/history_cache_browser_qa.cjs
