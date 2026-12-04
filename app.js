@@ -1136,6 +1136,41 @@ function jcRenderYesterdayReview(rows,today){
   return jcRenderOverviewTable(rows,today,'yesterday');
 }
 
+// A settled scoreboard and its public hit evidence are separate readiness states.
+function qcFootballSettledBundleReady(m){
+  if(!qcIsConfirmedFinal(m)) return false;
+  if(m._qcFootballSettledBundleReady || m._jcHistorySnapshot || m._jcFrozenOverview) return true;
+  const model=jcPublicModel(m);
+  if(!model || model.stage!=='FINAL' || model.is_current!==true || model.is_locked!==true) return false;
+  const pools=jcPrekickLatestPools(m);
+  return Boolean(pools.hhad && pools.ttg && pools.crs && pools.hafu &&
+    (jcUsesHandicapDirection(model,m) || pools.had));
+}
+
+// Only join public, confirmed FT+HT archive rows to their exact fixture/date.
+function qcMergeFootballSettledArchive(rows,historyRows,ds){
+  const byId=new Map((historyRows||[]).filter(m=>m?.id && m.business_date===ds &&
+    qcIsConfirmedFinal(m) && Array.isArray(m.jc_model_outputs) &&
+    Array.isArray(m.jc_market_snapshots)).map(m=>[String(m.id),m]));
+  return rows.map(old=>{
+    if(qcFootballSettledBundleReady(old)) return old;
+    const fresh=byId.get(String(old.id));
+    if(!fresh || old.business_date!==ds) return old;
+    const model=fresh.jc_model_outputs.find(x=>x?.stage==='FINAL' && x.is_current===true && x.is_locked===true);
+    if(fresh.jc_model_outputs.length && !model) return old;
+    if(model && !fresh.jc_market_snapshots.length) return old;
+    const settled=qcApplyOnceFinal(old,fresh);
+    const norm=v=>String(v||'').replace(':','-');
+    if(!qcIsConfirmedFinal(settled) ||
+       norm(settled.raw.sectionsNo999)!==norm(fresh.raw.sectionsNo999) ||
+       norm(settled.raw.sectionsNo1)!==norm(fresh.raw.sectionsNo1)) return old;
+    return {...settled,jc_model_outputs:model?[model]:[],
+      jc_market_snapshots:fresh.jc_market_snapshots.slice(),
+      _jcModelsLoaded:true,_jcModelsLoading:false,_jcModelLoadFailed:false,
+      _jcLatestSnapshotsLoaded:true,_qcFootballSettledBundleReady:true};
+  });
+}
+
 function jcFootballHitBlock(m,access){
   const score=jcScoreInfo(m);
   const guestLock=!access?.loggedIn
@@ -1146,9 +1181,12 @@ function jcFootballHitBlock(m,access){
   // Added mobile-only markup is entirely hidden on desktop.
   if(score.finished){
     const model=jcPublicModel(m);
-    const hit=jcFootballHitOddsHtml(m,model,score);
-    const emptyMobile=hit?'':'<div class="qc-mobile-report-empty">'+
-      '<span>暂无命中</span><span class="qc-mobile-report-link">玩法分析报告 <span aria-hidden="true">›</span></span></div>';
+    const ready=qcFootballSettledBundleReady(m);
+    const hit=ready?jcFootballHitOddsHtml(m,model,score):'';
+    const emptyMobile=hit?'':(ready
+      ? '<div class="qc-mobile-report-empty"><span>暂无命中</span>'
+      : '<div class="qc-mobile-report-pending"><span>命中结果同步中</span>')+
+      '<span class="qc-mobile-report-link">玩法分析报告 <span aria-hidden="true">›</span></span></div>';
     return '<div class="jc-card-after-odds">'+guestLock+hit+emptyMobile+'</div>';
   }
 
@@ -1874,7 +1912,21 @@ async function jcFetchFootballScheduleRows(dateStr){
      typeof window.qcFetchLiveScheduleDate==='function'){
     try{
       const staticSchedule=await window.qcFetchLiveScheduleDate(dateStr);
-      if(staticSchedule?.data?.length) return staticSchedule;
+      if(staticSchedule?.data?.length){
+        // Join public settled evidence before the first full paint when possible.
+        // Bound this optional read; the live reconciler retries after a timeout.
+        if(window.qcSupabase && staticSchedule.data.some(m=>{
+          const t=new Date(m.kickoff_at||'').getTime();
+          return Number.isFinite(t) && t<=Date.now();
+        })){
+          const history=await qcDateRead(qcFetchHistoryOverviewDate(dateStr,true),1800);
+          if(!history.error && history.data?.length){
+            const rows=qcMergeFootballSettledArchive(staticSchedule.data,history.data,dateStr);
+            return {...staticSchedule,data:rows};
+          }
+        }
+        return staticSchedule;
+      }
     }catch(error){
       console.warn('静态赛程读取失败，回退兼容读取',error);
     }
@@ -2234,11 +2286,11 @@ async function loadJcFootball(){
     // both official market and permitted FINAL have settled: avoid two full
     // card traversals and prevent briefly grading with stale markets.
     const oddsReady=jcAttachLatestSnapshots(rows).then(()=>{
-      if(valid()) jcPatchFootballOddsOnly(cards,rows);
+      if(valid()) jcPatchFootballOddsOnly(cards,allRows);
     });
     const modelsReady=modelRows.length?jcAttachModels(modelRows):Promise.resolve();
     const hitsReady=Promise.allSettled([oddsReady,modelsReady]).then(()=>{
-      if(valid()) jcPatchFootballHitsOnly(cards,rows,access);
+      if(valid()) jcPatchFootballHitsOnly(cards,allRows,access);
     });
     const embeddedLogosReady=rows.every(m=>
       (m._qcStaticLiveSchedule || m._jcFrozenOverview ||
@@ -2378,7 +2430,7 @@ async function loadJcFootball(){
       // (e.g. 08:30 kickoff). Reconcile confirmed HT+FT immediately, then
       // continue the ordinary 2-minute visible-tab checks until all FT.
       if(qcFootballDateNeedsFinalRefresh(ds) &&
-         allRows.some(m=>!qcIsConfirmedFinal(m)))
+         allRows.some(m=>!qcFootballSettledBundleReady(m)))
         refreshFootballLive().catch(error=>console.warn('跨日赛果即时补充失败',error));
       hydrateHistoricalFootballExtras(allRows,ds,token);
       return;
@@ -2495,7 +2547,7 @@ async function loadJcFootball(){
     // market lookups or model lookups before the first complete paint.
     render();
     if(qcFootballDateNeedsFinalRefresh(selectedDate) &&
-       allRows.some(m=>!qcIsConfirmedFinal(m)))
+       allRows.some(m=>!qcFootballSettledBundleReady(m)))
       refreshFootballLive().catch(error=>console.warn('竞彩跨日首屏补查失败',error));
     hydrateHistoricalFootballExtras(allRows,selectedDate,initialToken);
   }else{
@@ -2530,7 +2582,7 @@ async function loadJcFootball(){
     // exist. Avoid a redundant database request on cold opens and every tick.
     // With any missing kickoff, retain the original database fallback.
     const candidates=allRows.filter(m=>jcBusinessDate(m)===selectedDate);
-    if(candidates.length && candidates.every(qcIsConfirmedFinal)) return;
+    if(candidates.length && candidates.every(qcFootballSettledBundleReady)) return;
     if(candidates.length && candidates.every(m=>{
       const kickoff=new Date(m.kickoff_at||'').getTime();
       return Number.isFinite(kickoff) && kickoff>Date.now();
@@ -2541,6 +2593,16 @@ async function loadJcFootball(){
     // Never request live/in-play scores or protected model data. Only FT+HT
     // from the same exact published fixture set can be applied once.
     let result=null;
+    // Recover the public settled score + FINAL + markets as one bundle.
+    const archive=await qcDateRead(qcFetchHistoryOverviewDate(refreshDate,true),4500);
+    if(refreshToken!==loadToken || refreshDate!==selectedDate) return;
+    if(!archive.error && archive.data?.length){
+      const merged=qcMergeFootballSettledArchive(allRows,archive.data,refreshDate);
+      const changed=merged.some((m,i)=>m!==allRows[i]);
+      allRows=merged;
+      if(changed) render();
+      if(allRows.length && allRows.every(qcFootballSettledBundleReady)) return;
+    }
     if(window.qcSupabase){
       try{
         const {data:official,error}=await window.qcSupabase
@@ -2580,9 +2642,9 @@ async function loadJcFootball(){
     // before repainting hit cards. An earlier empty/rejected fetch must not
     // permanently mark a fixture hydrated.
     const confirmed=allRows.filter(qcIsConfirmedFinal);
-    const needModels=confirmed.filter(m=>!jcPublicModel(m));
-    const needMarkets=confirmed.filter(m=>
-      !Array.isArray(m.jc_market_snapshots) || !m.jc_market_snapshots.length);
+    const incomplete=confirmed.filter(m=>!qcFootballSettledBundleReady(m));
+    const needModels=incomplete.filter(m=>!jcPublicModel(m));
+    const needMarkets=incomplete;
     needModels.forEach(m=>{
       m._jcModelsLoaded=false;
       m._jcModelsLoading=false;
