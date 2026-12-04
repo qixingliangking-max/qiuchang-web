@@ -100,7 +100,7 @@
  function useSession(session){
   const next=session?.user?.id||null;
   if(initialized&&next===userId){showNav(session);return;}
-  if(initialized&&userId&&next&&userId!==next&&assets){
+  if(initialized&&next&&userId!==next&&assets){
    // Do not reuse a prior account's cached member page after a user switch.
    hideCurated();location.reload();return;
   }
@@ -153,7 +153,7 @@
    if(token!==authEpoch)return;
    if(error||data!==true){deny();}else{lastVerifiedAt=Date.now();window.qcNoteProAccess?.(userId,true);}
   }catch(err){
-   if(token===authEpoch){verified=false;hideCurated();makeGate('会员权限暂未验证','请检查网络连接后刷新页面。',null,null);}
+   if(token===authEpoch){verified=false;initialRead=null;++authEpoch;hideCurated();makeGate('会员权限暂未验证','请检查网络连接后刷新页面。',null,null);}
   }finally{checking=false}
  });
 })();

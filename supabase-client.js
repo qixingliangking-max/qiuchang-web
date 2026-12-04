@@ -83,7 +83,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
   const readHint=id=>{try{const h=JSON.parse(sessionStorage.getItem(hintKey)||'null');return h?.id===id&&h.until>Date.now()?h:null;}catch(_){return null;}};
   window.qcPaintMemberNav=session=>{
     const id=session?.user?.id||null;
-    const allowed=Boolean(id&&(known?.id===id?known.allowed:readHint(id)?.allowed));
+    const allowed=Boolean(id&&(known?.id===id&&known.until>Date.now()?known.allowed:readHint(id)?.allowed));
     for(const el of document.querySelectorAll('[data-qc-member-nav]')){el.hidden=!allowed;el.style.display=allowed?'':'none';}
   };
   window.qcNoteProAccess=(id,allowed)=>{
