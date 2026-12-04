@@ -1,6 +1,6 @@
 /* 球场档案 · 精选方案正式会员入口
-   Mirror league-entry.js: session => has_active_pro_access => load data.
-   No curated data scripts or cache access are performed before Pro verification. */
+   Single authenticated initial data request includes server Pro authorization.
+   Member page never restores a persistent plan cache. */
 (()=>{
  'use strict';
  const sdk=window.qcSupabase;
@@ -11,7 +11,8 @@
  if(!gate||!content)return;
  const memberLinks=[...document.querySelectorAll('[data-qc-member-nav="curated"],[data-qc-member-nav="league"]')];
  const loginUrl='login.html?v=20261029authhandoff5&next='+encodeURIComponent('curated.html');
- let authEpoch=0,userId=null,initialized=false,verified=false,assets=null;
+ let authEpoch=0,userId=null,initialized=false,verified=false,assets=null,initialRead=null,lastVerifiedAt=0;
+ window.qcCuratedMemberManaged=true;
  window.qcCuratedVerifiedAccess=()=>verified;
  const makeGate=(heading,desc,target,label)=>{
   gate.hidden=false;
@@ -24,7 +25,8 @@
  }
  function showNav(session){
   const logged=Boolean(session?.user);
-  for(const node of memberLinks){node.hidden=!logged;node.style.display=logged?'':'none';}
+  if(window.qcPaintMemberNav)window.qcPaintMemberNav(session);
+  else for(const node of memberLinks){node.hidden=!logged;node.style.display=logged?'':'none';}
   for(const [id,on] of [['navLogin',!logged],['navProfile',logged],['navLogout',logged],['desktopLogin',!logged],['desktopAccount',logged],['desktopLogout',logged]]){
    const node=$( '#'+id );if(!node)continue;
    node.hidden=!on;node.style.display=on?'':'none';
@@ -47,25 +49,44 @@
  function loadAssets(){
   if(!assets){
    assets=loadScript('internal-test/curated-lab-data-20261019.js?v=20261021publicclean1')
-    .then(()=>loadScript('internal-test/curated-db-direct-20261022.js?v=20261202officialstart1'))
+    .then(()=>loadScript('internal-test/curated-db-direct-20261022.js?v=20261204memberread2'))
     .then(()=>loadScript('internal-test/curated-lab-20261019.js?v=20261202officialstart1'));
   }
   return assets;
  }
+ function businessDay(){
+  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  return new Date(Date.UTC(+parts.year,+parts.month-1,+parts.day)-(+parts.hour<12?86400000:0)).toISOString().slice(0,10);
+ }
+ function deny(){
+  verified=false;initialRead=null;++authEpoch;hideCurated();window.qcNoteProAccess?.(userId,false);
+  makeGate('精选方案｜Pro会员专享','当前账号已登录，开通或续费 Pro 会员后即可查看三位分析师的精选方案。','profile.html','查看会员服务');
+ }
+ const operations={qc_v2_public:'day',qc_v2_replay_public:'replay',qc_v2_available_dates_public:'dates',qc_selection_display_public:'selection',qc_curated_addons_public:'addons'};
+ window.qcCuratedMemberRead=async(name,args={})=>{
+  const token=authEpoch,operation=operations[name],day=args.p_business_date??args.p_date??null;
+  if(!verified||!userId||!operation)throw Error('PRO_REQUIRED');
+  if(initialRead&&operation==='day'&&day===initialRead.day){const data=initialRead.payload;initialRead=null;return data;}
+  const {data,error}=await sdk.rpc('qc_curated_member_read_v1',{p_operation:operation,p_date:day});
+  if(token!==authEpoch||!verified)throw Error('SESSION_CHANGED');
+  if(error)throw error;
+  if(data?.ok!==true){deny();throw Error('PRO_REQUIRED');}
+  lastVerifiedAt=Date.now();window.qcNoteProAccess?.(userId,true);return data.payload;
+ };
  async function verify(token){
   hideCurated();
-  makeGate('正在核验会员权限','正在安全确认精选方案的访问资格。');
+  makeGate('正在载入精选方案','正在读取最新方案…');
   try{
-   const {data,error}=await sdk.rpc('has_active_pro_access');
+   const day=businessDay();
+   const {data,error}=await sdk.rpc('qc_curated_member_read_v1',{p_operation:'day',p_date:day});
    if(token!==authEpoch)return;
    if(error)throw error;
-   if(data!==true){
-    verified=false;makeGate('精选方案｜Pro会员专享','当前账号已登录，开通或续费 Pro 会员后即可查看三位分析师的精选方案。','profile.html','查看会员服务');
-    return;
-   }
-   verified=true;
-   makeGate('正在载入精选方案','会员权限已确认，正在读取最新方案。');
+   if(data?.ok!==true){deny();return;}
+   if(!data.payload||!Array.isArray(data.payload.analysts))throw Error('Invalid curated response');
+   initialRead={day,payload:data.payload};
+   verified=true;lastVerifiedAt=Date.now();window.qcNoteProAccess?.(userId,true);
    await loadAssets();
+   await window.QC_CURATED_DB_READY;
    if(token!==authEpoch||!verified)return;
    content.hidden=false;
    gate.hidden=true;
@@ -85,10 +106,10 @@
   }
   initialized=true;userId=next;
   const token=++authEpoch;
-  verified=false;showNav(session);hideCurated();
+  verified=false;initialRead=null;showNav(session);hideCurated();
   if(!next){makeGate('请先登录','登录并开通 Pro 会员后，即可查看精选方案。',loginUrl,'立即登录');return;}
   // Preload UI code only. Do not preload curated data or execute modules yet.
-  for(const src of ['internal-test/curated-db-direct-20261022.js?v=20261202officialstart1','internal-test/curated-lab-20261019.js?v=20261202officialstart1']){
+  for(const src of ['internal-test/curated-db-direct-20261022.js?v=20261204memberread2','internal-test/curated-lab-20261019.js?v=20261202officialstart1']){
    const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head?.appendChild(link);
   }
   Promise.resolve().then(()=>{if(token===authEpoch&&userId===next)verify(token);});
@@ -97,7 +118,7 @@
   const b=$('#'+id);if(!b)continue;
   b.onclick=async e=>{
    e.preventDefault();
-   ++authEpoch;verified=false;userId=null;hideCurated();showNav(null);
+   ++authEpoch;verified=false;initialRead=null;userId=null;hideCurated();showNav(null);
    makeGate('请先登录','已退出登录。',loginUrl,'立即登录');
    try{await sdk.auth.signOut()}catch(err){console.warn('退出登录失败',err)}
    location.href='index.html';
@@ -125,12 +146,12 @@
  // Recheck when the tab becomes visible, so expired membership never remains visible.
  let checking=false;
  document.addEventListener('visibilitychange',async()=>{
-  if(document.hidden||!userId||!verified||checking)return;
+  if(document.hidden||!userId||!verified||checking||Date.now()-lastVerifiedAt<60000)return;
   checking=true;const token=authEpoch;
   try{
    const {data,error}=await sdk.rpc('has_active_pro_access');
    if(token!==authEpoch)return;
-   if(error||data!==true){verified=false;hideCurated();makeGate('精选方案｜Pro会员专享','会员权限需要重新确认；请续费或刷新页面。','profile.html','查看会员服务');}
+   if(error||data!==true){deny();}else{lastVerifiedAt=Date.now();window.qcNoteProAccess?.(userId,true);}
   }catch(err){
    if(token===authEpoch){verified=false;hideCurated();makeGate('会员权限暂未验证','请检查网络连接后刷新页面。',null,null);}
   }finally{checking=false}

@@ -8,7 +8,7 @@
   const $=s=>document.querySelector(s);
   const memberLinks=[...document.querySelectorAll('[data-qc-member-nav="league"],[data-qc-member-nav="curated"]')];
   let epoch=0, activeUser=null, started=false, authorized=false;
-  let scriptsPromise=null;
+  let scriptsPromise=null, verifiedAt=0;
   window.qcLeagueGateManaged=true;
   window.qcLeagueVerifiedAccess=()=>authorized;
   // Invalidate a previous directory read when auth identity changes.
@@ -21,7 +21,8 @@
 
   function display(session){
     const loggedIn=Boolean(session?.user);
-    for(const link of memberLinks){
+    if(window.qcPaintMemberNav)window.qcPaintMemberNav(session);
+    else for(const link of memberLinks){
       link.hidden=!loggedIn;
       link.style.display=loggedIn?'':'none';
     }
@@ -59,26 +60,29 @@
       scriptsPromise=Promise.all([
         loadScript('league-p3-public.js?v=20261203p3round1'),
         loadScript('league-p4-public.js?v=20261202p4shadow1')
-      ]).then(()=>loadScript('league-archive-snapshot-v2.js?v=20261202p4shadow1'))
+      ]).then(()=>loadScript('league-archive-snapshot-v2.js?v=20261204memberread2'))
         .catch(error=>{scriptsPromise=null;throw error;});
     }
     return scriptsPromise;
   }
 
   async function authorize(session,token){
-    root.innerHTML=gate('正在核验会员权限','正在安全确认联赛档案访问资格。');
+    root.innerHTML=gate('正在载入联赛档案','正在读取最新联赛数据…');
     try{
-      const {data,error}=await sdk.rpc('has_active_pro_access');
+      // The directory RPC authorizes and returns RLS-protected rows together.
+      const {data,error}=await sdk.rpc('qc_member_league_directory_v1');
       if(token!==epoch) return;
       if(error) throw error;
-      if(data!==true){
+      if(data?.ok!==true){
+        window.qcNoteProAccess?.(activeUser,false);
         root.innerHTML=gate('联赛档案｜Pro会员专享',
           '当前账号已登录。开通Pro会员后即可查看联赛与球队赛季统计。',
           'profile.html','查看会员服务');
         return;
       }
-      authorized=true;
-      root.innerHTML=gate('正在载入联赛目录','会员权限已确认，正在加载联赛数据。');
+      if(!Array.isArray(data.rows))throw Error('Invalid directory response');
+      authorized=true;verifiedAt=Date.now();
+      window.qcNoteProAccess?.(activeUser,true);
       await beginLeagueModules();
       if(token!==epoch || !authorized) return;
       // Explicitly start the archive for this authorization epoch. Reusing a
@@ -86,7 +90,7 @@
       // stuck on the loading notice after an auth state transition.
       if(typeof window.qcLeagueArchiveStart!=='function')
         throw new Error('联赛目录入口未初始化');
-      await window.qcLeagueArchiveStart(token);
+      await window.qcLeagueArchiveStart(token,data.rows);
     }catch(err){
       if(token!==epoch) return;
       console.warn('联赛档案权限/模块加载失败',err);
@@ -109,7 +113,7 @@
       return;
     }
     // Preload public code, not member data. Execute modules only after Pro validation.
-    for(const src of ['league-p3-public.js?v=20261203p3round1','league-p4-public.js?v=20261202p4shadow1','league-archive-snapshot-v2.js?v=20261202p4shadow1']){
+    for(const src of ['league-p3-public.js?v=20261203p3round1','league-p4-public.js?v=20261202p4shadow1','league-archive-snapshot-v2.js?v=20261204memberread2']){
       const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head?.appendChild(link);
     }
     Promise.resolve().then(()=>{if(token===epoch&&activeUser===id)authorize(session,token);});
@@ -164,5 +168,18 @@
     console.warn('联赛档案读取登录会话失败',error);
     root.innerHTML=gate('登录状态暂时无法确认',
       '可先前往登录页，或稍后刷新重试。',loginUrl,'前往登录');
+  });
+  // On returning to a long-hidden tab, recheck without a navigation gate.
+  let checking=false;
+  document.addEventListener('visibilitychange',async()=>{
+    if(document.hidden||!authorized||!activeUser||checking||Date.now()-verifiedAt<60000)return;
+    checking=true;const token=epoch;
+    try{
+      const {data,error}=await sdk.rpc('has_active_pro_access');
+      if(token!==epoch)return;
+      if(error||data!==true){authorized=false;window.qcNoteProAccess?.(activeUser,false);root.innerHTML=gate('联赛档案｜Pro会员专享','会员权限需要重新确认。','profile.html','查看会员服务');}
+      else{verifiedAt=Date.now();window.qcNoteProAccess?.(activeUser,true);}
+    }catch(err){if(token===epoch){authorized=false;root.innerHTML=gate('联赛档案暂时无法加载','请检查网络后刷新页面。');}}
+    finally{checking=false;}
   });
 })();
