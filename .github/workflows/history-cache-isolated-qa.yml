@@ -6,6 +6,7 @@ on:
       - 'internal-test/history-cache-phase1-candidate.txt'
       - 'scripts/history_cache_phase1_qa.cjs'
       - 'scripts/history_cache_browser_qa.cjs'
+      - 'scripts/history_cache_integration_qa.cjs'
       - '.github/workflows/history-cache-isolated-qa.yml'
 permissions:
   contents: read
@@ -42,3 +43,8 @@ jobs:
         env:
           NODE_PATH: /tmp/history-cache-browser/node_modules
         run: node scripts/history_cache_browser_qa.cjs
+
+      - name: Verify full public site in browser with candidate script injection
+        env:
+          NODE_PATH: /tmp/history-cache-browser/node_modules
+        run: node scripts/history_cache_integration_qa.cjs
