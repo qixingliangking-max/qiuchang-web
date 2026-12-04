@@ -137,11 +137,11 @@
       "match_date": "2026-12-04",
       "match_time": "04:00:00",
       "kickoff_at": "2026-12-03T20:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:1",
+        "sectionsNo1": "0:1"
       },
       "_homeLogoUrl": "assets/team-logos/espn-soccer-367.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-9879.png",
@@ -260,11 +260,11 @@
       "match_date": "2026-12-04",
       "match_time": "04:00:00",
       "kickoff_at": "2026-12-03T20:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "2:1",
+        "sectionsNo1": "2:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-9885.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-7943.png",
@@ -383,11 +383,11 @@
       "match_date": "2026-12-04",
       "match_time": "04:00:00",
       "kickoff_at": "2026-12-03T20:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "5:2",
+        "sectionsNo1": "3:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8593.png",
       "_awayLogoUrl": "assets/team-logos/espn-soccer-271.png",
