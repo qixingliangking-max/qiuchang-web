@@ -89,9 +89,9 @@
   if(!next){makeGate('请先登录','登录并开通 Pro 会员后，即可查看精选方案。',loginUrl,'立即登录');return;}
   // Preload UI code only. Do not preload curated data or execute modules yet.
   for(const src of ['internal-test/curated-db-direct-20261022.js?v=20261202officialstart1','internal-test/curated-lab-20261019.js?v=20261202officialstart1']){
-   const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head.appendChild(link);
+   const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head?.appendChild(link);
   }
-  setTimeout(()=>{if(token===authEpoch&&userId===next)verify(token);},0);
+  Promise.resolve().then(()=>{if(token===authEpoch&&userId===next)verify(token);});
  }
  for(const id of ['navLogout','desktopLogout']){
   const b=$('#'+id);if(!b)continue;

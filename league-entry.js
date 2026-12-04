@@ -110,9 +110,9 @@
     }
     // Preload public code, not member data. Execute modules only after Pro validation.
     for(const src of ['league-p3-public.js?v=20261203p3round1','league-p4-public.js?v=20261202p4shadow1','league-archive-snapshot-v2.js?v=20261202p4shadow1']){
-      const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head.appendChild(link);
+      const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head?.appendChild(link);
     }
-    setTimeout(()=>{if(token===epoch&&activeUser===id)authorize(session,token);},0);
+    Promise.resolve().then(()=>{if(token===epoch&&activeUser===id)authorize(session,token);});
   }
   if(!sdk){
     display(null);
