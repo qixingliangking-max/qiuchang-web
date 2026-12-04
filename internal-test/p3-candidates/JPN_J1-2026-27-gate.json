@@ -1,122 +1,19 @@
 {
   "league_code": "JPN_J1",
   "season": "2026/27",
-  "generated_at": "2026-12-03T07:57:36.623Z",
+  "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
+  "source": "FotMob public match page",
+  "input_matches": 168,
+  "collected_matches": 168,
+  "collection_coverage_pct": 100,
+  "collection_failures": [],
   "teams": 20,
-  "aggregate_players": 562,
+  "aggregate_players": 622,
+  "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
+  "strict_gate_ok": true,
+  "strict_errors": [],
+  "strict_warnings": [],
   "gate_status": "PASS",
-  "errors_count": 0,
-  "warnings_count": 20,
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 1.4,
-  "depth_rows": 146,
-  "status_distribution": {
-    "DATA_INCOMPLETE": 132,
-    "NO_BACKUP": 12,
-    "PARTIAL": 1,
-    "VALID": 1
-  },
-  "errors": [],
-  "warnings": [
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "FC东京",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "东京绿茵",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "京都不死鸟",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "冈山绿雉",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "千叶市原",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "名古屋鲸八",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "大阪樱花",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "大阪钢巴",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "川崎前锋",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "广岛三箭",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "柏太阳神",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "横滨水手",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "水户蜀葵",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "浦和红钻",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "清水心跳",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "町田泽维亚",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "神户胜利船",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "福冈黄蜂",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "长崎成功丸",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "鹿岛鹿角",
-      "matches": 8
-    }
-  ]
+  "avg_team_depth_coverage_pct": 59.5
 }

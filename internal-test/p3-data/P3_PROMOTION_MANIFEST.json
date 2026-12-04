@@ -68,15 +68,15 @@
       "quality_tier": "LIMITED",
       "teams": 20,
       "published_path": "internal-test/p3-data/JPN_J1-2026-27.json",
-      "blob_sha": "5b333a1b04989d4df7b9b7f5af0715d8214daabe",
+      "blob_sha": "3447800face398e1bcbbfeba1ea59cf97fd14216",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "sample_policy": "LOW_SAMPLE/LIMITED",
       "model_read_rule": "P3_VALID is structural only; depth/bench factors are limited-weight until FULL sample quality is reached.",
       "avg_team_depth_coverage_pct": 59.5,
       "gate_report": "internal-test/p3-candidates/JPN_J1-2026-27-gate.json",
-      "last_incremental_refresh_at": "2026-11-29T09:20:37.299Z",
-      "finished_matches": 167
+      "last_incremental_refresh_at": "2026-12-04T18:22:20.786Z",
+      "finished_matches": 168
     },
     {
       "league_code": "SWE_AS",
@@ -400,12 +400,12 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/SAU_PL-2026-27.json",
-      "blob_sha": "61343f4a39d4e4ff2f4e814f052daf82f7426760",
+      "blob_sha": "8c2e03f94fc11878088537ecd24aa4f6e9442562",
       "gate_status": "PASS",
-      "avg_team_depth_coverage_pct": 42.9,
+      "avg_team_depth_coverage_pct": 46.5,
       "gate_report": "internal-test/p3-candidates/SAU_PL-2026-27-gate.json",
-      "last_incremental_refresh_at": "2026-12-04T01:19:48.268Z",
-      "finished_matches": 117,
+      "last_incremental_refresh_at": "2026-12-04T18:22:49.059Z",
+      "finished_matches": 120,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; limited-weight"
     }
