@@ -22,7 +22,109 @@
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-7881.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-7943.png",
-      "_jcScheduleSnapshot": true
+      "_jcScheduleSnapshot": true,
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "5315d78d-7ee4-4782-911b-f39e16d89fe0",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 90,
+            "s-1sd": 300,
+            "s-1sh": 50,
+            "s00s00": 15,
+            "s00s01": 10,
+            "s00s02": 15,
+            "s00s03": 35,
+            "s00s04": 100,
+            "s00s05": 350,
+            "s01s00": 8,
+            "s01s01": 6,
+            "s01s02": 8.75,
+            "s01s03": 23,
+            "s01s04": 75,
+            "s01s05": 300,
+            "s02s00": 10,
+            "s02s01": 7,
+            "s02s02": 10.5,
+            "s02s03": 25,
+            "s02s04": 90,
+            "s02s05": 300,
+            "s03s00": 18,
+            "s03s01": 14,
+            "s03s02": 19,
+            "s03s03": 50,
+            "s04s00": 50,
+            "s04s01": 35,
+            "s04s02": 50,
+            "s05s00": 150,
+            "s05s01": 100,
+            "s05s02": 150
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "5315d78d-7ee4-4782-911b-f39e16d89fe0",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 2.9,
+            "d": 3.35,
+            "h": 2.02
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "5315d78d-7ee4-4782-911b-f39e16d89fe0",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 4.8,
+            "ad": 13,
+            "ah": 21,
+            "da": 7,
+            "dd": 6,
+            "dh": 5.4,
+            "ha": 27,
+            "hd": 13,
+            "hh": 3.2
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "5315d78d-7ee4-4782-911b-f39e16d89fe0",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 1.57,
+            "d": 3.8,
+            "h": 4.2
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "5315d78d-7ee4-4782-911b-f39e16d89fe0",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 15,
+            "s1": 5.3,
+            "s2": 3.65,
+            "s3": 3.5,
+            "s4": 5,
+            "s5": 8.3,
+            "s6": 14,
+            "s7": 21
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        }
+      ],
+      "_jcMarketsComplete": true
     },
     {
       "id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
@@ -43,7 +145,109 @@
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8535.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-8529.png",
-      "_jcScheduleSnapshot": true
+      "_jcScheduleSnapshot": true,
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 175,
+            "s-1sd": 350,
+            "s-1sh": 30,
+            "s00s00": 15,
+            "s00s01": 13,
+            "s00s02": 26,
+            "s00s03": 75,
+            "s00s04": 300,
+            "s00s05": 700,
+            "s01s00": 7,
+            "s01s01": 6.7,
+            "s01s02": 12,
+            "s01s03": 50,
+            "s01s04": 150,
+            "s01s05": 500,
+            "s02s00": 7,
+            "s02s01": 6.5,
+            "s02s02": 13,
+            "s02s03": 35,
+            "s02s04": 150,
+            "s02s05": 500,
+            "s03s00": 11,
+            "s03s01": 11,
+            "s03s02": 19,
+            "s03s03": 60,
+            "s04s00": 23,
+            "s04s01": 23,
+            "s04s02": 50,
+            "s05s00": 60,
+            "s05s01": 60,
+            "s05s02": 100
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 4.75,
+            "d": 3.75,
+            "h": 1.51
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 8.2,
+            "ad": 16,
+            "ah": 22,
+            "da": 11,
+            "dd": 6.5,
+            "dh": 4.5,
+            "ha": 35,
+            "hd": 16,
+            "hh": 2.15
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 2.18,
+            "d": 3.45,
+            "h": 2.56
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "2400c806-63ff-4d2d-8f15-bca36064b01a",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 15,
+            "s1": 5.35,
+            "s2": 3.7,
+            "s3": 3.45,
+            "s4": 5,
+            "s5": 8.25,
+            "s6": 14,
+            "s7": 21
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        }
+      ],
+      "_jcMarketsComplete": true
     },
     {
       "id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
@@ -64,7 +268,109 @@
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-4120.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-9837.png",
-      "_jcScheduleSnapshot": true
+      "_jcScheduleSnapshot": true,
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 50,
+            "s-1sd": 200,
+            "s-1sh": 60,
+            "s00s00": 15,
+            "s00s01": 9.5,
+            "s00s02": 12,
+            "s00s03": 23,
+            "s00s04": 60,
+            "s00s05": 175,
+            "s01s00": 10,
+            "s01s01": 6.25,
+            "s01s02": 7.25,
+            "s01s03": 15,
+            "s01s04": 40,
+            "s01s05": 100,
+            "s02s00": 14,
+            "s02s01": 8,
+            "s02s02": 10.5,
+            "s02s03": 19,
+            "s02s04": 45,
+            "s02s05": 150,
+            "s03s00": 30,
+            "s03s01": 18,
+            "s03s02": 22,
+            "s03s03": 40,
+            "s04s00": 80,
+            "s04s01": 50,
+            "s04s02": 60,
+            "s05s00": 250,
+            "s05s01": 150,
+            "s05s02": 200
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 2.22,
+            "d": 3.35,
+            "h": 2.56
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 3.6,
+            "ad": 14,
+            "ah": 28,
+            "da": 5.5,
+            "dd": 5.6,
+            "dh": 6.25,
+            "ha": 25,
+            "hd": 14,
+            "hh": 4.2
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
+          "pool_code": "hhad",
+          "goal_line": "+1",
+          "outcomes": {
+            "a": 4.45,
+            "d": 4.1,
+            "h": 1.49
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9d61fc50-f2b2-47ce-988b-6247b464d4b2",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 15,
+            "s1": 5.7,
+            "s2": 3.7,
+            "s3": 3.45,
+            "s4": 4.85,
+            "s5": 8,
+            "s6": 14,
+            "s7": 20
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        }
+      ],
+      "_jcMarketsComplete": true
     },
     {
       "id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
@@ -85,7 +391,109 @@
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8302.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-9864.png",
-      "_jcScheduleSnapshot": true
+      "_jcScheduleSnapshot": true,
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 300,
+            "s-1sd": 400,
+            "s-1sh": 29,
+            "s00s00": 13.5,
+            "s00s01": 16,
+            "s00s02": 40,
+            "s00s03": 125,
+            "s00s04": 400,
+            "s00s05": 800,
+            "s01s00": 6.25,
+            "s01s01": 6.8,
+            "s01s02": 16,
+            "s01s03": 70,
+            "s01s04": 300,
+            "s01s05": 700,
+            "s02s00": 5.9,
+            "s02s01": 6.8,
+            "s02s02": 16,
+            "s02s03": 60,
+            "s02s04": 300,
+            "s02s05": 700,
+            "s03s00": 8.5,
+            "s03s01": 10,
+            "s03s02": 24,
+            "s03s03": 80,
+            "s04s00": 16,
+            "s04s01": 21,
+            "s04s02": 50,
+            "s05s00": 40,
+            "s05s01": 50,
+            "s05s02": 100
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 6.7,
+            "d": 4.2,
+            "h": 1.33
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 12.5,
+            "ad": 19,
+            "ah": 26,
+            "da": 15,
+            "dd": 6.15,
+            "dh": 3.7,
+            "ha": 55,
+            "hd": 19,
+            "hh": 1.95
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 2.71,
+            "d": 3.27,
+            "h": 2.15
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "9de0b214-dee7-4278-a0bb-32c6706b4bf1",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 13.5,
+            "s1": 5.3,
+            "s2": 3.55,
+            "s3": 3.4,
+            "s4": 5.15,
+            "s5": 9,
+            "s6": 15,
+            "s7": 23
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        }
+      ],
+      "_jcMarketsComplete": true
     },
     {
       "id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
@@ -106,7 +514,109 @@
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-9780.png",
       "_awayLogoUrl": "assets/team-logos/espn-soccer-3696.png",
-      "_jcScheduleSnapshot": true
+      "_jcScheduleSnapshot": true,
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 250,
+            "s-1sd": 500,
+            "s-1sh": 80,
+            "s00s00": 10.5,
+            "s00s01": 9,
+            "s00s02": 21,
+            "s00s03": 60,
+            "s00s04": 250,
+            "s00s05": 750,
+            "s01s00": 5.8,
+            "s01s01": 5.7,
+            "s01s02": 11,
+            "s01s03": 40,
+            "s01s04": 175,
+            "s01s05": 550,
+            "s02s00": 7,
+            "s02s01": 6.5,
+            "s02s02": 14,
+            "s02s03": 50,
+            "s02s04": 250,
+            "s02s05": 650,
+            "s03s00": 13,
+            "s03s01": 13,
+            "s03s02": 26,
+            "s03s03": 90,
+            "s04s00": 30,
+            "s04s01": 36,
+            "s04s02": 80,
+            "s05s00": 120,
+            "s05s01": 120,
+            "s05s02": 250
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 4,
+            "d": 3.25,
+            "h": 1.72
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 6.5,
+            "ad": 16,
+            "ah": 25,
+            "da": 9,
+            "dd": 5.1,
+            "dh": 4.5,
+            "ha": 38,
+            "hd": 16,
+            "hh": 2.65
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 1.81,
+            "d": 3.35,
+            "h": 3.5
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        },
+        {
+          "jc_match_id": "c77cd2e8-392f-4844-9aee-82021a00a2bc",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 10.5,
+            "s1": 4.35,
+            "s2": 3.25,
+            "s3": 3.6,
+            "s4": 5.9,
+            "s5": 11,
+            "s6": 20,
+            "s7": 30
+          },
+          "captured_at": "2026-12-05T05:24:26.897486+00:00",
+          "official_update_time": "2026-12-05 09:36:54"
+        }
+      ],
+      "_jcMarketsComplete": true
     }
   ]
 }
