@@ -1144,7 +1144,43 @@
       "home_team": "特尔斯达",
       "away_team": "格罗宁根",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T19:00:00.000Z"
+      "kickoff_at": "2026-12-04T19:00:00Z"
+    },
+    {
+      "source_match_id": "5781823",
+      "page_url": "/match/5781823",
+      "match_id": "fotmob:5781823",
+      "home_team": "威廉二世",
+      "away_team": "费耶诺德",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T15:30:00.000Z"
+    },
+    {
+      "source_match_id": "5781830",
+      "page_url": "/match/5781830",
+      "match_id": "fotmob:5781830",
+      "home_team": "鹿特丹斯巴达",
+      "away_team": "奈梅亨",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T17:45:00.000Z"
+    },
+    {
+      "source_match_id": "5781824",
+      "page_url": "/match/5781824",
+      "match_id": "fotmob:5781824",
+      "home_team": "阿尔克马尔",
+      "away_team": "埃因霍温",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T19:00:00.000Z"
+    },
+    {
+      "source_match_id": "5781829",
+      "page_url": "/match/5781829",
+      "match_id": "fotmob:5781829",
+      "home_team": "锡塔德幸运",
+      "away_team": "兹沃勒",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T20:00:00.000Z"
     }
   ]
 }

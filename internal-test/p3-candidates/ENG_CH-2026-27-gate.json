@@ -3,17 +3,17 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 217,
-  "collected_matches": 217,
+  "input_matches": 227,
+  "collected_matches": 227,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 24,
-  "aggregate_players": 726,
+  "aggregate_players": 728,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
   "strict_warnings": [],
   "gate_status": "PASS",
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 74.2
+  "avg_team_depth_coverage_pct": 79.1
 }

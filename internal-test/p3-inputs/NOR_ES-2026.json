@@ -2026,7 +2026,25 @@
       "home_team": "莫尔德",
       "away_team": "维京",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T18:00:00.000Z"
+      "kickoff_at": "2026-12-04T18:00:00Z"
+    },
+    {
+      "source_match_id": "5105066",
+      "page_url": "/match/5105066",
+      "match_id": "fotmob:5105066",
+      "home_team": "奥勒松",
+      "away_team": "博德闪耀",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "source_match_id": "5105068",
+      "page_url": "/match/5105068",
+      "match_id": "fotmob:5105068",
+      "home_team": "瓦勒伦加",
+      "away_team": "罗森博格",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T17:00:00.000Z"
     }
   ]
 }

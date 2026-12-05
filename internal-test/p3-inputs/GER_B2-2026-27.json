@@ -1063,7 +1063,7 @@
       "home_team": "比勒费尔德",
       "away_team": "德累斯顿迪纳摩",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T17:30:00.000Z"
+      "kickoff_at": "2026-12-04T17:30:00Z"
     },
     {
       "source_match_id": "5881745",
@@ -1072,7 +1072,43 @@
       "home_team": "科特布斯",
       "away_team": "奥斯纳布吕克",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T17:30:00.000Z"
+      "kickoff_at": "2026-12-04T17:30:00Z"
+    },
+    {
+      "source_match_id": "5881748",
+      "page_url": "/match/5881748",
+      "match_id": "fotmob:5881748",
+      "home_team": "凯泽斯劳滕",
+      "away_team": "菲尔特",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "source_match_id": "5881749",
+      "page_url": "/match/5881749",
+      "match_id": "fotmob:5881749",
+      "home_team": "卡尔斯鲁厄",
+      "away_team": "荷尔斯泰因基尔",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "source_match_id": "5881750",
+      "page_url": "/match/5881750",
+      "match_id": "fotmob:5881750",
+      "home_team": "纽伦堡",
+      "away_team": "波鸿",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "source_match_id": "5881747",
+      "page_url": "/match/5881747",
+      "match_id": "fotmob:5881747",
+      "home_team": "汉诺威96",
+      "away_team": "柏林赫塔",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T19:30:00.000Z"
     }
   ]
 }

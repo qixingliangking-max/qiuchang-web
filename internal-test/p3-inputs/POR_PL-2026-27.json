@@ -973,7 +973,34 @@
       "home_team": "葡萄牙体育",
       "away_team": "马里迪莫",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T20:15:00.000Z"
+      "kickoff_at": "2026-12-04T20:15:00Z"
+    },
+    {
+      "source_match_id": "5887695",
+      "page_url": "/match/5887695",
+      "match_id": "fotmob:5887695",
+      "home_team": "葡萄牙国民",
+      "away_team": "本菲卡",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T15:30:00.000Z"
+    },
+    {
+      "source_match_id": "5887697",
+      "page_url": "/match/5887697",
+      "match_id": "fotmob:5887697",
+      "home_team": "圣克拉拉",
+      "away_team": "波尔图",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "source_match_id": "5887692",
+      "page_url": "/match/5887692",
+      "match_id": "fotmob:5887692",
+      "home_team": "布拉加",
+      "away_team": "阿罗卡",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T20:30:00.000Z"
     }
   ]
 }

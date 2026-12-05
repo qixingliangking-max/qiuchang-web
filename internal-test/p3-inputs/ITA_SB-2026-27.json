@@ -1259,7 +1259,52 @@
       "home_team": "比萨",
       "away_team": "桑普多利亚",
       "match_date": "2026-12-04",
-      "kickoff_at": "2026-12-04T19:30:00.000Z"
+      "kickoff_at": "2026-12-04T19:30:00Z"
+    },
+    {
+      "source_match_id": "5967180",
+      "page_url": "/match/5967180",
+      "match_id": "fotmob:5967180",
+      "home_team": "切塞纳",
+      "away_team": "凯勒雷斯",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "5967184",
+      "page_url": "/match/5967184",
+      "match_id": "fotmob:5967184",
+      "home_team": "曼托瓦",
+      "away_team": "阿斯科利",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "5967185",
+      "page_url": "/match/5967185",
+      "match_id": "fotmob:5967185",
+      "home_team": "摩德纳",
+      "away_team": "阿雷佐",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "1000024313",
+      "page_url": "/match/1000024313",
+      "match_id": "fotmob:1000024313",
+      "home_team": "帕多瓦",
+      "away_team": "维琴察",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T16:15:00.000Z"
+    },
+    {
+      "source_match_id": "5967183",
+      "page_url": "/match/5967183",
+      "match_id": "fotmob:5967183",
+      "home_team": "史泰比亚",
+      "away_team": "贝内文托",
+      "match_date": "2026-12-05",
+      "kickoff_at": "2026-12-05T18:30:00.000Z"
     }
   ]
 }
