@@ -1,7 +1,7 @@
 {
   "league_code": "ITA_SB",
   "season": "2026/27",
-  "run_at": "2026-12-04T22:43:08.934Z",
+  "run_at": "2026-12-05T08:12:48.709Z",
   "discovered_fixtures": 380,
   "discovered_finished": 141,
   "verified_past_finished": 141,
@@ -11,11 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 140,
-  "new_finished_matches": 1,
-  "added_source_match_ids": [
-    "5967187"
-  ],
+  "baseline_finished_matches": 141,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [
     "5967044",
@@ -82,12 +80,5 @@
   "mapped_finished": 141,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 56.4,
-  "published_blob_sha": "8320e0baf2dd47b99e4d04e88fa9a6e0aa52218b"
+  "status": "NO_NEW_FINISHED"
 }

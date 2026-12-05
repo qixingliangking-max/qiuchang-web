@@ -2,18 +2,18 @@
   "league_code": "JPN_J2",
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
-  "source": "FotMob matchDetails",
-  "input_matches": 200,
-  "collected_matches": 200,
+  "source": "FotMob public match page",
+  "input_matches": 206,
+  "collected_matches": 206,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 20,
-  "aggregate_players": 598,
+  "aggregate_players": 601,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
   "strict_warnings": [],
   "gate_status": "PASS",
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 76.3
+  "avg_team_depth_coverage_pct": 79.1
 }
