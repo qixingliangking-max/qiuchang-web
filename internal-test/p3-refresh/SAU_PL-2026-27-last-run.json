@@ -1,7 +1,7 @@
 {
   "league_code": "SAU_PL",
   "season": "2026/27",
-  "run_at": "2026-12-05T22:33:01.025Z",
+  "run_at": "2026-12-05T22:36:49.052Z",
   "discovered_fixtures": 306,
   "discovered_finished": 123,
   "verified_past_finished": 123,
@@ -11,12 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 121,
-  "new_finished_matches": 2,
-  "added_source_match_ids": [
-    "1000021478",
-    "1000021482"
-  ],
+  "baseline_finished_matches": 123,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -26,12 +23,5 @@
   "mapped_finished": 123,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 53.5,
-  "published_blob_sha": "e8d4705fdc3b52bef3c1679240065b66451d8ef5"
+  "status": "NO_NEW_FINISHED"
 }
