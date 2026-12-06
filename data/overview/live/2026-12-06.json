@@ -2228,11 +2228,11 @@
       "match_date": "2026-12-07",
       "match_time": "03:00:00",
       "kickoff_at": "2026-12-06T19:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:2",
+        "sectionsNo1": "0:2"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-9769.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-10283.png",
@@ -2351,11 +2351,11 @@
       "match_date": "2026-12-07",
       "match_time": "03:45:00",
       "kickoff_at": "2026-12-06T19:45:00+00:00",
-      "match_status": "2",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "已开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:0",
+        "sectionsNo1": "0:0"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8564.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-10167.png",
@@ -2462,11 +2462,11 @@
       "match_date": "2026-12-07",
       "match_time": "03:45:00",
       "kickoff_at": "2026-12-06T19:45:00+00:00",
-      "match_status": "2",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "已开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:0",
+        "sectionsNo1": "0:0"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8592.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-9831.png",
@@ -2585,11 +2585,11 @@
       "match_date": "2026-12-07",
       "match_time": "04:00:00",
       "kickoff_at": "2026-12-06T20:00:00+00:00",
-      "match_status": "2",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "已开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "5:6",
+        "sectionsNo1": "2:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-9906.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-8603.png",
