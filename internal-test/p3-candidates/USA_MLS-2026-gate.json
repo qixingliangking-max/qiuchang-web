@@ -2,9 +2,9 @@
   "league_code": "USA_MLS",
   "season": "2026",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
-  "source": "FotMob matchDetails",
-  "input_matches": 528,
-  "collected_matches": 528,
+  "source": "FotMob public match page",
+  "input_matches": 532,
+  "collected_matches": 532,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 30,
@@ -15,5 +15,5 @@
   "strict_warnings": [],
   "gate_status": "PASS",
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 87.9
+  "avg_team_depth_coverage_pct": 88.2
 }

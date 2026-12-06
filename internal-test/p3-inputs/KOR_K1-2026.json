@@ -2008,7 +2008,7 @@
       "home_team": "安养FC",
       "away_team": "光州FC",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T05:00:00.000Z"
+      "kickoff_at": "2026-12-05T05:00:00Z"
     },
     {
       "source_match_id": "6503961",
@@ -2017,7 +2017,7 @@
       "home_team": "金泉尚武",
       "away_team": "浦项制铁",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T05:00:00.000Z"
+      "kickoff_at": "2026-12-05T05:00:00Z"
     },
     {
       "source_match_id": "6503962",
@@ -2026,7 +2026,34 @@
       "home_team": "济州SK",
       "away_team": "富川FC",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T05:00:00.000Z"
+      "kickoff_at": "2026-12-05T05:00:00Z"
+    },
+    {
+      "source_match_id": "6503844",
+      "page_url": "/match/6503844",
+      "match_id": "fotmob:6503844",
+      "home_team": "大田韩亚市民",
+      "away_team": "蔚山HD",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "source_match_id": "6503845",
+      "page_url": "/match/6503845",
+      "match_id": "fotmob:6503845",
+      "home_team": "江原FC",
+      "away_team": "首尔FC",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "source_match_id": "6503846",
+      "page_url": "/match/6503846",
+      "match_id": "fotmob:6503846",
+      "home_team": "全北现代",
+      "away_team": "仁川联",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T05:00:00.000Z"
     }
   ]
 }
