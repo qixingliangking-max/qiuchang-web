@@ -1558,7 +1558,7 @@
       "home_team": "皇家社会B",
       "away_team": "莱加内斯",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T13:00:00.000Z"
+      "kickoff_at": "2026-12-05T13:00:00Z"
     },
     {
       "source_match_id": "5868577",
@@ -1567,7 +1567,7 @@
       "home_team": "萨瓦德尔",
       "away_team": "埃瓦尔",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T15:15:00.000Z"
+      "kickoff_at": "2026-12-05T15:15:00Z"
     },
     {
       "source_match_id": "5868569",
@@ -1576,7 +1576,7 @@
       "home_team": "安道尔FC",
       "away_team": "奥维耶多",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T17:30:00.000Z"
+      "kickoff_at": "2026-12-05T17:30:00Z"
     },
     {
       "source_match_id": "5868579",
@@ -1585,7 +1585,52 @@
       "home_team": "特内里费",
       "away_team": "埃登斯",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T20:00:00.000Z"
+      "kickoff_at": "2026-12-05T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868572",
+      "page_url": "/match/5868572",
+      "match_id": "fotmob:5868572",
+      "home_team": "塞尔塔B",
+      "away_team": "马略卡",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "5868571",
+      "page_url": "/match/5868571",
+      "match_id": "fotmob:5868571",
+      "home_team": "卡斯特利翁",
+      "away_team": "阿尔梅里亚",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T15:15:00.000Z"
+    },
+    {
+      "source_match_id": "5868573",
+      "page_url": "/match/5868573",
+      "match_id": "fotmob:5868573",
+      "home_team": "休达",
+      "away_team": "阿尔瓦塞特",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "source_match_id": "5868578",
+      "page_url": "/match/5868578",
+      "match_id": "fotmob:5868578",
+      "home_team": "希洪竞技",
+      "away_team": "格拉纳达",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "source_match_id": "5868575",
+      "page_url": "/match/5868575",
+      "match_id": "fotmob:5868575",
+      "home_team": "赫罗纳",
+      "away_team": "巴拉多利德",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T20:00:00.000Z"
     }
   ]
 }

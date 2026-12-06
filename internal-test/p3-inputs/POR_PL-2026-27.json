@@ -982,7 +982,7 @@
       "home_team": "葡萄牙国民",
       "away_team": "本菲卡",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T15:30:00.000Z"
+      "kickoff_at": "2026-12-05T15:30:00Z"
     },
     {
       "source_match_id": "5887697",
@@ -991,7 +991,7 @@
       "home_team": "圣克拉拉",
       "away_team": "波尔图",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T18:00:00.000Z"
+      "kickoff_at": "2026-12-05T18:00:00Z"
     },
     {
       "source_match_id": "5887692",
@@ -1000,7 +1000,43 @@
       "home_team": "布拉加",
       "away_team": "阿罗卡",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T20:30:00.000Z"
+      "kickoff_at": "2026-12-05T20:30:00Z"
+    },
+    {
+      "source_match_id": "5887691",
+      "page_url": "/match/5887691",
+      "match_id": "fotmob:5887691",
+      "home_team": "阿马多拉之星",
+      "away_team": "吉维森特",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T15:30:00.000Z"
+    },
+    {
+      "source_match_id": "5887696",
+      "page_url": "/match/5887696",
+      "match_id": "fotmob:5887696",
+      "home_team": "里奥阿维",
+      "away_team": "卡萨皮亚",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T15:30:00.000Z"
+    },
+    {
+      "source_match_id": "5887693",
+      "page_url": "/match/5887693",
+      "match_id": "fotmob:5887693",
+      "home_team": "埃斯托里尔",
+      "away_team": "吉马良斯",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T18:00:00.000Z"
+    },
+    {
+      "source_match_id": "5887694",
+      "page_url": "/match/5887694",
+      "match_id": "fotmob:5887694",
+      "home_team": "法马利康",
+      "away_team": "维塞乌学院",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T20:30:00.000Z"
     }
   ]
 }

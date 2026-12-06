@@ -1268,7 +1268,7 @@
       "home_team": "切塞纳",
       "away_team": "凯勒雷斯",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T14:00:00.000Z"
+      "kickoff_at": "2026-12-05T14:00:00Z"
     },
     {
       "source_match_id": "5967184",
@@ -1277,7 +1277,7 @@
       "home_team": "曼托瓦",
       "away_team": "阿斯科利",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T14:00:00.000Z"
+      "kickoff_at": "2026-12-05T14:00:00Z"
     },
     {
       "source_match_id": "5967185",
@@ -1286,7 +1286,7 @@
       "home_team": "摩德纳",
       "away_team": "阿雷佐",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T14:00:00.000Z"
+      "kickoff_at": "2026-12-05T14:00:00Z"
     },
     {
       "source_match_id": "1000024313",
@@ -1295,7 +1295,7 @@
       "home_team": "帕多瓦",
       "away_team": "维琴察",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T16:15:00.000Z"
+      "kickoff_at": "2026-12-05T16:15:00Z"
     },
     {
       "source_match_id": "5967183",
@@ -1304,7 +1304,43 @@
       "home_team": "史泰比亚",
       "away_team": "贝内文托",
       "match_date": "2026-12-05",
-      "kickoff_at": "2026-12-05T18:30:00.000Z"
+      "kickoff_at": "2026-12-05T18:30:00Z"
+    },
+    {
+      "source_match_id": "5967179",
+      "page_url": "/match/5967179",
+      "match_id": "fotmob:5967179",
+      "home_team": "阿维利诺",
+      "away_team": "南蒂罗尔",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "5967181",
+      "page_url": "/match/5967181",
+      "match_id": "fotmob:5967181",
+      "home_team": "克雷莫纳",
+      "away_team": "卡坦扎罗",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "5967188",
+      "page_url": "/match/5967188",
+      "match_id": "fotmob:5967188",
+      "home_team": "维罗纳",
+      "away_team": "巴勒莫",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T16:15:00.000Z"
+    },
+    {
+      "source_match_id": "5967182",
+      "page_url": "/match/5967182",
+      "match_id": "fotmob:5967182",
+      "home_team": "恩特拉",
+      "away_team": "恩波利",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T18:30:00.000Z"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "league_code": "USA_MLS",
   "season": "2026",
-  "run_at": "2026-12-06T08:00:11.150Z",
+  "run_at": "2026-12-06T22:33:18.488Z",
   "discovered_fixtures": 538,
-  "discovered_finished": 532,
-  "verified_past_finished": 532,
+  "discovered_finished": 533,
+  "verified_past_finished": 533,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 532,
+  "in_scope_finished": 533,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 531,
+  "baseline_finished_matches": 532,
   "new_finished_matches": 1,
   "added_source_match_ids": [
-    "6834675"
+    "6833961"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -22,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 532,
+  "mapped_finished": 533,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -32,5 +32,5 @@
   "collection_failures": 0,
   "quality_tier": "PILOT_FULL",
   "avg_team_depth_coverage_pct": 88.2,
-  "published_blob_sha": "c38f11d0fef814484056f2d3758a82d3e0f7a772"
+  "published_blob_sha": "6d397057278e0bfa713d22592501d4875eb26a40"
 }
