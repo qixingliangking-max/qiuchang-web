@@ -1,20 +1,20 @@
 {
   "league_code": "AUS_AL",
   "season": "2026/27",
-  "run_at": "2026-12-06T07:57:10.040Z",
+  "run_at": "2026-12-06T08:35:00.592Z",
   "discovered_fixtures": 156,
-  "discovered_finished": 32,
-  "verified_past_finished": 32,
+  "discovered_finished": 33,
+  "verified_past_finished": 33,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 32,
+  "in_scope_finished": 33,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 31,
+  "baseline_finished_matches": 32,
   "new_finished_matches": 1,
   "added_source_match_ids": [
-    "1000017588"
+    "1000017590"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -22,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 32,
+  "mapped_finished": 33,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -32,5 +32,5 @@
   "collection_failures": 0,
   "quality_tier": "LIMITED",
   "avg_team_depth_coverage_pct": 0,
-  "published_blob_sha": "b5619fb308c6c09887b446e0ee9eaeb775426c63"
+  "published_blob_sha": "3278215eb383df87a776e63a82823e47ebd5fdbc"
 }
