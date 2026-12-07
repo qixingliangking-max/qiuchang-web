@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "business_date": "2026-12-09",
+  "match_count": 10,
+  "rows": [
+    {
+      "id": "942d1d16-5076-4cbd-bd63-d9643d964ec0",
+      "match_num": "周三001",
+      "business_date": "2026-12-09",
+      "league_name": "杯赛",
+      "league_short_name": "杯赛",
+      "home_team_name": "帕尔梅拉斯",
+      "away_team_name": "托卢卡",
+      "match_date": "2026-12-10",
+      "match_time": "01:00:00",
+      "kickoff_at": "2026-12-09T17:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10283.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-223.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "4bb0030a-8e6d-4db1-8ac0-037022bcb016",
+      "match_num": "周三002",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "皇家贝蒂斯",
+      "away_team_name": "科莫",
+      "match_date": "2026-12-10",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-09T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8603.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10171.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "9273ddbe-990c-4b7f-8792-9701614c525f",
+      "match_num": "周三003",
+      "business_date": "2026-12-09",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "林肯城",
+      "away_team_name": "斯托克城",
+      "match_date": "2026-12-10",
+      "match_time": "03:45:00",
+      "kickoff_at": "2026-12-09T19:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8430.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10194.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b0dac751-7138-4b1e-9e4f-c9fa64b9eaec",
+      "match_num": "周三004",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "PSV埃因霍温",
+      "away_team_name": "马德里竞技",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8640.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9906.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "e1da7628-83cd-45a9-b6dc-5befcd6cbfd2",
+      "match_num": "周三005",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "LASK林茨",
+      "away_team_name": "费内巴切",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9977.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8695.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "c22d5add-c02b-4b8d-80f9-38b2f0a6eb27",
+      "match_num": "周三006",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "朗斯",
+      "away_team_name": "博德闪耀",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8588.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8402.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f2d296b3-c9a9-46b5-abe6-cfa4677e116d",
+      "match_num": "周三007",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "斯图加特",
+      "away_team_name": "里尔",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10269.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8639.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b03793a6-e14d-4d88-bebf-80282718df84",
+      "match_num": "周三008",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "利物浦",
+      "away_team_name": "波尔图",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8650.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9773.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b77f439f-30fe-418e-864f-f8aed91f2436",
+      "match_num": "周三009",
+      "business_date": "2026-12-09",
+      "league_name": "欧冠",
+      "league_short_name": "欧冠",
+      "home_team_name": "多特蒙德",
+      "away_team_name": "国际米兰",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9789.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8636.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "bd2bdfaa-8332-413c-b82e-4f601e6f3389",
+      "match_num": "周三010",
+      "business_date": "2026-12-09",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "南安普敦",
+      "away_team_name": "伯恩利",
+      "match_date": "2026-12-10",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-09T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8466.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8191.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
