@@ -1,27 +1,40 @@
 {
   "league_code": "JPN_J2",
   "season": "2026/27",
-  "run_at": "2026-12-07T06:27:26.798Z",
+  "run_at": "2026-12-07T08:18:03.238Z",
   "discovered_fixtures": 380,
   "discovered_finished": 210,
   "verified_past_finished": 210,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 210,
+  "in_scope_finished": 209,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
-  "excluded_confirmed_abandoned_source_match_ids": [],
+  "excluded_confirmed_abandoned_source_match_ids": [
+    "5836409"
+  ],
   "baseline_finished_matches": 210,
   "new_finished_matches": 0,
   "added_source_match_ids": [],
-  "removed_source_match_ids": [],
+  "removed_source_match_ids": [
+    "5836409"
+  ],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
   "discarded_previous_future_ids": [],
-  "discarded_previous_abandoned_ids": [],
+  "discarded_previous_abandoned_ids": [
+    "5836409"
+  ],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 210,
+  "mapped_finished": 209,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "NO_NEW_FINISHED"
+  "status": "PROMOTED",
+  "gate_status": "PASS",
+  "collection_coverage_pct": 100,
+  "strict_errors": 0,
+  "collection_failures": 0,
+  "quality_tier": "PILOT_FULL",
+  "avg_team_depth_coverage_pct": 81.8,
+  "published_blob_sha": "198b2b5ffcb9ad8306652bdb97595a692764115c"
 }

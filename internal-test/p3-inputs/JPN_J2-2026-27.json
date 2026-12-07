@@ -1864,7 +1864,7 @@
       "home_team": "山形山神",
       "away_team": "磐城FC",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T04:00:00.000Z"
+      "kickoff_at": "2026-12-06T04:00:00Z"
     },
     {
       "source_match_id": "5836414",
@@ -1873,7 +1873,7 @@
       "home_team": "富山胜利",
       "away_team": "大宫松鼠",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T05:00:00.000Z"
+      "kickoff_at": "2026-12-06T05:00:00Z"
     },
     {
       "source_match_id": "5836415",
@@ -1882,16 +1882,7 @@
       "home_team": "仙台七夕",
       "away_team": "湘南海洋",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T05:00:00.000Z"
-    },
-    {
-      "source_match_id": "5836409",
-      "page_url": "/match/5836409",
-      "match_id": "fotmob:5836409",
-      "home_team": "FC今治",
-      "away_team": "大分三神",
-      "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T06:00:00.000Z"
+      "kickoff_at": "2026-12-06T05:00:00Z"
     }
   ]
 }
