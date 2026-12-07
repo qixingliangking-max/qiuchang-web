@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "business_date": "2026-12-10",
+  "match_count": 10,
+  "rows": [
+    {
+      "id": "0d3cf496-8e6b-43cb-a04f-4eb67d7e7cad",
+      "match_num": "周四001",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "马赛",
+      "away_team_name": "维戈塞尔塔",
+      "match_date": "2026-12-11",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-10T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8592.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9910.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "7b17cac0-31df-4563-a313-8abbbde882db",
+      "match_num": "周四002",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "比亚韦斯托克",
+      "away_team_name": "水晶宫",
+      "match_date": "2026-12-11",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-10T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-11505.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9826.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "6855ba2a-2e2d-4ee1-9bc7-166106edefd1",
+      "match_num": "周四003",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "安德莱赫特",
+      "away_team_name": "霍芬海姆",
+      "match_date": "2026-12-11",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-10T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8635.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8226.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "4d15521a-fbf2-4cdc-8fbd-f00adb11278e",
+      "match_num": "周四004",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "阿尔克马尔",
+      "away_team_name": "格拉茨风暴",
+      "match_date": "2026-12-11",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-10T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10229.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10014.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f4668756-d4ac-4c89-98e7-a87b32061c1f",
+      "match_num": "周四005",
+      "business_date": "2026-12-10",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "弗赖堡",
+      "away_team_name": "帕纳辛纳科斯",
+      "match_date": "2026-12-11",
+      "match_time": "01:45:00",
+      "kickoff_at": "2026-12-10T17:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8358.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-443.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "cbfa7f44-295a-41f3-ac02-8fd3e9224101",
+      "match_num": "周四006",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "AC米兰",
+      "away_team_name": "桑德兰",
+      "match_date": "2026-12-11",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8564.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8472.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b5270ab5-3c4b-45e4-90e3-e7bae1876ca0",
+      "match_num": "周四007",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "里昂",
+      "away_team_name": "圣吉尔联合",
+      "match_date": "2026-12-11",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9748.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-7978.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f914523d-32ed-4366-b575-a8039a4a17fa",
+      "match_num": "周四008",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "勒沃库森",
+      "away_team_name": "贝西克塔斯",
+      "match_date": "2026-12-11",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8178.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10188.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "19e5b9d8-cf5c-4632-9c65-2ce8e7562091",
+      "match_num": "周四009",
+      "business_date": "2026-12-10",
+      "league_name": "欧罗巴",
+      "league_short_name": "欧罗巴",
+      "home_team_name": "伯恩茅斯",
+      "away_team_name": "比尔森",
+      "match_date": "2026-12-11",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8678.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-11706.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "7617de08-a4d5-41b0-80de-9adf2ddeccb5",
+      "match_num": "周四010",
+      "business_date": "2026-12-10",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "圣图尔登",
+      "away_team_name": "阿贾克斯",
+      "match_date": "2026-12-11",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-936.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8593.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
