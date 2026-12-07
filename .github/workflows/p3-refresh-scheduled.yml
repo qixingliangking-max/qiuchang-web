@@ -51,13 +51,13 @@ jobs:
         if: github.event_name != 'push'
         run: node scripts/p3-refresh-all.mjs
 
-      - name: Recover Japan and Saudi latest finished-round gaps
+      - name: Recover J2 and MLS latest finished-round gaps
         if: github.event_name == 'push'
         run: |
           set +e
-          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/JPN_J1-2026-27.json
+          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/JPN_J2-2026-27.json
           jpn=$?
-          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/SAU_PL-2026-27.json
+          node scripts/p3-offline-refresh-one.mjs internal-test/p3-refresh/USA_MLS-2026.json
           sau=$?
           if [ "$jpn" -ne 0 ] || [ "$sau" -ne 0 ]; then exit 1; fi
 
@@ -95,8 +95,8 @@ jobs:
         run: |
           node - <<'NODE'
           const fs=require('fs');
-          for(const code of ['JPN_J1','SAU_PL']){
-            const r=JSON.parse(fs.readFileSync('internal-test/p3-refresh/'+code+'-2026-27-last-run.json','utf8'));
+          for(const code of ['JPN_J2','USA_MLS']){
+            const r=JSON.parse(fs.readFileSync('internal-test/p3-refresh/'+code+(code==='USA_MLS'?'-2026':'-2026-27')+'-last-run.json','utf8'));
             console.log(code,r.status,r.mapped_finished,r.gate_status,r.collection_coverage_pct);
             if(!['PROMOTED','NO_NEW_FINISHED'].includes(r.status))process.exit(1);
             if(r.status==='PROMOTED'&&(r.gate_status!=='PASS'||Number(r.collection_coverage_pct)!==100||r.strict_errors||r.collection_failures))process.exit(1);
