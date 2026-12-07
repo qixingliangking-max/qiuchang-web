@@ -4789,7 +4789,7 @@
       "home_team": "新英格兰革命",
       "away_team": "哥伦布机员",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T00:30:00.000Z"
+      "kickoff_at": "2026-12-06T00:30:00Z"
     },
     {
       "source_match_id": "6833961",
@@ -4798,7 +4798,25 @@
       "home_team": "夏洛特FC",
       "away_team": "辛辛那提FC",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T17:00:00.000Z"
+      "kickoff_at": "2026-12-06T17:00:00Z"
+    },
+    {
+      "source_match_id": "6834674",
+      "page_url": "/match/6834674",
+      "match_id": "fotmob:6834674",
+      "home_team": "达拉斯FC",
+      "away_team": "圣路易斯城",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T20:45:00Z"
+    },
+    {
+      "source_match_id": "6834673",
+      "page_url": "/match/6834673",
+      "match_id": "fotmob:6834673",
+      "home_team": "温哥华白帽",
+      "away_team": "圣何塞地震",
+      "match_date": "2026-12-06",
+      "kickoff_at": "2026-12-06T23:30:00Z"
     }
   ]
 }

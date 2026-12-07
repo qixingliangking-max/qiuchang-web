@@ -26,12 +26,12 @@
       "quality_tier": "PILOT_FULL",
       "teams": 30,
       "published_path": "internal-test/p3-data/USA_MLS-2026.json",
-      "blob_sha": "6d397057278e0bfa713d22592501d4875eb26a40",
+      "blob_sha": "6d191c37217483e2e97216f41161d848ba97b7b5",
       "gate_status": "PASS",
       "avg_team_depth_coverage_pct": 88.2,
       "gate_report": "internal-test/p3-candidates/USA_MLS-2026-gate.json",
-      "last_incremental_refresh_at": "2026-12-06T22:33:18.488Z",
-      "finished_matches": 533,
+      "last_incremental_refresh_at": "2026-12-07T06:27:28.398Z",
+      "finished_matches": 535,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL"
     },
     {
