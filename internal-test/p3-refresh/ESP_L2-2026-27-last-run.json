@@ -1,7 +1,7 @@
 {
   "league_code": "ESP_L2",
   "season": "2026/27",
-  "run_at": "2026-12-08T01:55:48.758Z",
+  "run_at": "2026-12-08T04:32:25.783Z",
   "discovered_fixtures": 462,
   "discovered_finished": 184,
   "verified_past_finished": 184,
@@ -13,12 +13,9 @@
   "excluded_confirmed_abandoned_source_match_ids": [
     "5868523"
   ],
-  "baseline_finished_matches": 181,
-  "new_finished_matches": 2,
-  "added_source_match_ids": [
-    "5868570",
-    "5868574"
-  ],
+  "baseline_finished_matches": 183,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -28,12 +25,5 @@
   "mapped_finished": 183,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 69,
-  "published_blob_sha": "5a4b04325654a6ef24bb45c3d1a1b2cc885ded67"
+  "status": "NO_NEW_FINISHED"
 }
