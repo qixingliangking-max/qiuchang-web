@@ -839,6 +839,24 @@
       "away_team": "巴格达空军",
       "match_date": "2026-12-07",
       "kickoff_at": "2026-12-07T18:15:00Z"
+    },
+    {
+      "source_match_id": "6050110",
+      "page_url": "/match/6050110",
+      "match_id": "fotmob:6050110",
+      "home_team": "加拉法",
+      "away_team": "利雅得胜利",
+      "match_date": "2026-12-08",
+      "kickoff_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "source_match_id": "6050111",
+      "page_url": "/match/6050111",
+      "match_id": "fotmob:6050111",
+      "home_team": "吉达国民",
+      "away_team": "迪拜青年国民",
+      "match_date": "2026-12-08",
+      "kickoff_at": "2026-12-08T18:15:00Z"
     }
   ]
 }
