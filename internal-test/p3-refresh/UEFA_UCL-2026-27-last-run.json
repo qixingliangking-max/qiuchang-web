@@ -1,7 +1,7 @@
 {
   "league_code": "UEFA_UCL",
   "season": "2026/27",
-  "run_at": "2026-12-10T05:54:57.326Z",
+  "run_at": "2026-12-10T05:56:24.486Z",
   "discovered_fixtures": 144,
   "discovered_finished": 108,
   "verified_past_finished": 108,
@@ -11,19 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 99,
-  "new_finished_matches": 9,
-  "added_source_match_ids": [
-    "6106247",
-    "6106258",
-    "6106270",
-    "6106301",
-    "6106302",
-    "6106395",
-    "6106399",
-    "6106407",
-    "6106415"
-  ],
+  "baseline_finished_matches": 108,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -33,12 +23,5 @@
   "mapped_finished": 108,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 0.5,
-  "published_blob_sha": "1f12909ce6a4ae89e86e85d27e143a9e30b5c83a"
+  "status": "NO_NEW_FINISHED"
 }
