@@ -129,14 +129,14 @@
       "quality_tier": "LIMITED",
       "teams": 36,
       "published_path": "internal-test/p3-data/UEFA_UEL-2026-27.json",
-      "blob_sha": "ad5628911bcc6d78ced0ee6cbd0c6961c37dd7a5",
+      "blob_sha": "965402f494f011c78a28a70b51d8fca720bd2113",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 0,
+      "avg_team_depth_coverage_pct": 0.5,
       "gate_report": "internal-test/p3-candidates/UEFA_UEL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-11-26T23:06:16.849Z",
-      "finished_matches": 90
+      "last_incremental_refresh_at": "2026-12-11T07:03:08.650Z",
+      "finished_matches": 108
     },
     {
       "league_code": "GER_BL",
@@ -400,12 +400,12 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/SAU_PL-2026-27.json",
-      "blob_sha": "ff054a2fec44fc6f3d8223687ed4012e268c1438",
+      "blob_sha": "eebbbb4d50e11c83b9589c9b4668868143d369a1",
       "gate_status": "PASS",
-      "avg_team_depth_coverage_pct": 52,
+      "avg_team_depth_coverage_pct": 54,
       "gate_report": "internal-test/p3-candidates/SAU_PL-2026-27-gate.json",
-      "last_incremental_refresh_at": "2026-12-08T01:58:35.807Z",
-      "finished_matches": 124,
+      "last_incremental_refresh_at": "2026-12-11T07:02:44.817Z",
+      "finished_matches": 127,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; limited-weight"
     }

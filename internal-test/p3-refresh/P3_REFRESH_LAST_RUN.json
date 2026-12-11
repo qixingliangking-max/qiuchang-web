@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-10T05:56:31.170Z",
+  "run_at": "2026-12-11T07:03:29.881Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 27,
-  "promoted_leagues": 0,
-  "noop_leagues": 27,
+  "promoted_leagues": 2,
+  "noop_leagues": 25,
   "blocked_leagues": 0,
   "results": [
     {
@@ -324,16 +324,16 @@
     {
       "league_code": "SAU_PL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 124,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 127,
       "baseline_finished_matches": 124,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 3,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
@@ -369,16 +369,16 @@
     {
       "league_code": "UEFA_UEL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 90,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 108,
       "baseline_finished_matches": 90,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 18,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
