@@ -198,7 +198,7 @@
   // Show the result before the large app initializes. This never renders
   // protected predictions; those still require server-verified Pro access.
   window.qcHomeEarlyAccessPromise.then(access=>{
-    if(cards.dataset.qcAuthPaintReady==='1') return;
+    if(cards.dataset.qcAuthPaintReady==='1' || cards.dataset.qcEarlyProPainted==='1') return;
     const meta=document.getElementById('jcPredictionMeta');
     if(access.verificationPending){
       if(meta) meta.textContent='会员状态暂时无法验证';
