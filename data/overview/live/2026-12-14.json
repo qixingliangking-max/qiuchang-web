@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "business_date": "2026-12-14",
+  "match_count": 6,
+  "rows": [
+    {
+      "id": "ebf8f2da-9cca-4ba6-b41a-69c37b3f9713",
+      "match_num": "周一001",
+      "business_date": "2026-12-14",
+      "league_name": "荷乙",
+      "league_short_name": "荷乙",
+      "home_team_name": "福伦丹",
+      "away_team_name": "埃因霍温FC",
+      "match_date": "2026-12-15",
+      "match_time": "03:00:00",
+      "kickoff_at": "2026-12-14T19:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-6601.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-3732.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "99cdca14-1f9f-433a-8fee-0ad20e7d8d7e",
+      "match_num": "周一002",
+      "business_date": "2026-12-14",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "尤文图斯",
+      "away_team_name": "蒙扎",
+      "match_date": "2026-12-15",
+      "match_time": "03:45:00",
+      "kickoff_at": "2026-12-14T19:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9885.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-6504.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f707f3c7-44e4-41a7-b4da-c26d754fb083",
+      "match_num": "周一003",
+      "business_date": "2026-12-14",
+      "league_name": "法乙",
+      "league_short_name": "法乙",
+      "home_team_name": "索肖",
+      "away_team_name": "蒙彼利埃",
+      "match_date": "2026-12-15",
+      "match_time": "03:45:00",
+      "kickoff_at": "2026-12-14T19:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9874.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10249.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "a1308977-214c-4cfd-bfbb-0b7ddf19d58b",
+      "match_num": "周一004",
+      "business_date": "2026-12-14",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "赫尔城",
+      "away_team_name": "托特纳姆热刺",
+      "match_date": "2026-12-15",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-14T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8667.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-367.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "934fb64e-3f4f-450d-8928-7323742230d8",
+      "match_num": "周一005",
+      "business_date": "2026-12-14",
+      "league_name": "西甲",
+      "league_short_name": "西甲",
+      "home_team_name": "西班牙人",
+      "away_team_name": "维戈塞尔塔",
+      "match_date": "2026-12-15",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-14T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8558.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9910.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "fa4c5835-99ab-46d2-ba1d-e4b1250daac4",
+      "match_num": "周一006",
+      "business_date": "2026-12-14",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "本菲卡",
+      "away_team_name": "布拉加",
+      "match_date": "2026-12-15",
+      "match_time": "04:15:00",
+      "kickoff_at": "2026-12-14T20:15:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9772.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10264.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
