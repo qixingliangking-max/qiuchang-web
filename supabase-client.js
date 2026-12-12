@@ -130,3 +130,23 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     }catch(_){return null;}
   };
 })();
+
+/* Tab-scoped private snapshot cache. Callers must pass freshly verified access.
+   Never store credentials or live settlement state here. */
+(()=>{
+ const prefix='qc-private-snapshot-v1:';
+ const sdk=window.qcSupabase;if(!sdk)return;
+ let user=null;
+ function clear(){try{for(let i=sessionStorage.length-1;i>=0;i--){const k=sessionStorage.key(i);if(k?.startsWith(prefix))sessionStorage.removeItem(k);}}catch(_){}}
+ sdk.auth.onAuthStateChange((event,session)=>{
+   const next=session?.user?.id||null;
+   if(event==='SIGNED_OUT'||event==='USER_UPDATED'||(user&&user!==next))clear();
+   user=next;
+ });
+ const key=(access,kind,id)=>access?.isPro===true&&access?.loggedIn===true&&access.userId&&access.userId===user?prefix+access.userId+':'+kind+':'+id:null;
+ window.qcPrivateSnapshot={
+   read(access,kind,id,maxAge=60000){try{const k=key(access,kind,id);if(!k)return null;const c=JSON.parse(sessionStorage.getItem(k)||'null');return c&&Date.now()-c.at>=0&&Date.now()-c.at<maxAge?c.value:null;}catch(_){return null;}},
+   write(access,kind,id,value){try{const k=key(access,kind,id);if(k&&value)sessionStorage.setItem(k,JSON.stringify({at:Date.now(),value}));}catch(_){}},
+   clear
+ };
+})();
