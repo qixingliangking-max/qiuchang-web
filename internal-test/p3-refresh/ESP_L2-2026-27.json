@@ -38,13 +38,14 @@
   },
   "last_successful_refresh_at": "2026-12-12T05:56:05.955Z",
   "last_published_blob_sha": "bed2e4ce09867cced5c4e0863d6fb3599c401691",
-  "confirmed_abandoned_source_match_ids": [
-    "5868523"
-  ],
+  "confirmed_abandoned_source_match_ids": [],
   "confirmed_abandoned_audit": {
     "reviewed_at": "2026-11-25",
     "match": "2026-11-02 特内里费 vs 安道尔FC",
     "reason": "P1 league_matches.status=abandoned and raw.qc_exclusion.reason=abandoned; FotMob league source incorrectly states finished. Provisional 2-2 does not count as completed.",
-    "protection": "Exclude only this explicitly verified source ID from P3; all other past disappearances remain blocking."
+    "protection": "Remove only 5868523 from the active exclusion list; preserve all other fixture validation and promotion gates.",
+    "superseded_at": "2026-12-11",
+    "resolution": "Official final without resumption; production league_matches.status=finished, FT 2-2, qc_reactivation.official_status=FT; decision date 2026-11-04.",
+    "official_source_url": "https://rfef.es/sites/default/files/sanciones/Resolucion_TFE_AND_2D.pdf"
   }
 }
