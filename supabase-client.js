@@ -108,7 +108,18 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     navPending={id,promise};
     try{return await promise}finally{if(navPending?.promise===promise)navPending=null}
   };
-  sdk.auth.onAuthStateChange((event)=>{
-    if(event==='SIGNED_OUT'||event==='USER_UPDATED')window.qcClearMemberNav();
+  let currentUser=null;
+  sdk.auth.onAuthStateChange((event,session)=>{
+    const id=session?.user?.id||null;
+    if(event==='SIGNED_OUT'||event==='USER_UPDATED'||(currentUser&&currentUser!==id))
+      window.qcClearMemberNav();
+    currentUser=id;
   });
+  // UI-only identity hint: never use it to authorize protected records.
+  window.qcMemberNavHint=function(){
+    try{
+      const c=JSON.parse(sessionStorage.getItem(key)||'null');
+      return c?.pro===true&&c.until>Date.now()?c:null;
+    }catch(_){return null;}
+  };
 })();
