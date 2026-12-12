@@ -285,6 +285,9 @@
   window.addEventListener('pageshow',function(){close();document.querySelectorAll('[data-qc-nav-pending]').forEach(function(a){a.removeAttribute('data-qc-nav-pending')})});
 })();
 </script>
+<link rel="preload" as="script" href="league-p3-public.js?v=20261203p3round1">
+<link rel="preload" as="script" href="league-p4-public.js?v=20261202p4shadow1">
+<link rel="preload" as="script" href="league-archive-snapshot-v2.js?v=20261202p4shadow1">
 </head>
 <body class="qc-home qc-league-record-test">
 <div class="shell">
@@ -330,6 +333,6 @@
 <script defer src="supabase-config.js"></script>
 <script defer src="supabase-client.js?v=20261212sharedauth5"></script>
 <!-- Heavy league/P2/P3 modules are injected only after verified Pro access. -->
-<script defer src="league-entry.js?v=20261212sharedauth5"></script>
+<script defer src="league-entry.js?v=20261212authlock6"></script>
 </body>
 </html>
