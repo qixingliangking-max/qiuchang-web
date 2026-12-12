@@ -70,3 +70,36 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     }
   );
 }
+
+/* Navigation-only membership hint. Protected data remains server/RLS gated. */
+(function(){
+  const sdk=window.qcSupabase;
+  if(!sdk)return;
+  const key='qc-member-nav-v1';
+  let pending=null;
+  window.qcClearMemberNav=function(){try{sessionStorage.removeItem(key)}catch(_){}};
+  window.qcMemberNavCheck=async function(session,force=false){
+    const id=session?.user?.id;
+    if(!id)return {data:false,error:null};
+    if(!force){
+      try{
+        const c=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(c?.id===id && c.until>Date.now() && c.pro===true)
+          return {data:true,error:null};
+      }catch(_){}
+    }
+    if(pending?.id===id)return pending.promise;
+    const promise=(async()=>{
+      const result=await sdk.rpc('has_active_pro_access');
+      if(!result.error && result.data===true){
+        try{sessionStorage.setItem(key,JSON.stringify({id,pro:true,until:Math.min(Date.now()+60000,(session.expires_at||0)*1000)}))}catch(_){}
+      }else window.qcClearMemberNav();
+      return result;
+    })();
+    pending={id,promise};
+    try{return await promise}finally{if(pending?.promise===promise)pending=null}
+  };
+  sdk.auth.onAuthStateChange((event)=>{
+    if(event==='SIGNED_OUT'||event==='USER_UPDATED')window.qcClearMemberNav();
+  });
+})();
