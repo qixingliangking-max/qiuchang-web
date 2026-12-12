@@ -47,7 +47,8 @@ test('member Pro: one session and one server query, reused by app and navigation
  assert.equal(session.data.session.user.id,'member');
  assert.equal(h.counts.session,1);
  assert.equal(h.counts.entitlement,1);
- assert.match(h.cards.innerHTML,/会员已验证/);
+ assert.match(h.meta.textContent,/会员已验证/);
+ assert.equal(h.cards.innerHTML,''); // incomplete snapshot must not paint prediction rows
 });
 test('guest: one session read, zero Pro queries, login prompt visible',async()=>{
  const h=setup({session:null});
@@ -109,8 +110,8 @@ test('main auth has no nested retry or duplicate homepage Pro check',()=>{
 });
 test('lightweight two-step primer loads before app with shared session',()=>{
  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
- const p=html.indexOf('home-auth-prime.js?v=20261203sessionrace1');
- const a=html.indexOf('app.js?v=20261203handicap90v2');
+ const p=html.search(/<script\b[^>]*\bsrc="home-auth-prime\.js\?v=[^"\s]+"/);
+ const a=html.search(/<script\b[^>]*\bsrc="app\.js\?v=[^"\s]+"/);
  assert.ok(p>0&&a>p);
  assert.match(prime,/window\.qcHomeEarlySession=Promise\.race/);
  assert.equal((prime.match(/rpc\('has_active_pro_access'\)/g)||[]).length,1);
