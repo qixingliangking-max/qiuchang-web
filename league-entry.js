@@ -68,7 +68,7 @@
   async function authorize(session,token){
     root.innerHTML=gate('正在核验会员权限','正在安全确认联赛档案访问资格。');
     try{
-      const {data,error}=await sdk.rpc('has_active_pro_access');
+      const {data,error}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
       if(token!==epoch) return;
       if(error) throw error;
       if(data!==true){
@@ -145,9 +145,7 @@
   });
   const timer=setTimeout(()=>{
     if(started) return;
-    root.innerHTML=gate('请先登录',
-      '登录后可查看联赛档案。如已登录，正在继续确认账号状态。',
-      loginUrl,'立即登录');
+    root.innerHTML=gate('正在恢复登录状态','正在连接账号服务。');
   },900);
   Promise.resolve().then(()=>sdk.auth.getSession()).then(({data,error})=>{
     clearTimeout(timer);
