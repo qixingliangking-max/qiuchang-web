@@ -5112,7 +5112,15 @@ async function setupJcMatchDetail(options={}){
     return {
       access,canViewPremium,
       detailSnapshotPromise:canViewPremium
-        ? earlyDetailSnapshot.then(snapshot=>snapshot&&!snapshot.readFailed?snapshot:jcFetchDetailPredictionSnapshot(id,access))
+        ? (async()=>{
+          const cached=window.qcPrivateSnapshot?.read(access,'detail',String(id));
+          if(cached?.model&&cached.analysis?.status==='ready')return cached;
+          const early=await earlyDetailSnapshot;
+          const bundle=early&&!early.readFailed?early:await jcFetchDetailPredictionSnapshot(id,access);
+          if(bundle?.model&&bundle.analysis?.status==='ready')
+            window.qcPrivateSnapshot?.write(access,'detail',String(id),bundle);
+          return bundle;
+        })()
         : Promise.resolve(null)
     };
   });
