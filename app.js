@@ -6119,8 +6119,10 @@ async function setupAuthNav(){
     if(profileLink){profileLink.hidden=!loggedIn;profileLink.style.display=loggedIn?'block':'none';}
     if(logoutLink){logoutLink.hidden=!loggedIn;logoutLink.style.display=loggedIn?'block':'none';}
   };
-  // Hide protected navigation immediately, before Safari resolves a session.
-  apply(null);
+  // Unknown is not signed out. Keep account links neutral until session resolves.
+  for(const link of [loginLink,registerLink,profileLink,logoutLink,...memberLinks]){
+    if(link){link.hidden=true;link.style.display='none';}
+  }
   if(logoutLink){
     logoutLink.textContent='退出登录';
     logoutLink.onclick=async e=>{
@@ -6131,7 +6133,7 @@ async function setupAuthNav(){
     };
   }
   const {data,error}=await qcGetSharedSession();
-  apply(!error?data?.session:null);
+  if(!error) apply(data?.session||null);
   // An expired or restored session must update the menu without a page reload.
   window.qcSupabase.auth.onAuthStateChange((_event,session)=>apply(session));
 }
