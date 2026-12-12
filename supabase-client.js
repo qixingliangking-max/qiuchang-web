@@ -85,11 +85,18 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
   const key='qc-member-nav-v1';
   let pending=null;
   let navPending=null;
+  let authEpoch=0;
   // Share concurrent authoritative checks within a document, without
   // treating a browser-controlled navigation hint as authorization.
   window.qcVerifyPro=async function(){
     if(pending)return pending;
-    const request=Promise.resolve().then(()=>sdk.rpc('has_active_pro_access'));
+    const epoch=authEpoch;
+    let timer;
+    const request=Promise.race([
+      Promise.resolve().then(()=>sdk.rpc('has_active_pro_access')),
+      new Promise(resolve=>{timer=setTimeout(()=>resolve({data:null,error:new Error('Membership verification timeout')}),5000);})
+    ]).then(result=>epoch===authEpoch?result:{data:null,error:new Error('Session changed')})
+      .finally(()=>clearTimeout(timer));
     pending=request;
     try{return await request}finally{if(pending===request)pending=null;}
   };
@@ -118,8 +125,10 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
   let currentUser=null;
   sdk.auth.onAuthStateChange((event,session)=>{
     const id=session?.user?.id||null;
-    if(event==='SIGNED_OUT'||event==='USER_UPDATED'||(currentUser&&currentUser!==id))
+    if(event==='SIGNED_OUT'||event==='USER_UPDATED'||(currentUser&&currentUser!==id)){
+      authEpoch++;pending=null;navPending=null;
       window.qcClearMemberNav();
+    }
     currentUser=id;
   });
   // UI-only identity hint: never use it to authorize protected records.
