@@ -309,14 +309,14 @@
       "quality_tier": "PILOT_FULL",
       "teams": 22,
       "published_path": "internal-test/p3-data/ESP_L2-2026-27.json",
-      "blob_sha": "bed2e4ce09867cced5c4e0863d6fb3599c401691",
+      "blob_sha": "287845641fa6cc2d1e8909ba0f474b95fa403f62",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "avg_team_depth_coverage_pct": 71.9,
       "gate_report": "internal-test/p3-candidates/ESP_L2-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-12T05:56:05.955Z",
-      "finished_matches": 187
+      "last_incremental_refresh_at": "2026-12-12T06:02:30.624Z",
+      "finished_matches": 188
     },
     {
       "league_code": "NED_EE",
