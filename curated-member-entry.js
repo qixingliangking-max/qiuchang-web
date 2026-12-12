@@ -106,8 +106,8 @@
  }
  let receivedEvent=false;
  sdk.auth.onAuthStateChange((event,session)=>{
-  if(event==='SIGNED_OUT'){receivedEvent=true;useSession(null);}
-  else if(event==='SIGNED_IN'){receivedEvent=true;useSession(session);}
+  if(event==='SIGNED_OUT'){receivedEvent=true;setTimeout(()=>useSession(null),0);}
+  else if(event==='SIGNED_IN'||event==='INITIAL_SESSION'){receivedEvent=true;setTimeout(()=>useSession(session),0);}
  });
  const notice=setTimeout(()=>{
   if(!initialized)makeGate('正在确认登录状态','账号服务响应较慢；如未登录可前往登录页。',loginUrl,'前往登录');
