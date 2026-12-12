@@ -5705,6 +5705,8 @@ async function setupDemoAuth(){
         try{ sessionStorage.setItem('qc-auth-handoff',String(Date.now())); }catch(_){}
         // Successful signInWithPassword has persisted the session. Another
         // getSession may wait on refresh/storage locks on desktop browsers.
+        // Establish a short-lived navigation hint at login; data authorization stays server-side.
+        try{await Promise.race([window.qcMemberNavCheck?.(data.session,true),new Promise(resolve=>setTimeout(resolve,1200))]);}catch(_){}
         // Ancillary audit must not block navigation indefinitely.
         try{
           await Promise.race([
@@ -6128,6 +6130,7 @@ async function setupAuthNav(){
   for(const link of [loginLink,registerLink,profileLink,logoutLink,...memberLinks]){
     if(link){link.hidden=true;link.style.display='none';}
   }
+  if(window.qcMemberNavHint?.()) apply({user:{}});
   if(logoutLink){
     logoutLink.textContent='退出登录';
     logoutLink.onclick=async e=>{
