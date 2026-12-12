@@ -137,10 +137,10 @@
   sdk.auth.onAuthStateChange((event,session)=>{
     if(event==='INITIAL_SESSION' || event==='SIGNED_OUT'){
       receivedEvent=true;
-      useSession(event==='SIGNED_OUT'?null:session);
+      setTimeout(()=>useSession(event==='SIGNED_OUT'?null:session),0);
     }else if(event==='SIGNED_IN'){
       receivedEvent=true;
-      useSession(session);
+      setTimeout(()=>useSession(session),0);
     }
   });
   const timer=setTimeout(()=>{
