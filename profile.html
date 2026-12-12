@@ -57,7 +57,7 @@
     var a=t.closest('.drawer a[href]');
     if(!a||!b.contains(a)||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||a.hasAttribute('download'))return;
     if(!/^(?:index|football|league|profile)\.html(?:[?#].*)?$/.test(a.getAttribute('href')||''))return;
-    clearTimeout(timer);
+    close();
     a.setAttribute('data-qc-nav-pending','true');
     setTimeout(function(){a.removeAttribute('data-qc-nav-pending')},1500);
     // Native navigation is untouched; never intercept auth, logout or data access.
@@ -160,6 +160,6 @@
   <script defer src="assets/vendor/supabase-js-2.117.3.js"></script>
   <script defer src="supabase-config.js"></script>
   <script defer src="supabase-client.js?v=20260927autologin1"></script>
-  <script defer src="app.js?v=20261202curatednav1"></script>
+  <script defer src="app.js?v=20261204historycache1"></script>
 </body>
 </html>
