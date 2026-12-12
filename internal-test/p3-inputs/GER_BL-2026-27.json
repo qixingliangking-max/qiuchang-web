@@ -964,7 +964,7 @@
       "home_team": "沙尔克04",
       "away_team": "多特蒙德",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T14:30:00.000Z"
+      "kickoff_at": "2026-12-06T14:30:00Z"
     },
     {
       "source_match_id": "5881246",
@@ -973,7 +973,16 @@
       "home_team": "埃尔弗斯堡",
       "away_team": "斯图加特",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T16:30:00.000Z"
+      "kickoff_at": "2026-12-06T16:30:00Z"
+    },
+    {
+      "source_match_id": "5881254",
+      "page_url": "/match/5881254",
+      "match_id": "fotmob:5881254",
+      "home_team": "汉堡",
+      "away_team": "沙尔克04",
+      "match_date": "2026-12-11",
+      "kickoff_at": "2026-12-11T19:30:00Z"
     }
   ]
 }

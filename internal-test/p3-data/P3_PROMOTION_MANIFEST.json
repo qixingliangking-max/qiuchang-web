@@ -144,14 +144,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/GER_BL-2026-27.json",
-      "blob_sha": "9cde6897379580c6db9eed7af6fead0f526b2dea",
+      "blob_sha": "308057c84baaf40ed35e03351147a1a1c6e18d44",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "avg_team_depth_coverage_pct": 34.9,
       "gate_report": "internal-test/p3-candidates/GER_BL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-06T22:29:14.912Z",
-      "finished_matches": 108
+      "last_incremental_refresh_at": "2026-12-12T05:57:52.675Z",
+      "finished_matches": 109
     },
     {
       "league_code": "ITA_SA",
@@ -159,14 +159,14 @@
       "quality_tier": "LIMITED",
       "teams": 20,
       "published_path": "internal-test/p3-data/ITA_SA-2026-27.json",
-      "blob_sha": "edb7f67ae273441e1adc87c200aad7458842e0d1",
+      "blob_sha": "8ce08fa1b797009ee23d9ee6f4aa69542b272609",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 50,
+      "avg_team_depth_coverage_pct": 50.9,
       "gate_report": "internal-test/p3-candidates/ITA_SA-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-08T01:57:14.711Z",
-      "finished_matches": 140
+      "last_incremental_refresh_at": "2026-12-12T05:58:03.901Z",
+      "finished_matches": 141
     },
     {
       "league_code": "FRA_L1",
@@ -174,14 +174,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/FRA_L1-2026-27.json",
-      "blob_sha": "8dd5df3ccfcea9131921dd1639ad6923e8b2eafb",
+      "blob_sha": "3bf5906f8331d8bdf6d6c03e273e8cb3146d4acf",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 39.4,
+      "avg_team_depth_coverage_pct": 40.9,
       "gate_report": "internal-test/p3-candidates/FRA_L1-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-06T22:28:40.611Z",
-      "finished_matches": 117
+      "last_incremental_refresh_at": "2026-12-12T05:56:57.193Z",
+      "finished_matches": 118
     },
     {
       "league_code": "ENG_PL",
@@ -219,14 +219,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/POR_PL-2026-27.json",
-      "blob_sha": "43050f4123e53077f838b24359731a4a1c6d550a",
+      "blob_sha": "0b5ed3330a055190ee57eb786c3ee9cef04ef78b",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 31.8,
+      "avg_team_depth_coverage_pct": 32.8,
       "gate_report": "internal-test/p3-candidates/POR_PL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-08T01:58:15.301Z",
-      "finished_matches": 116
+      "last_incremental_refresh_at": "2026-12-12T05:59:06.389Z",
+      "finished_matches": 117
     },
     {
       "league_code": "ESP_LL",
@@ -234,14 +234,14 @@
       "quality_tier": "LIMITED",
       "teams": 20,
       "published_path": "internal-test/p3-data/ESP_LL-2026-27.json",
-      "blob_sha": "cb1a9b3af90ce11a86e630ed5669221b9c5868c1",
+      "blob_sha": "18f0e3882755ff7e0919858b5f01f9c7c6dc402d",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "avg_team_depth_coverage_pct": 65,
       "gate_report": "internal-test/p3-candidates/ESP_LL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-10T05:53:27.065Z",
-      "finished_matches": 152
+      "last_incremental_refresh_at": "2026-12-12T05:56:34.625Z",
+      "finished_matches": 153
     },
     {
       "league_code": "GER_B2",
@@ -249,14 +249,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/GER_B2-2026-27.json",
-      "blob_sha": "663ca83d9dceccb18a34dc60bf44001374b59878",
+      "blob_sha": "d6cc17519a5a8213c60375b062b6fecbb6741506",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 47,
+      "avg_team_depth_coverage_pct": 46.5,
       "gate_report": "internal-test/p3-candidates/GER_B2-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-06T22:28:55.234Z",
-      "finished_matches": 126
+      "last_incremental_refresh_at": "2026-12-12T05:57:30.418Z",
+      "finished_matches": 128
     },
     {
       "league_code": "ITA_SB",
@@ -279,14 +279,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/FRA_L2-2026-27.json",
-      "blob_sha": "09f9aac01e44a54a3e4ee641290f019924fe4c14",
+      "blob_sha": "7e4fc9461dd66487f6c1a2c5669f6d151fa24545",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 61.6,
+      "avg_team_depth_coverage_pct": 64.1,
       "gate_report": "internal-test/p3-candidates/FRA_L2-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-08T01:56:48.851Z",
-      "finished_matches": 126
+      "last_incremental_refresh_at": "2026-12-12T05:57:09.303Z",
+      "finished_matches": 131
     },
     {
       "league_code": "ENG_CH",
@@ -294,14 +294,14 @@
       "quality_tier": "PILOT_FULL",
       "teams": 24,
       "published_path": "internal-test/p3-data/ENG_CH-2026-27.json",
-      "blob_sha": "fa8e27d95e7abd0ddccb015b9795237344234d6a",
+      "blob_sha": "14c99c846e7b5bc42e0f5eed4630f51fb062e9bc",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 80.3,
+      "avg_team_depth_coverage_pct": 80.7,
       "gate_report": "internal-test/p3-candidates/ENG_CH-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-10T05:52:16.842Z",
-      "finished_matches": 240
+      "last_incremental_refresh_at": "2026-12-12T05:55:25.084Z",
+      "finished_matches": 241
     },
     {
       "league_code": "ESP_L2",
@@ -309,14 +309,14 @@
       "quality_tier": "PILOT_FULL",
       "teams": 22,
       "published_path": "internal-test/p3-data/ESP_L2-2026-27.json",
-      "blob_sha": "00655bcbd1b48b2f8436cc106515cae3e0cdadfa",
+      "blob_sha": "bed2e4ce09867cced5c4e0863d6fb3599c401691",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "avg_team_depth_coverage_pct": 71.9,
       "gate_report": "internal-test/p3-candidates/ESP_L2-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-10T05:52:59.033Z",
-      "finished_matches": 186
+      "last_incremental_refresh_at": "2026-12-12T05:56:05.955Z",
+      "finished_matches": 187
     },
     {
       "league_code": "NED_EE",
@@ -324,14 +324,14 @@
       "quality_tier": "LIMITED",
       "teams": 20,
       "published_path": "internal-test/p3-data/NED_EE-2026-27.json",
-      "blob_sha": "b32a9766dad7673166a6c260bd1ac0b265ce9bbd",
+      "blob_sha": "f295e98823727a0e15e56b753fc75e607eb9af16",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 62.2,
+      "avg_team_depth_coverage_pct": 66.8,
       "gate_report": "internal-test/p3-candidates/NED_EE-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-09T01:25:10.687Z",
-      "finished_matches": 178
+      "last_incremental_refresh_at": "2026-12-12T05:58:33.904Z",
+      "finished_matches": 188
     },
     {
       "league_code": "BRA_SA",
@@ -385,12 +385,12 @@
       "quality_tier": "LIMITED",
       "teams": 12,
       "published_path": "internal-test/p3-data/AUS_AL-2026-27.json",
-      "blob_sha": "3278215eb383df87a776e63a82823e47ebd5fdbc",
+      "blob_sha": "167798610095ca1e517c226944c36e3186a68514",
       "gate_status": "PASS",
       "avg_team_depth_coverage_pct": 0,
       "gate_report": "internal-test/p3-candidates/AUS_AL-2026-27-gate.json",
-      "last_incremental_refresh_at": "2026-12-06T08:35:00.592Z",
-      "finished_matches": 33,
+      "last_incremental_refresh_at": "2026-12-12T05:55:15.664Z",
+      "finished_matches": 36,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; limited-weight"
     },
@@ -400,12 +400,12 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/SAU_PL-2026-27.json",
-      "blob_sha": "eebbbb4d50e11c83b9589c9b4668868143d369a1",
+      "blob_sha": "0f7979e4cb643c3d452a027cf098f0baa7e7c240",
       "gate_status": "PASS",
-      "avg_team_depth_coverage_pct": 54,
+      "avg_team_depth_coverage_pct": 54.5,
       "gate_report": "internal-test/p3-candidates/SAU_PL-2026-27-gate.json",
-      "last_incremental_refresh_at": "2026-12-11T07:02:44.817Z",
-      "finished_matches": 127,
+      "last_incremental_refresh_at": "2026-12-12T05:59:25.604Z",
+      "finished_matches": 130,
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; limited-weight"
     }

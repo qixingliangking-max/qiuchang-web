@@ -1036,7 +1036,7 @@
       "home_team": "特鲁瓦",
       "away_team": "里昂",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T14:00:00.000Z"
+      "kickoff_at": "2026-12-06T14:00:00Z"
     },
     {
       "source_match_id": "5803014",
@@ -1045,7 +1045,7 @@
       "home_team": "雷恩",
       "away_team": "布雷斯特",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T16:15:00.000Z"
+      "kickoff_at": "2026-12-06T16:15:00Z"
     },
     {
       "source_match_id": "5803011",
@@ -1054,7 +1054,16 @@
       "home_team": "马赛",
       "away_team": "尼斯",
       "match_date": "2026-12-06",
-      "kickoff_at": "2026-12-06T19:45:00.000Z"
+      "kickoff_at": "2026-12-06T19:45:00Z"
+    },
+    {
+      "source_match_id": "5803019",
+      "page_url": "/match/5803019",
+      "match_id": "fotmob:5803019",
+      "home_team": "欧塞尔",
+      "away_team": "图卢兹",
+      "match_date": "2026-12-11",
+      "kickoff_at": "2026-12-11T19:45:00Z"
     }
   ]
 }

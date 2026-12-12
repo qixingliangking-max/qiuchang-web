@@ -3,12 +3,12 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 33,
-  "collected_matches": 33,
+  "input_matches": 36,
+  "collected_matches": 36,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
-  "aggregate_players": 270,
+  "aggregate_players": 273,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
@@ -21,7 +21,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "奥克兰FC",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -31,7 +31,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "悉尼FC",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -41,7 +41,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "珀斯光荣",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -56,17 +56,17 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "阿德莱德联",
-      "matches": 5
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "麦克阿瑟FC",
       "matches": 6
     },
     {
       "type": "LIMITED_SAMPLE",
+      "team": "麦克阿瑟FC",
+      "matches": 7
+    },
+    {
+      "type": "LIMITED_SAMPLE",
       "team": "墨尔本城",
-      "matches": 5
+      "matches": 6
     },
     {
       "type": "LIMITED_SAMPLE",

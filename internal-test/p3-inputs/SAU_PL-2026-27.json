@@ -1145,6 +1145,33 @@
       "away_team": "费哈",
       "match_date": "2026-12-10",
       "kickoff_at": "2026-12-10T17:30:00Z"
+    },
+    {
+      "source_match_id": "1000021492",
+      "page_url": "/match/1000021492",
+      "match_id": "fotmob:1000021492",
+      "home_team": "卡迪西亚",
+      "away_team": "哈萨征服",
+      "match_date": "2026-12-11",
+      "kickoff_at": "2026-12-11T11:40:00Z"
+    },
+    {
+      "source_match_id": "1000021489",
+      "page_url": "/match/1000021489",
+      "match_id": "fotmob:1000021489",
+      "home_team": "拉斯永恒",
+      "away_team": "利雅得新月",
+      "match_date": "2026-12-11",
+      "kickoff_at": "2026-12-11T14:50:00Z"
+    },
+    {
+      "source_match_id": "1000021488",
+      "page_url": "/match/1000021488",
+      "match_id": "fotmob:1000021488",
+      "home_team": "吉达联合",
+      "away_team": "吉达国民",
+      "match_date": "2026-12-11",
+      "kickoff_at": "2026-12-11T17:30:00Z"
     }
   ]
 }
