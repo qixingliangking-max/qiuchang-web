@@ -46,7 +46,8 @@
  }
  function loadAssets(){
   if(!assets){
-   assets=loadScript('internal-test/curated-lab-data-20261019.js?v=20261021publicclean1')
+   window.QC_CURATED_LAB_DATA={matches:[],selectedPlans:{}};
+   assets=Promise.resolve()
     .then(()=>loadScript('internal-test/curated-db-direct-20261022.js?v=20261202officialstart1'))
     .then(()=>loadScript('internal-test/curated-lab-20261019.js?v=20261202officialstart1'));
   }
@@ -64,7 +65,8 @@
     return;
    }
    verified=true;
-   makeGate('正在载入精选方案','会员权限已确认，正在读取最新方案。');
+   content.hidden=false;
+   gate.hidden=true;
    await loadAssets();
    if(token!==authEpoch||!verified)return;
    content.hidden=false;
