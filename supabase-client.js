@@ -45,7 +45,14 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
 
   window.qcSetAutoLoginPreference=function(enabled){
     try{
+      const key='sb-'+new URL(window.QC_SUPABASE_URL).hostname.split('.')[0]+'-auth-token';
+      const previous=qcAuthStorage.getItem(key);
+      // Move the existing SDK session before switching the storage preference.
+      const target=enabled?localStorage:sessionStorage;
+      const other=enabled?sessionStorage:localStorage;
+      if(previous!==null) target.setItem(key,previous);
       localStorage.setItem(QC_AUTO_LOGIN_KEY,enabled?'1':'0');
+      if(previous!==null) other.removeItem(key);
     }catch(_){}
   };
 
