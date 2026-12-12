@@ -220,8 +220,8 @@
       if(retry)retry.onclick=()=>cards.__qcRetryMemberAccess?.();
     }else if(access.isPro){
       if(meta)meta.textContent='会员已验证';
-      cards.innerHTML='<div class="profile-card" role="status">'+
-        '会员已验证，正在显示今日预测…</div>';
+      // Do not overwrite the canonical renderer's pending or existing table.
+      // The protected snapshot promise is already running in parallel.
     }else if(access.loggedIn){
       if(meta)meta.textContent='';
       cards.innerHTML='<div class="qc-premium-gate"><div class="qc-premium-lock" aria-hidden="true">🔒</div>'+
