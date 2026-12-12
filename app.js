@@ -5049,6 +5049,11 @@ async function setupJcMatchDetail(options={}){
 
   // Start access resolution immediately; do not put it in front of the match request.
   const accessPromise=qcGetAccessState();
+  // Start the RLS-protected snapshot in parallel with membership and fixture.
+  const earlyDetailSnapshot=qcGetSharedSession().then(({data,error})=>{
+    if(error||!data?.session?.user?.id)return null;
+    return jcFetchDetailPredictionSnapshot(id,{loggedIn:true,isPro:true});
+  }).catch(()=>null);
 
   let m=jcDetailMatchCache.get(String(id))||null;
   let error=null;
@@ -5096,7 +5101,7 @@ async function setupJcMatchDetail(options={}){
     return {
       access,canViewPremium,
       detailSnapshotPromise:canViewPremium
-        ? jcFetchDetailPredictionSnapshot(id,access)
+        ? earlyDetailSnapshot.then(snapshot=>snapshot||jcFetchDetailPredictionSnapshot(id,access))
         : Promise.resolve(null)
     };
   });
@@ -6417,7 +6422,12 @@ async function setupProfile(){
   const {data:sessionData,error:sessionError}=await qcGetSharedSession();
   const user=sessionData?.session?.user||null;
 
-  if(sessionError || !user){
+  if(sessionError){
+    root.innerHTML='<div class="profile-card" role="status">登录会话暂时无法恢复，请检查网络。 <button type="button" class="btn btn-outline" id="qcProfileRetry">重试</button></div>';
+    document.getElementById('qcProfileRetry')?.addEventListener('click',()=>location.reload());
+    return;
+  }
+  if(!user){
     location.href = 'login.html?v=20261029authhandoff5';
     return;
   }
