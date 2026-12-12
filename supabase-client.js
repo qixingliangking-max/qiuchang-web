@@ -77,6 +77,15 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
   if(!sdk)return;
   const key='qc-member-nav-v1';
   let pending=null;
+  let navPending=null;
+  // Share concurrent authoritative checks within a document, without
+  // treating a browser-controlled navigation hint as authorization.
+  window.qcVerifyPro=async function(){
+    if(pending)return pending;
+    const request=Promise.resolve().then(()=>sdk.rpc('has_active_pro_access'));
+    pending=request;
+    try{return await request}finally{if(pending===request)pending=null;}
+  };
   window.qcClearMemberNav=function(){try{sessionStorage.removeItem(key)}catch(_){}};
   window.qcMemberNavCheck=async function(session,force=false){
     const id=session?.user?.id;
@@ -88,16 +97,16 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
           return {data:true,error:null};
       }catch(_){}
     }
-    if(pending?.id===id)return pending.promise;
+    if(navPending?.id===id)return navPending.promise;
     const promise=(async()=>{
-      const result=await sdk.rpc('has_active_pro_access');
+      const result=await window.qcVerifyPro();
       if(!result.error && result.data===true){
         try{sessionStorage.setItem(key,JSON.stringify({id,pro:true,until:Math.min(Date.now()+60000,(session.expires_at||0)*1000)}))}catch(_){}
       }else window.qcClearMemberNav();
       return result;
     })();
-    pending={id,promise};
-    try{return await promise}finally{if(pending?.promise===promise)pending=null}
+    navPending={id,promise};
+    try{return await promise}finally{if(navPending?.promise===promise)navPending=null}
   };
   sdk.auth.onAuthStateChange((event)=>{
     if(event==='SIGNED_OUT'||event==='USER_UPDATED')window.qcClearMemberNav();
