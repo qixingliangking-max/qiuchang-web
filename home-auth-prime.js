@@ -184,16 +184,18 @@
     if(!validMember || cards.dataset.qcAuthPaintReady==='1')return;
     const access=await window.qcHomeEarlyAccessPromise;
     if(!access?.isPro || !validMember || cards.dataset.qcAuthPaintReady==='1')return;
-    // Settled rows must use the canonical renderer, not the simplified
-    // early table (which has no settlement hit-ring logic). Keep the
-    // authorized snapshot promise warm for app.js, without a wrong first paint.
-    const rows=record?.payload?.rows;
-    if(Array.isArray(rows) && rows.some(m=>{
-      const raw=m?.raw||{};
-      return /^(?:\d{1,2})\s*[-:]\s*(?:\d{1,2})$/.test(String(raw.sectionsNo999||'').trim()) ||
-        /(?:已结束|完赛|已完成|finished|final)/i.test(String(m?.match_status||'')+' '+String(raw.matchStatusName||''));
-    })) return;
-    const markup=quickPredictionTable(record);
+    // Validate completeness before handing the protected record to the canonical renderer.
+    const quickMarkup=quickPredictionTable(record);
+    if(!quickMarkup)return;
+    window.qcHomeEarlyProValidatedRecord=record;
+    const rows=record.payload.rows;
+    const settled=rows.some(m=>/^(?:\d{1,2})\s*[-:]\s*(?:\d{1,2})$/.test(String(m.raw?.sectionsNo999||'').trim()) ||
+      /(?:已结束|完赛|已完成|finished|final)/i.test(String(m.match_status||'')+' '+String(m.raw?.matchStatusName||'')));
+    let markup=quickMarkup;
+    if(settled){
+      if(typeof window.jcRenderOverviewTable!=='function')return;
+      markup=window.jcRenderOverviewTable(rows,proDay,'today');
+    }
     if(!markup)return; // Partial/no FINAL: existing complete public path takes over.
     window.qcHomeEarlyProValidatedRecord=record;
     cards.dataset.qcEarlyProPainted='1';
