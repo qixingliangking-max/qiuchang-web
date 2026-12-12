@@ -4,6 +4,8 @@ on:
   schedule:
     # UTC: Beijing 08:30 and 23:30, following P1/P2 at 08:10 and 23:10.
     - cron: '30 0,15 * * *'
+    # Backup at Beijing 09:45 and 00:45; skip if the preceding refresh succeeded recently.
+    - cron: '45 1,16 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -36,7 +38,35 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
 
+      - name: Check whether scheduled backup is needed
+        id: schedule_guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          node --input-type=module - <<'NODE'
+          import fs from 'node:fs';
+          let run = true;
+          if (process.env.EVENT_NAME === 'schedule' && process.env.EVENT_SCHEDULE === '45 1,16 * * *') {
+            try {
+              const report = JSON.parse(fs.readFileSync('internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json', 'utf8'));
+              const age = Date.now() - Date.parse(report.run_at);
+              if (age >= 0 && age <= 90 * 60 * 1000 &&
+                  report.total_leagues === 27 && report.blocked_leagues === 0 &&
+                  Array.isArray(report.results) && report.results.length === 27 &&
+                  report.results.every(x => ['PROMOTED', 'NO_NEW_FINISHED'].includes(x.status) && Number(x.exit_code) === 0)) {
+                run = false;
+              }
+            } catch (err) {
+              console.log('No valid recent refresh report; proceed with backup.');
+            }
+          }
+          console.log(run ? 'Run P3 refresh' : 'Recent successful refresh; skip duplicate backup');
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'run=' + run + '\n');
+          NODE
+
       - name: Syntax check
+        if: steps.schedule_guard.outputs.run == 'true'
         run: |
           node --check scripts/p3-fixture-safety.mjs
           node --check scripts/p3-fixture-safety.test.mjs
@@ -48,10 +78,11 @@ jobs:
           node --check scripts/p3-promotion-gate.mjs
 
       - name: Check all competitions and refresh only changed leagues
+        if: steps.schedule_guard.outputs.run == 'true'
         run: node scripts/p3-refresh-all.mjs
 
       - name: Commit successful refreshes and reports
-        if: always() && !cancelled()
+        if: always() && !cancelled() && steps.schedule_guard.outputs.run == 'true'
         run: |
           git config user.name "qiuchang-p3-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -68,6 +99,7 @@ jobs:
           fi
 
       - name: Enforce refresh isolation gates
+        if: steps.schedule_guard.outputs.run == 'true'
         run: |
           node - <<'NODE'
           const r=require('./internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json');
