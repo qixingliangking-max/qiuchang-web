@@ -6434,12 +6434,12 @@ async function setupProfile(){
 
   // Start both protected queries immediately, but paint identity as soon as
   // the profile request resolves instead of holding it behind subscription.
-  const profileRequest=Promise.resolve(window.qcSupabase
+  const profileRequest=window.qcProfileEarlyRequests?.userId===user.id ? window.qcProfileEarlyRequests.profile : Promise.resolve(window.qcSupabase
     .from('profiles')
     .select('email,nickname,role,status')
     .eq('id',user.id)
     .single());
-  const subscriptionRequest=Promise.resolve(window.qcSupabase
+  const subscriptionRequest=window.qcProfileEarlyRequests?.userId===user.id ? window.qcProfileEarlyRequests.subscription : Promise.resolve(window.qcSupabase
     .from('subscriptions')
     .select('plan,expires_at,status')
     .eq('user_id',user.id)
