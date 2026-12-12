@@ -4746,11 +4746,16 @@ async function jcFetchDetailPredictionSnapshot(id,access){
     return jcDetailPredictionSnapshotCache.get(key);
   }
 
-  const {data,error}=await qcDetailRead(window.qcSupabase
+  const prime=window.qcDetailPrime;
+  const read=()=>qcDetailRead(window.qcSupabase
     .from('jc_detail_prediction_snapshots')
     .select('jc_match_id,payload,generated_at')
     .eq('jc_match_id',id)
     .maybeSingle());
+  let result=prime?.id===key && prime.promise ? await prime.promise : null;
+  if(prime?.id===key) window.qcDetailPrime=null;
+  if(!result?.data || result.error) result=await read();
+  const {data,error}=result;
 
   if(error){
     console.warn('读取详情锁板快照失败，可重试',error);
@@ -5107,7 +5112,7 @@ async function setupJcMatchDetail(options={}){
     return {
       access,canViewPremium,
       detailSnapshotPromise:canViewPremium
-        ? earlyDetailSnapshot.then(snapshot=>snapshot||jcFetchDetailPredictionSnapshot(id,access))
+        ? earlyDetailSnapshot.then(snapshot=>snapshot&&!snapshot.readFailed?snapshot:jcFetchDetailPredictionSnapshot(id,access))
         : Promise.resolve(null)
     };
   });
