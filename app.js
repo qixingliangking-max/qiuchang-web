@@ -1185,7 +1185,7 @@ function jcFootballHitBlock(m,access){
     const hit=ready?jcFootballHitOddsHtml(m,model,score):'';
     const emptyMobile=hit?'':(ready
       ? '<div class="qc-mobile-report-empty"><span>暂无命中</span>'
-      : '<div class="qc-mobile-report-pending"><span>命中结果同步中</span>')+
+      : '<div class="qc-mobile-report-pending">')+
       '<span class="qc-mobile-report-link">玩法分析报告 <span aria-hidden="true">›</span></span></div>';
     return '<div class="jc-card-after-odds">'+guestLock+hit+emptyMobile+'</div>';
   }
@@ -2474,7 +2474,10 @@ async function loadJcFootball(){
       hydrateHistoricalFootballExtras(allRows,ds,token);
       return;
     }
-    // Current-date fixtures still paint immediately and receive live odds.
+    // Hydrate already settled public cards before the first canonical paint.
+    const settledRows=allRows.filter(m=>qcIsConfirmedFinal(m)&&!qcFootballSettledBundleReady(m));
+    if(settledRows.length) await Promise.allSettled([jcAttachModels(settledRows),jcAttachLatestSnapshots(settledRows)]);
+    if(token!==loadToken) return;
     render();
     // Only HT/FT/completion refresh dynamically, independently of all other data.
     if(qcFootballDateNeedsFinalRefresh(ds))
@@ -2590,7 +2593,10 @@ async function loadJcFootball(){
       refreshFootballLive().catch(error=>console.warn('竞彩跨日首屏补查失败',error));
     hydrateHistoricalFootballExtras(allRows,selectedDate,initialToken);
   }else{
-    // Current-date fixtures paint first; odds and crests follow as before.
+    // Hydrate already settled public cards before the first canonical paint.
+    const settledRows=allRows.filter(m=>qcIsConfirmedFinal(m)&&!qcFootballSettledBundleReady(m));
+    if(settledRows.length) await Promise.allSettled([jcAttachModels(settledRows),jcAttachLatestSnapshots(settledRows)]);
+    if(initialToken!==loadToken) return;
     render();
     // Start the scoreboard check as soon as fixed cards are painted.
     if(qcFootballDateNeedsFinalRefresh(selectedDate))
