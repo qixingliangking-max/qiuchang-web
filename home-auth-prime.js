@@ -211,7 +211,7 @@
   // Once any fixture starts, the canonical live/settled path owns rendering.
   check.then(access=>{
     if(!access?.isPro||!validMember||cards.dataset.qcAuthPaintReady==='1'||cards.dataset.qcEarlyProPainted==='1')return;
-    const record=window.qcPrivateSnapshot?.read(access,'overview',proDay,60000);
+    const record=window.qcPrivateSnapshot?.read(access,'overview',proDay,1800000);
     const rows=record?.payload?.rows;
     if(!Array.isArray(rows)||!rows.every(m=>{
       const kickoff=Date.parse(m.kickoff_at||'');
