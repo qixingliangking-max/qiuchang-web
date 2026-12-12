@@ -57,7 +57,7 @@
   hideCurated();
   makeGate('正在核验会员权限','正在安全确认精选方案的访问资格。');
   try{
-   const {data,error}=await sdk.rpc('has_active_pro_access');
+   const {data,error}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
    if(token!==authEpoch)return;
    if(error)throw error;
    if(data!==true){
@@ -126,7 +126,7 @@
   if(document.hidden||!userId||!verified||checking)return;
   checking=true;const token=authEpoch;
   try{
-   const {data,error}=await sdk.rpc('has_active_pro_access');
+   const {data,error}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
    if(token!==authEpoch)return;
    if(error||data!==true){verified=false;hideCurated();makeGate('精选方案｜Pro会员专享','会员权限需要重新确认；请续费或刷新页面。','profile.html','查看会员服务');}
   }catch(err){
