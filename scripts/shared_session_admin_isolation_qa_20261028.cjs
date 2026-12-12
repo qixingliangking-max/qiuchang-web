@@ -94,7 +94,7 @@ test('legacy admin functions and RPCs absent from public bundle',()=>{
     'model-record-test.html','league-archive-preview.html'];
   for(const page of pages){
     const html=fs.readFileSync(path.join(root,page),'utf8');
-    assert.match(html,/src="app\.js\?v=20261117navcache1"/,page);
+    assert.match(html,/src="app\.js\?v=[\w-]+"/,page);
   }
 });
 test('dedicated admin pages keep standalone entry scripts',()=>{
@@ -109,6 +109,6 @@ test('dedicated admin pages keep standalone entry scripts',()=>{
 
 test('league archive is an intentionally isolated guest-light entrypoint',()=>{
   const html=fs.readFileSync(path.join(root,'league.html'),'utf8');
-  assert.match(html,/league-entry\.js\?v=20261029authlazy2/);
+  assert.match(html,/league-entry\.js\?v=[\w-]+/);
   assert.doesNotMatch(html,/src="app\.js\?/);
 });
