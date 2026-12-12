@@ -53,7 +53,7 @@
       const session=sessionData?.session||null;
       if(!session) return {loggedIn:false,isPro:false};
       knownUserId=session.user?.id||null;
-      const {data:isPro,error:proError}=await sdk.rpc('has_active_pro_access');
+      const {data:isPro,error:proError}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
       if(proError) throw proError;
       return {loggedIn:true,isPro:isPro===true,userId:knownUserId};
     }catch(error){
