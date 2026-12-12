@@ -135,6 +135,21 @@
     if(m)m.setAttribute('aria-expanded','false');
     clearTimeout(timer);
   }
+  // Warm only the intended public HTML document, never protected API data.
+  document.addEventListener('pointerdown',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.drawer a[href],.qc-desktop-nav a[href]');
+    if(!a||a.hidden||a.target==='_blank')return;
+    var href=a.getAttribute('href')||'';
+    if(!/^(?:index|football|league|profile)\.html$/.test(href))return;
+    var c=navigator.connection;
+    if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+    if(document.querySelector('link[data-qc-nav-warm="'+href+'"]'))return;
+    var h=document.createElement('link');
+    if(!h.relList||!h.relList.supports||!h.relList.supports('prefetch'))return;
+    h.rel='prefetch';h.href=href;h.fetchPriority='low';
+    h.setAttribute('data-qc-nav-warm',href);
+    document.head.appendChild(h);
+  },{passive:true});
   function hint(){
     if(hintAdded||document.visibilityState==='hidden')return;
     if(!window.matchMedia('(max-width:900px)').matches)return;
