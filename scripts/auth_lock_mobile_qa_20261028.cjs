@@ -60,9 +60,11 @@ test('shared cached application asset across active user pages',()=>{
   const pages=['index.html','football.html',
     'jc-match.html','profile.html','register.html',
     'forgot-password.html','reset-password.html','verify.html'];
+  const version=fs.readFileSync(path.join(root,'index.html'),'utf8').match(/<script\b[^>]*src="app\.js\?v=([\w-]+)"/)?.[1];
+  assert.ok(version,'versioned app asset required');
   for(const page of pages){
     const html=fs.readFileSync(path.join(root,page),'utf8');
-    assert.match(html,/<script\b[^>]*src="app\.js\?v=20261117navcache1"/,
+    assert.equal(html.match(/<script\b[^>]*src="app\.js\?v=([\w-]+)"/)?.[1],version,
       page+' must use the same app.js cache key');
   }
   const login=fs.readFileSync(path.join(root,'login.html'),'utf8');
@@ -72,6 +74,6 @@ test('shared cached application asset across active user pages',()=>{
 
 test('league archive is an intentionally isolated guest-light entrypoint',()=>{
   const html=fs.readFileSync(path.join(root,'league.html'),'utf8');
-  assert.match(html,/league-entry\.js\?v=20261029authlazy2/);
+  assert.match(html,/league-entry\.js\?v=[\w-]+/);
   assert.doesNotMatch(html,/src="app\.js\?/);
 });
