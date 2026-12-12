@@ -186,6 +186,7 @@
     if(!access?.isPro || !validMember || cards.dataset.qcAuthPaintReady==='1')return;
     // Validate completeness before handing the protected record to the canonical renderer.
     const quickMarkup=quickPredictionTable(record);
+    if(quickMarkup)window.qcPrivateSnapshot?.write(access,'overview',proDay,record);
     if(!quickMarkup)return;
     window.qcHomeEarlyProValidatedRecord=record;
     const rows=record.payload.rows;
@@ -205,6 +206,24 @@
     if(meta)meta.textContent='会员已验证 · '+record.match_count+'场';
     window.qcHomeProFirstPaintAt=Date.now();
   }).catch(error=>console.warn('会员首屏预显示失败，继续使用正式渲染',error));
+
+  // Reuse only a complete pre-kickoff snapshot after authoritative access.
+  // Once any fixture starts, the canonical live/settled path owns rendering.
+  check.then(access=>{
+    if(!access?.isPro||!validMember||cards.dataset.qcAuthPaintReady==='1'||cards.dataset.qcEarlyProPainted==='1')return;
+    const record=window.qcPrivateSnapshot?.read(access,'overview',proDay,60000);
+    const rows=record?.payload?.rows;
+    if(!Array.isArray(rows)||!rows.every(m=>{
+      const kickoff=Date.parse(m.kickoff_at||'');
+      return Number.isFinite(kickoff)&&kickoff>Date.now()&&!/已结束|完赛|已完成|finished|final/i.test(String(m.match_status||''));
+    }))return;
+    const markup=quickPredictionTable(record);
+    if(!markup)return;
+    cards.innerHTML=markup;
+    cards.dataset.qcEarlyProPainted='1';
+    cards.dataset.qcEarlyProDate=proDay;
+    // Do not replace the network promise or mark this cached record authoritative.
+  }).catch(()=>{});
 
   // Show the result before the large app initializes. This never renders
   // protected predictions; those still require server-verified Pro access.
