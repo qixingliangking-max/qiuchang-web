@@ -145,7 +145,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
  });
  const key=(access,kind,id)=>access?.isPro===true&&access?.loggedIn===true&&access.userId&&access.userId===user?prefix+access.userId+':'+kind+':'+id:null;
  window.qcPrivateSnapshot={
-   read(access,kind,id,maxAge=60000){try{const k=key(access,kind,id);if(!k)return null;const c=JSON.parse(sessionStorage.getItem(k)||'null');return c&&Date.now()-c.at>=0&&Date.now()-c.at<maxAge?c.value:null;}catch(_){return null;}},
+   read(access,kind,id,maxAge=({detail:86400000,overview:1800000,curated:1800000,league:86400000,profile:1800000}[kind]||60000)){try{const k=key(access,kind,id);if(!k)return null;const c=JSON.parse(sessionStorage.getItem(k)||'null');return c&&Date.now()-c.at>=0&&Date.now()-c.at<maxAge?c.value:null;}catch(_){return null;}},
    write(access,kind,id,value){try{const k=key(access,kind,id);if(k&&value)sessionStorage.setItem(k,JSON.stringify({at:Date.now(),value}));}catch(_){}},
    clear
  };
