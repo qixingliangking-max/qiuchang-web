@@ -45,7 +45,7 @@
     return null;
   });
 
-  const check=(async()=>{
+  const checkWork=(async()=>{
     let knownUserId=null;
     try{
       const {data:sessionData,error:sessionError}=await window.qcHomeEarlySession;
@@ -63,6 +63,8 @@
     }
   })();
 
+  let deadline;
+  const check=Promise.race([checkWork,new Promise(resolve=>{deadline=setTimeout(()=>resolve({loggedIn:false,isPro:false,verificationPending:true}),8000);})]).finally(()=>clearTimeout(deadline));
   // The 4s budget controls only the user-facing slow-network notice.
   // It must never throw away the eventual success or force a second query.
   window.qcHomeEarlyAccessPromise=check;
