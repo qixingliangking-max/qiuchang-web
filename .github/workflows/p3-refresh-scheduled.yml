@@ -52,8 +52,8 @@ jobs:
               const report = JSON.parse(fs.readFileSync('internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json', 'utf8'));
               const age = Date.now() - Date.parse(report.run_at);
               if (age >= 0 && age <= 90 * 60 * 1000 &&
-                  report.total_leagues === 27 && report.blocked_leagues === 0 &&
-                  Array.isArray(report.results) && report.results.length === 27 &&
+                  report.total_leagues === 23 && report.blocked_leagues === 0 &&
+                  Array.isArray(report.results) && report.results.length === 23 &&
                   report.results.every(x => ['PROMOTED', 'NO_NEW_FINISHED'].includes(x.status) && Number(x.exit_code) === 0)) {
                 run = false;
               }
