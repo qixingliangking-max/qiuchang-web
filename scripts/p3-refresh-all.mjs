@@ -4,9 +4,13 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 const dir=path.join('internal-test','p3-refresh');
+// Ended seasons remain published, but are excluded from daily source collection.
+const pausedLeagues=new Set(['FIN_VL','SWE_AS','KOR_K1','BRA_SA']);
 const configs=fs.readdirSync(dir)
   .filter(name=>/^[A-Z0-9_]+-(?:\d{4}|\d{4}-\d{2})\.json$/.test(name))
+  .filter(name=>!pausedLeagues.has(name.split('-')[0]))
   .sort();
+if(configs.length!==23) throw new Error(`Expected 23 active P3 configs, got ${configs.length}`);
 
 const results=[];
 for(const name of configs){
@@ -52,6 +56,7 @@ const summary={
   run_at:new Date().toISOString(),
   schedule_policy:'08:30 + 23:30 Asia/Shanghai',
   total_leagues:results.length,
+  paused_leagues:[...pausedLeagues],
   promoted_leagues:promoted.length,
   noop_leagues:noops.length,
   blocked_leagues:blocked.length,
