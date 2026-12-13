@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 38,
-  "collected_matches": 38,
+  "input_matches": 39,
+  "collected_matches": 39,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -36,7 +36,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "惠灵顿凤凰",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -51,7 +51,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "西悉尼流浪者",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
