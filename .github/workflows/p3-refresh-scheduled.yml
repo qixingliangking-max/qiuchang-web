@@ -4,8 +4,9 @@ on:
   schedule:
     # UTC: Beijing 08:30 and 23:30, following P1/P2 at 08:10 and 23:10.
     - cron: '30 0,15 * * *'
-    # Backup at Beijing 09:45 and 00:45; skip if the preceding refresh succeeded recently.
-    - cron: '45 1,16 * * *'
+    # Backup at Beijing 09:05 and 00:05, ahead of the 09:30/00:30 quality audit.
+    # The slot guard skips successful runs and protects against immediate retries.
+    - cron: '5 1,16 * * *'
   workflow_dispatch:
   # Reuse existing successful publication completions to recover missed P3 cron slots.
   workflow_run:
