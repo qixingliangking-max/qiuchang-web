@@ -7,6 +7,11 @@ on:
     # Backup at Beijing 09:45 and 00:45; skip if the preceding refresh succeeded recently.
     - cron: '45 1,16 * * *'
   workflow_dispatch:
+  # Reuse existing successful publication completions to recover missed P3 cron slots.
+  workflow_run:
+    workflows: ["Publish finalized public football history", "Publish confirmed final scores into static fixture file"]
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -22,6 +27,12 @@ concurrency:
 
 jobs:
   refresh:
+    if: >-
+      github.repository == 'qixingliangking-max/qiuchang-web' &&
+      (github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'schedule' &&
+       github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -38,30 +49,40 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
 
-      - name: Check whether scheduled backup is needed
+      - name: Check whether the current P3 slot is still due
         id: schedule_guard
         env:
           EVENT_NAME: ${{ github.event_name }}
-          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          TRIGGER_AT: ${{ github.event.head_commit.timestamp }}
         run: |
           node --input-type=module - <<'NODE'
           import fs from 'node:fs';
-          let run = true;
-          if (process.env.EVENT_NAME === 'schedule' && process.env.EVENT_SCHEDULE === '45 1,16 * * *') {
-            try {
-              const report = JSON.parse(fs.readFileSync('internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json', 'utf8'));
-              const age = Date.now() - Date.parse(report.run_at);
-              if (age >= 0 && age <= 90 * 60 * 1000 &&
-                  report.total_leagues === 23 && report.blocked_leagues === 0 &&
-                  Array.isArray(report.results) && report.results.length === 23 &&
-                  report.results.every(x => ['PROMOTED', 'NO_NEW_FINISHED'].includes(x.status) && Number(x.exit_code) === 0)) {
-                run = false;
-              }
-            } catch (err) {
-              console.log('No valid recent refresh report; proceed with backup.');
+          function shouldRun(event, now, report, triggerAt) {
+            const day = new Date(now);
+            day.setUTCHours(0, 0, 0, 0);
+            const base = day.getTime();
+            const slots = [base - 86400000 + 15.5*3600000, base + 0.5*3600000, base + 15.5*3600000];
+            const due = Math.max(...slots.filter(t => t <= now));
+            const last = Date.parse(report?.run_at ?? '');
+            const current = Number.isFinite(last) && last >= due && last <= now;
+            const attempted = current && report.total_leagues === 23 &&
+              Array.isArray(report.results) && report.results.length === 23;
+            const successful = attempted && report.blocked_leagues === 0 &&
+              report.results.every(x => ['PROMOTED','NO_NEW_FINISHED'].includes(x.status) && Number(x.exit_code) === 0);
+            if (event === 'workflow_dispatch') return true;
+            if (event === 'push') return !(successful && Number.isFinite(triggerAt) && last >= triggerAt);
+            if (event === 'workflow_run') {
+              // Only fill a missed slot, never restart a reported failed collection or retry a healthy run.
+              return now >= due + 15*60000 && !attempted;
             }
+            // Scheduled main and backup retain their existing timing. Do not duplicate a good report,
+            // or immediately retry a reported failure.
+            return !successful && !(attempted && now - last < 90*60000);
           }
-          console.log(run ? 'Run P3 refresh' : 'Recent successful refresh; skip duplicate backup');
+          let report = null;
+          try { report = JSON.parse(fs.readFileSync('internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json', 'utf8')); } catch {}
+          const run = shouldRun(process.env.EVENT_NAME, Date.now(), report, Date.parse(process.env.TRIGGER_AT || ''));
+          console.log(run ? 'Run P3 refresh for due slot' : 'Skip: slot not due, already checked, or recent failure');
           fs.appendFileSync(process.env.GITHUB_OUTPUT, 'run=' + run + '\n');
           NODE
 
