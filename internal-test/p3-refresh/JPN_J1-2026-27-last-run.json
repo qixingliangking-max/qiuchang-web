@@ -1,21 +1,20 @@
 {
   "league_code": "JPN_J1",
   "season": "2026/27",
-  "run_at": "2026-12-12T07:48:30.980Z",
+  "run_at": "2026-12-13T01:44:40.784Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 179,
-  "verified_past_finished": 179,
+  "discovered_finished": 180,
+  "verified_past_finished": 180,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 179,
+  "in_scope_finished": 180,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 177,
-  "new_finished_matches": 2,
+  "baseline_finished_matches": 179,
+  "new_finished_matches": 1,
   "added_source_match_ids": [
-    "5803696",
-    "5803702"
+    "5803697"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -23,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 179,
+  "mapped_finished": 180,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -32,6 +31,6 @@
   "strict_errors": 0,
   "collection_failures": 0,
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 66.8,
-  "published_blob_sha": "983cad4fbeb8d782f5497676a7bb12c3112d87af"
+  "avg_team_depth_coverage_pct": 66.4,
+  "published_blob_sha": "ad9d9c4a2c49a9de57448eb11dd40a25506571ca"
 }

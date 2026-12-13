@@ -1603,7 +1603,7 @@
       "home_team": "大阪樱花",
       "away_team": "町田泽维亚",
       "match_date": "2026-12-12",
-      "kickoff_at": "2026-12-12T05:00:00.000Z"
+      "kickoff_at": "2026-12-12T05:00:00Z"
     },
     {
       "source_match_id": "5803702",
@@ -1612,7 +1612,16 @@
       "home_team": "清水心跳",
       "away_team": "神户胜利船",
       "match_date": "2026-12-12",
-      "kickoff_at": "2026-12-12T05:00:00.000Z"
+      "kickoff_at": "2026-12-12T05:00:00Z"
+    },
+    {
+      "source_match_id": "5803697",
+      "page_url": "/match/5803697",
+      "match_id": "fotmob:5803697",
+      "home_team": "大阪钢巴",
+      "away_team": "东京绿茵",
+      "match_date": "2026-12-12",
+      "kickoff_at": "2026-12-12T07:00:00Z"
     }
   ]
 }

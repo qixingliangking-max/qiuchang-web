@@ -1055,6 +1055,33 @@
       "away_team": "阿罗卡",
       "match_date": "2026-12-11",
       "kickoff_at": "2026-12-11T20:15:00Z"
+    },
+    {
+      "source_match_id": "5887701",
+      "page_url": "/match/5887701",
+      "match_id": "fotmob:5887701",
+      "home_team": "埃斯托里尔",
+      "away_team": "圣克拉拉",
+      "match_date": "2026-12-12",
+      "kickoff_at": "2026-12-12T15:30:00Z"
+    },
+    {
+      "source_match_id": "5887703",
+      "page_url": "/match/5887703",
+      "match_id": "fotmob:5887703",
+      "home_team": "马里迪莫",
+      "away_team": "里奥阿维",
+      "match_date": "2026-12-12",
+      "kickoff_at": "2026-12-12T18:00:00Z"
+    },
+    {
+      "source_match_id": "5887702",
+      "page_url": "/match/5887702",
+      "match_id": "fotmob:5887702",
+      "home_team": "吉维森特",
+      "away_team": "葡萄牙体育",
+      "match_date": "2026-12-12",
+      "kickoff_at": "2026-12-12T20:30:00Z"
     }
   ]
 }

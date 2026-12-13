@@ -3,8 +3,8 @@
   "season": "2026",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 535,
-  "collected_matches": 535,
+  "input_matches": 536,
+  "collected_matches": 536,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 30,
@@ -15,5 +15,5 @@
   "strict_warnings": [],
   "gate_status": "PASS",
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 88.2
+  "avg_team_depth_coverage_pct": 87.9
 }
