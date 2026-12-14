@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "business_date": "2026-12-17",
+  "match_count": 8,
+  "rows": [
+    {
+      "id": "4566b16d-a067-4ccf-94ff-caa1b36d3983",
+      "match_num": "周四001",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "贝尔格莱德红星",
+      "away_team_name": "特拉布宗体育",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-2290.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-997.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f6ae78a0-c2c2-4b3d-99e8-b8a39b56eff4",
+      "match_num": "周四002",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "特温特",
+      "away_team_name": "阿拉木图凯拉特",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8611.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-2528.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b7f6a2fc-daf5-44ac-90d7-3c072cde6b0a",
+      "match_num": "周四003",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "中日德兰",
+      "away_team_name": "斯普利特海杜克",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-572.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-489.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "58b6f2d4-8989-4272-a76b-0ed72afb1d9d",
+      "match_num": "周四004",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "亚特兰大",
+      "away_team_name": "米亚尔比",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8524.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8127.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "0e9dbe21-0da7-4431-ba9c-509bf539fcfa",
+      "match_num": "周四005",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "北西兰",
+      "away_team_name": "库奥皮奥",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-3101.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-1693.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "429817b9-6cb6-4f3a-bb83-26f8b711ce22",
+      "match_num": "周四006",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "摩纳哥",
+      "away_team_name": "林肯红色小鬼",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9829.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-17856.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "58762dd7-71b4-4672-a4f4-17e7b73ad9fa",
+      "match_num": "周四007",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "根特",
+      "away_team_name": "布兰",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-3611.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8468.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "dfda97ee-bac4-4af9-a803-426325ff3752",
+      "match_num": "周四008",
+      "business_date": "2026-12-17",
+      "league_name": "欧协联",
+      "league_short_name": "欧协联",
+      "home_team_name": "阿贾克斯",
+      "away_team_name": "赫塔费",
+      "match_date": "2026-12-18",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-17T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8593.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8305.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
