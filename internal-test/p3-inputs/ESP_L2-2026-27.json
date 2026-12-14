@@ -1738,7 +1738,43 @@
       "home_team": "埃瓦尔",
       "away_team": "希洪竞技",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T13:00:00.000Z"
+      "kickoff_at": "2026-12-13T13:00:00Z"
+    },
+    {
+      "source_match_id": "5868585",
+      "page_url": "/match/5868585",
+      "match_id": "fotmob:5868585",
+      "home_team": "格拉纳达",
+      "away_team": "赫罗纳",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T15:15:00Z"
+    },
+    {
+      "source_match_id": "5868582",
+      "page_url": "/match/5868582",
+      "match_id": "fotmob:5868582",
+      "home_team": "科尔多瓦",
+      "away_team": "卡斯特利翁",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T17:30:00Z"
+    },
+    {
+      "source_match_id": "5868588",
+      "page_url": "/match/5868588",
+      "match_id": "fotmob:5868588",
+      "home_team": "马略卡",
+      "away_team": "布尔戈斯",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T17:30:00Z"
+    },
+    {
+      "source_match_id": "5868590",
+      "page_url": "/match/5868590",
+      "match_id": "fotmob:5868590",
+      "home_team": "巴拉多利德",
+      "away_team": "特内里费",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T20:00:00Z"
     }
   ]
 }

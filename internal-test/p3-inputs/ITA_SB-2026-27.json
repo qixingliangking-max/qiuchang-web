@@ -1484,7 +1484,7 @@
       "home_team": "克雷莫纳",
       "away_team": "凯勒雷斯",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T14:00:00.000Z"
+      "kickoff_at": "2026-12-13T14:00:00Z"
     },
     {
       "source_match_id": "5967202",
@@ -1493,7 +1493,7 @@
       "home_team": "恩特拉",
       "away_team": "阿雷佐",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T14:00:00.000Z"
+      "kickoff_at": "2026-12-13T14:00:00Z"
     },
     {
       "source_match_id": "5967208",
@@ -1502,7 +1502,25 @@
       "home_team": "南蒂罗尔",
       "away_team": "维罗纳",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T14:00:00.000Z"
+      "kickoff_at": "2026-12-13T14:00:00Z"
+    },
+    {
+      "source_match_id": "5967199",
+      "page_url": "/match/5967199",
+      "match_id": "fotmob:5967199",
+      "home_team": "阿维利诺",
+      "away_team": "恩波利",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T16:15:00Z"
+    },
+    {
+      "source_match_id": "5967205",
+      "page_url": "/match/5967205",
+      "match_id": "fotmob:5967205",
+      "home_team": "摩德纳",
+      "away_team": "卡坦扎罗",
+      "match_date": "2026-12-13",
+      "kickoff_at": "2026-12-13T18:30:00Z"
     }
   ]
 }

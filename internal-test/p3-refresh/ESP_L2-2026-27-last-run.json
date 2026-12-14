@@ -1,20 +1,23 @@
 {
   "league_code": "ESP_L2",
   "season": "2026/27",
-  "run_at": "2026-12-13T16:05:23.785Z",
+  "run_at": "2026-12-14T04:36:42.265Z",
   "discovered_fixtures": 462,
-  "discovered_finished": 193,
-  "verified_past_finished": 193,
+  "discovered_finished": 197,
+  "verified_past_finished": 197,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 193,
+  "in_scope_finished": 197,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 192,
-  "new_finished_matches": 1,
+  "baseline_finished_matches": 193,
+  "new_finished_matches": 4,
   "added_source_match_ids": [
-    "5868583"
+    "5868582",
+    "5868585",
+    "5868588",
+    "5868590"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -22,7 +25,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 193,
+  "mapped_finished": 197,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -31,6 +34,6 @@
   "strict_errors": 0,
   "collection_failures": 0,
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 74,
-  "published_blob_sha": "8f0fc8d9ccb21df9d946a147b69695b63befd171"
+  "avg_team_depth_coverage_pct": 75.6,
+  "published_blob_sha": "e47624c20f349b4d11be678abee60a7ad1f85aae"
 }
