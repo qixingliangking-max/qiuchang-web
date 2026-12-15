@@ -352,7 +352,16 @@
       "home_team": "西悉尼流浪者",
       "away_team": "惠灵顿凤凰",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T08:00:00.000Z"
+      "kickoff_at": "2026-12-13T08:00:00Z"
+    },
+    {
+      "source_match_id": "1000017562",
+      "page_url": "/match/1000017562",
+      "match_id": "fotmob:1000017562",
+      "home_team": "阿德莱德联",
+      "away_team": "布里斯班狮吼",
+      "match_date": "2026-12-15",
+      "kickoff_at": "2026-12-15T08:30:00.000Z"
     }
   ]
 }
