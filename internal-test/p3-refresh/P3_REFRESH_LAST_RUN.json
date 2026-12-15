@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-15T09:11:41.160Z",
+  "run_at": "2026-12-15T21:46:15.728Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 22,
   "paused_leagues": [
@@ -9,8 +9,8 @@
     "BRA_SA",
     "NOR_ES"
   ],
-  "promoted_leagues": 0,
-  "noop_leagues": 22,
+  "promoted_leagues": 1,
+  "noop_leagues": 21,
   "blocked_leagues": 0,
   "results": [
     {
@@ -33,8 +33,8 @@
       "season": "2026/27",
       "status": "NO_NEW_FINISHED",
       "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 39,
-      "baseline_finished_matches": 39,
+      "discovered_finished": 40,
+      "baseline_finished_matches": 40,
       "new_finished_matches": 0,
       "gate_status": null,
       "collection_coverage_pct": null,
@@ -271,16 +271,16 @@
     {
       "league_code": "SAU_PL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 133,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 135,
       "baseline_finished_matches": 133,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 2,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
