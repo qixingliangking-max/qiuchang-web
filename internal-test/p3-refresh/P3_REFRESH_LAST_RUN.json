@@ -1,15 +1,16 @@
 {
-  "run_at": "2026-12-15T08:08:49.515Z",
+  "run_at": "2026-12-15T09:11:41.160Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
-  "total_leagues": 23,
+  "total_leagues": 22,
   "paused_leagues": [
     "FIN_VL",
     "SWE_AS",
     "KOR_K1",
-    "BRA_SA"
+    "BRA_SA",
+    "NOR_ES"
   ],
   "promoted_leagues": 0,
-  "noop_leagues": 23,
+  "noop_leagues": 22,
   "blocked_leagues": 0,
   "results": [
     {
@@ -244,21 +245,6 @@
       "last_report_status": "NO_NEW_FINISHED",
       "discovered_finished": 190,
       "baseline_finished_matches": 190,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
-      "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
-      "exit_code": 0
-    },
-    {
-      "league_code": "NOR_ES",
-      "season": "2026",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 240,
-      "baseline_finished_matches": 240,
       "new_finished_matches": 0,
       "gate_status": null,
       "collection_coverage_pct": null,
