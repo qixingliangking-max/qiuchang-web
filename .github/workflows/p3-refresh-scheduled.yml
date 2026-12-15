@@ -66,8 +66,8 @@ jobs:
             const due = Math.max(...slots.filter(t => t <= now));
             const last = Date.parse(report?.run_at ?? '');
             const current = Number.isFinite(last) && last >= due && last <= now;
-            const attempted = current && report.total_leagues === 23 &&
-              Array.isArray(report.results) && report.results.length === 23;
+            const attempted = current && report.total_leagues === 22 &&
+              Array.isArray(report.results) && report.results.length === 22;
             const successful = attempted && report.blocked_leagues === 0 &&
               report.results.every(x => ['PROMOTED','NO_NEW_FINISHED'].includes(x.status) && Number(x.exit_code) === 0);
             if (event === 'workflow_dispatch') return true;
