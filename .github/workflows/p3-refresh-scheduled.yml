@@ -77,8 +77,8 @@ jobs:
               return now >= due + 15*60000 && !attempted;
             }
             // Scheduled main and backup retain their existing timing. Do not duplicate a good report,
-            // or immediately retry a reported failure.
-            return !successful && !(attempted && now - last < 90*60000);
+            // or retry a reported failure within 30 minutes. The 35-minute backup slot can recover failures.
+            return !successful && !(attempted && now - last < 30*60000);
           }
           let report = null;
           try { report = JSON.parse(fs.readFileSync('internal-test/p3-refresh/P3_REFRESH_LAST_RUN.json', 'utf8')); } catch {}
