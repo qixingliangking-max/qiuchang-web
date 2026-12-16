@@ -106,6 +106,21 @@
     if(!/^\d{4}-\d{2}-\d{2}$/.test(ds)) return null;
     const cached=memory.get(ds);
     const local=readJson(localKey(ds));
+    // Public roster cache is retained until a validated replacement arrives.
+    // Revalidate in the background; never block date navigation on the index.
+    if(!force){
+      const rows=local?.payload ? normalizeRows(local.payload,ds) : null;
+      const result=cached?.result || (rows ? {data:rows,error:null,fromScheduleSnapshot:true,fromLiveStaticSchedule:true,fromLocalCache:true} : null);
+      if(result){
+        const version=cached?.version || local?.version;
+        memory.set(ds,{version,result});
+        loadManifest(false).then(manifest=>{
+          const entry=manifest?.dates?.[ds];
+          if(entry && entry.version!==version) return qcFetchLiveScheduleDate(ds,true);
+        }).catch(()=>{});
+        return result;
+      }
+    }
     // Active/future official odds change before kickoff. Verify the tiny
     // public version index before accepting a previously cached roster.
     // Completed history retains its original instant cache path.
@@ -192,5 +207,9 @@
     }
   };
   window.qcFetchLiveScheduleDate=qcFetchLiveScheduleDate;
+  window.addEventListener('load',()=>{
+    const tomorrow=new Date(Date.now()+8*3600000+86400000).toISOString().slice(0,10);
+    qcFetchLiveScheduleDate(tomorrow).catch(()=>{});
+  },{once:true});
 
 })();
