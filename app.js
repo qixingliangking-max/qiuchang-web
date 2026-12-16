@@ -3162,6 +3162,13 @@ async function loadJcFrontend(){
       if(incomplete?.data?.length) return incomplete;
     }
 
+    // Future public fixtures must not wait for an absent protected prediction.
+    // A verified Pro snapshot is still loaded independently and can upgrade the roster.
+    if(ds>today && typeof window.qcFetchLiveScheduleDate==='function'){
+      const local=await window.qcFetchLiveScheduleDate(ds).catch(()=>null);
+      if(local?.data?.length) return {...local,fromFuturePublicFirst:true};
+    }
+
     // Active/future public schedules are generated into same-origin static JSON.
     // Anonymous first paint must not wait for a database RPC or auth service.
     if(!access.isPro && ds>=today && typeof window.qcFetchLiveScheduleDate==='function'){
@@ -3609,12 +3616,27 @@ async function loadJcFrontend(){
         }
       }).catch(error=>console.warn('赛后回看异步更新失败',error));
     }
+    if(nextCurrent.fromFuturePublicFirst && access.isPro){
+      fetchOverviewDatePreferredFuturePrediction(ds,token).catch(error=>console.warn('未来赛程预测后台更新失败',error));
+    }
     // The selected date is now responsive even when history is still loading.
     if(ds===today || ds===qcBeijingBusinessToday()){
       refreshOverviewDynamicState(ds,token).catch(err=>console.warn('切换日期后比分补查失败',err));
       if(nextCurrent.fromPublicNavigationFallback)
         refreshNewLockedDaySnapshot(ds,token).catch(err=>console.warn('切换日期后预测补查失败',err));
     }
+  }
+
+  async function fetchOverviewDatePreferredFuturePrediction(ds,token){
+    const result=await qcFetchProOverviewDate(ds);
+    if(token!==loadToken || selectedDate!==ds || !access.isPro || !result?.data?.length) return;
+    const current=allRows.filter(m=>jcBusinessDate(m)===ds);
+    const ids=new Set(current.map(m=>String(m.id)));
+    if(result.data.length!==ids.size || new Set(result.data.map(m=>String(m.id))).size!==ids.size ||
+       !result.data.every(m=>ids.has(String(m.id)) && jcBusinessDate(m)===ds)) return;
+    const merged=qcAttachPublishedScoresToPro(result,{business_date:ds,match_count:current.length,payload:{rows:current}},ds);
+    allRows=[...merged.data,...allRows.filter(m=>jcBusinessDate(m)!==ds)];
+    render();
   }
 
   function render(){
