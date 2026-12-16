@@ -57,7 +57,7 @@
   hideCurated();
   makeGate('正在核验会员权限','正在安全确认精选方案的访问资格。');
   try{
-   const {data,error}=await (window.qcMemberNavCheck ? window.qcMemberNavCheck(session,false) : (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access')));
+   const {data,error}=await (window.qcMemberNavCheck ? window.qcMemberNavCheck(activeSession,false) : (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access')));
    if(token!==authEpoch)return;
    if(error)throw error;
    if(data!==true){
