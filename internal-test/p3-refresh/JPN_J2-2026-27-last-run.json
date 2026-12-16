@@ -1,18 +1,16 @@
 {
   "league_code": "JPN_J2",
   "season": "2026/27",
-  "run_at": "2026-12-16T03:39:52.224Z",
+  "run_at": "2026-12-16T18:15:42.564Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 220,
-  "verified_past_finished": 220,
+  "discovered_finished": 219,
+  "verified_past_finished": 219,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
   "in_scope_finished": 219,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
-  "excluded_confirmed_abandoned_source_match_ids": [
-    "5836409"
-  ],
+  "excluded_confirmed_abandoned_source_match_ids": [],
   "baseline_finished_matches": 219,
   "new_finished_matches": 0,
   "added_source_match_ids": [],

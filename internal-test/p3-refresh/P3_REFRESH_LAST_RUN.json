@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T03:40:16.833Z",
+  "run_at": "2026-12-16T18:16:43.980Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 22,
   "paused_leagues": [
@@ -9,8 +9,8 @@
     "BRA_SA",
     "NOR_ES"
   ],
-  "promoted_leagues": 0,
-  "noop_leagues": 22,
+  "promoted_leagues": 2,
+  "noop_leagues": 20,
   "blocked_leagues": 0,
   "results": [
     {
@@ -196,16 +196,16 @@
     {
       "league_code": "JPN_J1",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 187,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 189,
       "baseline_finished_matches": 187,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 2,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
@@ -213,7 +213,7 @@
       "season": "2026/27",
       "status": "NO_NEW_FINISHED",
       "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 220,
+      "discovered_finished": 219,
       "baseline_finished_matches": 219,
       "new_finished_matches": 0,
       "gate_status": null,
@@ -271,16 +271,16 @@
     {
       "league_code": "SAU_PL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 135,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 138,
       "baseline_finished_matches": 135,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 3,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
