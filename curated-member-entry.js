@@ -11,7 +11,7 @@
  if(!gate||!content)return;
  const memberLinks=[...document.querySelectorAll('[data-qc-member-nav="curated"],[data-qc-member-nav="league"]')];
  const loginUrl='login.html?v=20261029authhandoff5&next='+encodeURIComponent('curated.html');
- let authEpoch=0,userId=null,initialized=false,verified=false,assets=null;
+ let authEpoch=0,userId=null,initialized=false,verified=false,assets=null,activeSession=null;
  window.qcCuratedVerifiedAccess=()=>verified;
  const makeGate=(heading,desc,target,label)=>{
   gate.hidden=false;
@@ -85,7 +85,7 @@
    // Do not reuse a prior account's cached member page after a user switch.
    hideCurated();location.reload();return;
   }
-  initialized=true;userId=next;
+  initialized=true;userId=next;activeSession=session||null;
   const token=++authEpoch;
   verified=false;showNav(session);hideCurated();
   if(!next){makeGate('请先登录','登录并开通 Pro 会员后，即可查看精选方案。',loginUrl,'立即登录');return;}
@@ -126,7 +126,7 @@
   if(document.hidden||!userId||!verified||checking)return;
   checking=true;const token=authEpoch;
   try{
-   const {data,error}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
+   const {data,error}=await (window.qcMemberNavCheck ? window.qcMemberNavCheck(activeSession,false) : (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access')));
    if(token!==authEpoch)return;
    if(error||data!==true){verified=false;hideCurated();makeGate('精选方案｜Pro会员专享','会员权限需要重新确认；请续费或刷新页面。','profile.html','查看会员服务');}
   }catch(err){
