@@ -7,7 +7,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
 
   function qcAuthStoragePreference(){
     try{
-      return localStorage.getItem(QC_AUTO_LOGIN_KEY);
+      return localStorage.getItem(QC_AUTO_LOGIN_KEY) ?? '1';
     }catch(_){
       return null;
     }
@@ -17,7 +17,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
     getItem(key){
       try{
         const pref=qcAuthStoragePreference();
-        if(pref==='1') return localStorage.getItem(key);
+        if(pref==='1') return localStorage.getItem(key) ?? sessionStorage.getItem(key);
         if(pref==='0') return sessionStorage.getItem(key);
         // Legacy compatibility: existing users may already have a valid persistent session.
         return sessionStorage.getItem(key) ?? localStorage.getItem(key);
@@ -58,7 +58,7 @@ if (!window.QC_SUPABASE_URL || !window.QC_SUPABASE_PUBLISHABLE_KEY) {
 
   window.qcGetAutoLoginPreference=function(){
     try{
-      return localStorage.getItem(QC_AUTO_LOGIN_KEY)==='1';
+      return localStorage.getItem(QC_AUTO_LOGIN_KEY)!=='0';
     }catch(_){
       return false;
     }
