@@ -92,7 +92,13 @@
     window.jcFetchOverviewDateRows=async function(dateStr,force=false){
       const ds=String(dateStr||'');
       if(onOverview() && !force && ds>=today()){
-        const bundle=await fetchBundle(ds,false);
+        // Never let a slow bootstrap RPC hold the homepage first paint.
+        // Keep the request alive and cached in the background; after 1.2s,
+        // fall through to the existing static/date-row path immediately.
+        const bundle=await Promise.race([
+          fetchBundle(ds,false),
+          new Promise(resolve=>setTimeout(()=>resolve(null),1200))
+        ]);
         if(bundle){
           const pred=predictionResult(bundle.prediction);
           if(pred?.data?.length) return pred;
