@@ -68,7 +68,7 @@
   async function authorize(session,token){
     root.innerHTML=gate('正在核验会员权限','正在安全确认联赛档案访问资格。');
     try{
-      const {data,error}=await (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access'));
+      const {data,error}=await (window.qcMemberNavCheck ? window.qcMemberNavCheck(session,false) : (window.qcVerifyPro ? window.qcVerifyPro() : sdk.rpc('has_active_pro_access')));
       if(token!==epoch) return;
       if(error) throw error;
       if(data!==true){
