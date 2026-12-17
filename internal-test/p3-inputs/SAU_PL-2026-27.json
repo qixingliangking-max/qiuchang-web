@@ -1225,7 +1225,7 @@
       "home_team": "哈萨征服",
       "away_team": "拉斯永恒",
       "match_date": "2026-12-16",
-      "kickoff_at": "2026-12-16T14:30:00.000Z"
+      "kickoff_at": "2026-12-16T14:30:00Z"
     },
     {
       "source_match_id": "1000021502",
@@ -1234,7 +1234,7 @@
       "home_team": "利雅得青年",
       "away_team": "新未来城",
       "match_date": "2026-12-16",
-      "kickoff_at": "2026-12-16T14:45:00.000Z"
+      "kickoff_at": "2026-12-16T14:45:00Z"
     },
     {
       "source_match_id": "1000021497",
@@ -1243,7 +1243,16 @@
       "home_team": "费哈",
       "away_team": "利雅得胜利",
       "match_date": "2026-12-16",
-      "kickoff_at": "2026-12-16T16:00:00.000Z"
+      "kickoff_at": "2026-12-16T16:00:00Z"
+    },
+    {
+      "source_match_id": "1000021501",
+      "page_url": "/match/1000021501",
+      "match_id": "fotmob:1000021501",
+      "home_team": "利雅得体育",
+      "away_team": "吉达联合",
+      "match_date": "2026-12-17",
+      "kickoff_at": "2026-12-17T14:45:00.000Z"
     }
   ]
 }
