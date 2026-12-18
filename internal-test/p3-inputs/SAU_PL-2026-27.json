@@ -1252,7 +1252,7 @@
       "home_team": "利雅得体育",
       "away_team": "吉达联合",
       "match_date": "2026-12-17",
-      "kickoff_at": "2026-12-17T14:45:00.000Z"
+      "kickoff_at": "2026-12-17T14:45:00Z"
     },
     {
       "source_match_id": "1000021499",
@@ -1261,7 +1261,25 @@
       "home_team": "利雅得新月",
       "away_team": "艾卜哈",
       "match_date": "2026-12-17",
-      "kickoff_at": "2026-12-17T16:00:00.000Z"
+      "kickoff_at": "2026-12-17T16:00:00Z"
+    },
+    {
+      "source_match_id": "1000021500",
+      "page_url": "/match/1000021500",
+      "match_id": "fotmob:1000021500",
+      "home_team": "赛哈特海湾",
+      "away_team": "德里耶",
+      "match_date": "2026-12-18",
+      "kickoff_at": "2026-12-18T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "1000021503",
+      "page_url": "/match/1000021503",
+      "match_id": "fotmob:1000021503",
+      "home_team": "布赖代合作",
+      "away_team": "费萨里哈曼",
+      "match_date": "2026-12-18",
+      "kickoff_at": "2026-12-18T14:45:00.000Z"
     }
   ]
 }
