@@ -370,7 +370,16 @@
       "home_team": "悉尼FC",
       "away_team": "珀斯光荣",
       "match_date": "2026-12-18",
-      "kickoff_at": "2026-12-18T08:40:00.000Z"
+      "kickoff_at": "2026-12-18T08:40:00Z"
+    },
+    {
+      "source_match_id": "1000017598",
+      "page_url": "/match/1000017598",
+      "match_id": "fotmob:1000017598",
+      "home_team": "惠灵顿凤凰",
+      "away_team": "奥克兰FC",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T04:00:00.000Z"
     }
   ]
 }
