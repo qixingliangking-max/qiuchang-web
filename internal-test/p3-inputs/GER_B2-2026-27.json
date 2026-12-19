@@ -355,6 +355,15 @@
       "kickoff_at": "2026-09-12T11:00:00Z"
     },
     {
+      "source_match_id": "5881664",
+      "page_url": "/match/5881664",
+      "match_id": "fotmob:5881664",
+      "home_team": "布伦瑞克",
+      "away_team": "德累斯顿迪纳摩",
+      "match_date": "2026-09-12",
+      "kickoff_at": "2026-09-12T11:00:00Z"
+    },
+    {
       "source_match_id": "5881668",
       "page_url": "/match/5881668",
       "match_id": "fotmob:5881668",
@@ -362,15 +371,6 @@
       "away_team": "凯泽斯劳滕",
       "match_date": "2026-09-12",
       "kickoff_at": "2026-09-12T11:00:00Z"
-    },
-    {
-      "source_match_id": "5881664",
-      "page_url": "/match/5881664",
-      "match_id": "fotmob:5881664",
-      "home_team": "布伦瑞克",
-      "away_team": "德累斯顿迪纳摩",
-      "match_date": "2026-09-12",
-      "kickoff_at": "2026-09-12T11:15:00Z"
     },
     {
       "source_match_id": "5881670",
@@ -1198,7 +1198,7 @@
       "home_team": "波鸿",
       "away_team": "海登海姆",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T12:30:00.000Z"
+      "kickoff_at": "2026-12-13T12:30:00Z"
     },
     {
       "source_match_id": "5881756",
@@ -1207,7 +1207,7 @@
       "home_team": "菲尔特",
       "away_team": "沃尔夫斯堡",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T12:30:00.000Z"
+      "kickoff_at": "2026-12-13T12:30:00Z"
     },
     {
       "source_match_id": "5881761",
@@ -1216,7 +1216,25 @@
       "home_team": "奥斯纳布吕克",
       "away_team": "圣保利",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T12:30:00.000Z"
+      "kickoff_at": "2026-12-13T12:30:00Z"
+    },
+    {
+      "source_match_id": "5881763",
+      "page_url": "/match/5881763",
+      "match_id": "fotmob:5881763",
+      "home_team": "科特布斯",
+      "away_team": "荷尔斯泰因基尔",
+      "match_date": "2026-12-18",
+      "kickoff_at": "2026-12-18T17:30:00Z"
+    },
+    {
+      "source_match_id": "5881768",
+      "page_url": "/match/5881768",
+      "match_id": "fotmob:5881768",
+      "home_team": "纽伦堡",
+      "away_team": "奥斯纳布吕克",
+      "match_date": "2026-12-18",
+      "kickoff_at": "2026-12-18T17:30:00Z"
     }
   ]
 }

@@ -1,19 +1,21 @@
 {
   "league_code": "ITA_SB",
   "season": "2026/27",
-  "run_at": "2026-12-18T18:04:08.598Z",
+  "run_at": "2026-12-19T00:58:29.013Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 170,
-  "verified_past_finished": 170,
+  "discovered_finished": 171,
+  "verified_past_finished": 171,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 170,
+  "in_scope_finished": 171,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
   "baseline_finished_matches": 170,
-  "new_finished_matches": 0,
-  "added_source_match_ids": [],
+  "new_finished_matches": 1,
+  "added_source_match_ids": [
+    "5967218"
+  ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [
     "5967044",
@@ -77,8 +79,15 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 170,
+  "mapped_finished": 171,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "NO_NEW_FINISHED"
+  "status": "PROMOTED",
+  "gate_status": "PASS",
+  "collection_coverage_pct": 100,
+  "strict_errors": 0,
+  "collection_failures": 0,
+  "quality_tier": "PILOT_FULL",
+  "avg_team_depth_coverage_pct": 71.8,
+  "published_blob_sha": "b0a0822c8bd6d759536f4b1e5f807be49eaf2c01"
 }
