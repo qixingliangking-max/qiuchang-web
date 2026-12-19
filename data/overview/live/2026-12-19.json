@@ -1511,11 +1511,11 @@
       "match_date": "2026-12-19",
       "match_time": "23:30:00",
       "kickoff_at": "2026-12-19T15:30:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:3",
+        "sectionsNo1": "1:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-10218.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-10229.png",
