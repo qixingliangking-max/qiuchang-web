@@ -4834,7 +4834,16 @@
       "home_team": "温哥华白帽",
       "away_team": "圣路易斯城",
       "match_date": "2026-12-13",
-      "kickoff_at": "2026-12-13T02:00:00.000Z"
+      "kickoff_at": "2026-12-13T02:00:00Z"
+    },
+    {
+      "source_match_id": "6835108",
+      "page_url": "/match/6835108",
+      "match_id": "fotmob:6835108",
+      "home_team": "温哥华白帽",
+      "away_team": "新英格兰革命",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T02:17:00.000Z"
     }
   ]
 }

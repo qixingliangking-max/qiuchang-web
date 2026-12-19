@@ -3,12 +3,12 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 42,
-  "collected_matches": 42,
+  "input_matches": 44,
+  "collected_matches": 44,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
-  "aggregate_players": 277,
+  "aggregate_players": 279,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
@@ -26,7 +26,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "布里斯班狮吼",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -51,7 +51,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "西悉尼流浪者",
-      "matches": 7
+      "matches": 8
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -66,15 +66,15 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "墨尔本城",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
       "team": "墨尔本胜利",
-      "matches": 7
+      "matches": 8
     }
   ],
   "gate_status": "PASS",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 3.8
+  "avg_team_depth_coverage_pct": 7.6
 }

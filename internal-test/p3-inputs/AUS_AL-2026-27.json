@@ -380,6 +380,24 @@
       "away_team": "奥克兰FC",
       "match_date": "2026-12-19",
       "kickoff_at": "2026-12-19T04:00:00.000Z"
+    },
+    {
+      "source_match_id": "1000017599",
+      "page_url": "/match/1000017599",
+      "match_id": "fotmob:1000017599",
+      "home_team": "布里斯班狮吼",
+      "away_team": "西悉尼流浪者",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T06:00:00.000Z"
+    },
+    {
+      "source_match_id": "1000017600",
+      "page_url": "/match/1000017600",
+      "match_id": "fotmob:1000017600",
+      "home_team": "墨尔本城",
+      "away_team": "墨尔本胜利",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T08:40:00.000Z"
     }
   ]
 }
