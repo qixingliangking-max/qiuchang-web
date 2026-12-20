@@ -1127,6 +1127,24 @@
       "away_team": "布拉加",
       "match_date": "2026-12-14",
       "kickoff_at": "2026-12-14T20:15:00Z"
+    },
+    {
+      "source_match_id": "5887708",
+      "page_url": "/match/5887708",
+      "match_id": "fotmob:5887708",
+      "home_team": "阿尔维卡",
+      "away_team": "吉维森特",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T18:00:00Z"
+    },
+    {
+      "source_match_id": "5887710",
+      "page_url": "/match/5887710",
+      "match_id": "fotmob:5887710",
+      "home_team": "阿罗卡",
+      "away_team": "卡萨皮亚",
+      "match_date": "2026-12-19",
+      "kickoff_at": "2026-12-19T20:30:00Z"
     }
   ]
 }
