@@ -1829,6 +1829,24 @@
       "away_team": "巴拉多利德",
       "match_date": "2026-12-19",
       "kickoff_at": "2026-12-19T20:00:00Z"
+    },
+    {
+      "source_match_id": "5868591",
+      "page_url": "/match/5868591",
+      "match_id": "fotmob:5868591",
+      "home_team": "阿尔瓦塞特",
+      "away_team": "马略卡",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T13:00:00.000Z"
+    },
+    {
+      "source_match_id": "5868601",
+      "page_url": "/match/5868601",
+      "match_id": "fotmob:5868601",
+      "home_team": "特内里费",
+      "away_team": "奥维耶多",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T15:15:00.000Z"
     }
   ]
 }

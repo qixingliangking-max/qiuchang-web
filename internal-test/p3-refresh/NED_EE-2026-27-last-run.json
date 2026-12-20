@@ -1,7 +1,7 @@
 {
   "league_code": "NED_EE",
   "season": "2026/27",
-  "run_at": "2026-12-20T01:30:24.670Z",
+  "run_at": "2026-12-20T17:47:13.332Z",
   "discovered_fixtures": 380,
   "discovered_finished": 200,
   "verified_past_finished": 200,
@@ -11,12 +11,9 @@
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 198,
-  "new_finished_matches": 2,
-  "added_source_match_ids": [
-    "5832995",
-    "5833003"
-  ],
+  "baseline_finished_matches": 200,
+  "new_finished_matches": 0,
+  "added_source_match_ids": [],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
   "excluded_exact_duplicate_source_aliases": [],
@@ -26,12 +23,5 @@
   "mapped_finished": 200,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 72.7,
-  "published_blob_sha": "545f6c543e1b8fdafd94debd4d5bfc5111d986d6"
+  "status": "NO_NEW_FINISHED"
 }
