@@ -1601,7 +1601,16 @@
       "home_team": "卡坦扎罗",
       "away_team": "阿雷佐",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T14:00:00.000Z"
+      "kickoff_at": "2026-12-20T14:00:00Z"
+    },
+    {
+      "source_match_id": "5967217",
+      "page_url": "/match/5967217",
+      "match_id": "fotmob:5967217",
+      "home_team": "巴勒莫",
+      "away_team": "恩特拉",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T16:15:00Z"
     }
   ]
 }

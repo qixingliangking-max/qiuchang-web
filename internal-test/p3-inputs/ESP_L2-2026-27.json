@@ -1837,7 +1837,7 @@
       "home_team": "阿尔瓦塞特",
       "away_team": "马略卡",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T13:00:00.000Z"
+      "kickoff_at": "2026-12-20T13:00:00Z"
     },
     {
       "source_match_id": "5868601",
@@ -1846,7 +1846,34 @@
       "home_team": "特内里费",
       "away_team": "奥维耶多",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T15:15:00.000Z"
+      "kickoff_at": "2026-12-20T15:15:00Z"
+    },
+    {
+      "source_match_id": "5868593",
+      "page_url": "/match/5868593",
+      "match_id": "fotmob:5868593",
+      "home_team": "安道尔FC",
+      "away_team": "加的斯",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T17:30:00Z"
+    },
+    {
+      "source_match_id": "5868600",
+      "page_url": "/match/5868600",
+      "match_id": "fotmob:5868600",
+      "home_team": "希洪竞技",
+      "away_team": "莱加内斯",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T17:30:00Z"
+    },
+    {
+      "source_match_id": "5868595",
+      "page_url": "/match/5868595",
+      "match_id": "fotmob:5868595",
+      "home_team": "卡斯特利翁",
+      "away_team": "格拉纳达",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T20:00:00Z"
     }
   ]
 }

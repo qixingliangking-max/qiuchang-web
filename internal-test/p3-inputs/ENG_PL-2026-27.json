@@ -1405,7 +1405,7 @@
       "home_team": "布莱顿",
       "away_team": "伊普斯维奇",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T14:00:00.000Z"
+      "kickoff_at": "2026-12-20T14:00:00Z"
     },
     {
       "source_match_id": "5795573",
@@ -1414,7 +1414,7 @@
       "home_team": "诺丁汉森林",
       "away_team": "埃弗顿",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T14:00:00.000Z"
+      "kickoff_at": "2026-12-20T14:00:00Z"
     },
     {
       "source_match_id": "5795574",
@@ -1423,7 +1423,16 @@
       "home_team": "桑德兰",
       "away_team": "水晶宫",
       "match_date": "2026-12-20",
-      "kickoff_at": "2026-12-20T14:00:00.000Z"
+      "kickoff_at": "2026-12-20T14:00:00Z"
+    },
+    {
+      "source_match_id": "5795566",
+      "page_url": "/match/5795566",
+      "match_id": "fotmob:5795566",
+      "home_team": "阿森纳",
+      "away_team": "曼联",
+      "match_date": "2026-12-20",
+      "kickoff_at": "2026-12-20T16:30:00Z"
     }
   ]
 }

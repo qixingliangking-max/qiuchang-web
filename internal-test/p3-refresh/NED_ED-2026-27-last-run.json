@@ -1,23 +1,20 @@
 {
   "league_code": "NED_ED",
   "season": "2026/27",
-  "run_at": "2026-12-20T17:46:46.360Z",
+  "run_at": "2026-12-21T01:07:28.204Z",
   "discovered_fixtures": 306,
-  "discovered_finished": 150,
-  "verified_past_finished": 150,
+  "discovered_finished": 151,
+  "verified_past_finished": 151,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 150,
+  "in_scope_finished": 151,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 146,
-  "new_finished_matches": 4,
+  "baseline_finished_matches": 150,
+  "new_finished_matches": 1,
   "added_source_match_ids": [
-    "5781841",
-    "5781842",
-    "5781843",
-    "5781847"
+    "5781845"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -25,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 150,
+  "mapped_finished": 151,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -35,5 +32,5 @@
   "collection_failures": 0,
   "quality_tier": "LIMITED",
   "avg_team_depth_coverage_pct": 63.1,
-  "published_blob_sha": "b411508e823372c2b171408d39752e567910ed72"
+  "published_blob_sha": "d4b761a7ba17d225965eb4a5e72cc9172f9d4cf2"
 }

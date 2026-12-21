@@ -1,20 +1,21 @@
 {
   "league_code": "GER_BL",
   "season": "2026/27",
-  "run_at": "2026-12-20T17:45:37.624Z",
+  "run_at": "2026-12-21T01:05:48.053Z",
   "discovered_fixtures": 306,
-  "discovered_finished": 124,
-  "verified_past_finished": 124,
+  "discovered_finished": 126,
+  "verified_past_finished": 126,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 124,
+  "in_scope_finished": 126,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 123,
-  "new_finished_matches": 1,
+  "baseline_finished_matches": 124,
+  "new_finished_matches": 2,
   "added_source_match_ids": [
-    "5881264"
+    "5881267",
+    "5881268"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -22,7 +23,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 124,
+  "mapped_finished": 126,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -31,6 +32,6 @@
   "strict_errors": 0,
   "collection_failures": 0,
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 47,
-  "published_blob_sha": "575ba95fb9475bca8ee2d835bc716a1ac5e82f0f"
+  "avg_team_depth_coverage_pct": 50.5,
+  "published_blob_sha": "c51016a2347b656ac399fc7506d27ebe5d2f4d54"
 }
