@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 45,
-  "collected_matches": 45,
+  "input_matches": 46,
+  "collected_matches": 46,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -16,7 +16,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "中央海岸水手",
-      "matches": 7
+      "matches": 8
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -61,7 +61,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "麦克阿瑟FC",
-      "matches": 7
+      "matches": 8
     },
     {
       "type": "LIMITED_SAMPLE",
