@@ -791,7 +791,7 @@ function jcFootballHitOddsHtml(m,model,score){
   // Parse the entire score, not one character from each side: 10-1 is 11.
   const scoreParts=String(score.ft||'').match(/^(\d{1,2})-(\d{1,2})$/);
   const totalGoals=scoreParts?Number(scoreParts[1])+Number(scoreParts[2]):null;
-  const goalChoices=String(model.goal_range||'').match(/[0-7](?:\+)?球/g)||[];
+  const goalChoices=jcOverviewGoalValues(model.goal_range);
   const goalLabel=totalGoals>=7?'7+球':totalGoals+'球';
   if(totalGoals!=null && goalChoices.some(x=>x.replace('球','')===String(totalGoals) || (x.startsWith('7')&&totalGoals>=7))){
     const odd=jcPoolNumber(pools.ttg,'s'+Math.min(totalGoals,7));
