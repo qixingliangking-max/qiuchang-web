@@ -1,11 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T23:07:05+08:00",
+  "updated_at": "2026-12-25T01:21:42+08:00",
   "dates": {
     "2026-12-26": {
       "file": "data/overview/live/2026-12-26.json",
       "version": "edcbb650385b2ea9",
       "match_count": 17
+    },
+    "2026-12-27": {
+      "file": "data/overview/live/2026-12-27.json",
+      "version": "50cb00ad0620284f",
+      "match_count": 6
     }
   }
 }
