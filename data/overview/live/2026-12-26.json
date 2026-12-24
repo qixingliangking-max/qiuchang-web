@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "business_date": "2026-12-26",
+  "match_count": 17,
+  "rows": [
+    {
+      "id": "faa96d66-0691-4747-b465-56e33e3de3ac",
+      "match_num": "周六001",
+      "business_date": "2026-12-26",
+      "league_name": "澳超",
+      "league_short_name": "澳超",
+      "home_team_name": "西悉尼漫步者",
+      "away_team_name": "纽卡斯尔喷气机",
+      "match_date": "2026-12-26",
+      "match_time": "16:40:00",
+      "kickoff_at": "2026-12-26T08:40:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-13696.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-6454.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+      "match_num": "周六002",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "阿斯顿维拉",
+      "away_team_name": "利兹联",
+      "match_date": "2026-12-26",
+      "match_time": "20:30:00",
+      "kickoff_at": "2026-12-26T12:30:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10252.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8463.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 100,
+            "s-1sd": 350,
+            "s-1sh": 70,
+            "s00s00": 12,
+            "s00s01": 10,
+            "s00s02": 16,
+            "s00s03": 36,
+            "s00s04": 120,
+            "s00s05": 500,
+            "s01s00": 7.5,
+            "s01s01": 5.75,
+            "s01s02": 9,
+            "s01s03": 23,
+            "s01s04": 75,
+            "s01s05": 300,
+            "s02s00": 9.5,
+            "s02s01": 7,
+            "s02s02": 11,
+            "s02s03": 28,
+            "s02s04": 100,
+            "s02s05": 350,
+            "s03s00": 18,
+            "s03s01": 14,
+            "s03s02": 21,
+            "s03s03": 55,
+            "s04s00": 50,
+            "s04s01": 35,
+            "s04s02": 60,
+            "s05s00": 150,
+            "s05s01": 100,
+            "s05s02": 150
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 3.06,
+            "d": 3.2,
+            "h": 2
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:12:43"
+        },
+        {
+          "jc_match_id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 5.25,
+            "ad": 13,
+            "ah": 22,
+            "da": 7,
+            "dd": 5.5,
+            "dh": 5,
+            "ha": 27,
+            "hd": 13,
+            "hh": 3.3
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 1.6,
+            "d": 3.58,
+            "h": 4.25
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:12:48"
+        },
+        {
+          "jc_match_id": "cb0fd2c2-30fe-4c45-b516-2cd5142a1b9d",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 12,
+            "s1": 4.9,
+            "s2": 3.35,
+            "s3": 3.55,
+            "s4": 5.3,
+            "s5": 9.5,
+            "s6": 17,
+            "s7": 29
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b13fda54-e6ba-4dfa-927c-c3e4b6695a3d",
+      "match_num": "周六003",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "谢菲尔德联",
+      "away_team_name": "米德尔斯堡",
+      "match_date": "2026-12-26",
+      "match_time": "20:30:00",
+      "kickoff_at": "2026-12-26T12:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8657.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8549.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b468f783-13ba-40cf-a4ad-1a3791e546e1",
+      "match_num": "周六004",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "博尔顿",
+      "away_team_name": "伯恩利",
+      "match_date": "2026-12-26",
+      "match_time": "20:30:00",
+      "kickoff_at": "2026-12-26T12:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8559.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8191.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+      "match_num": "周六005",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "埃弗顿",
+      "away_team_name": "桑德兰",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8668.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8472.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 300,
+            "s-1sd": 500,
+            "s-1sh": 75,
+            "s00s00": 9.5,
+            "s00s01": 10,
+            "s00s02": 24,
+            "s00s03": 75,
+            "s00s04": 400,
+            "s00s05": 850,
+            "s01s00": 5.5,
+            "s01s01": 5.8,
+            "s01s02": 13,
+            "s01s03": 45,
+            "s01s04": 200,
+            "s01s05": 750,
+            "s02s00": 6.5,
+            "s02s01": 6.5,
+            "s02s02": 15,
+            "s02s03": 50,
+            "s02s04": 200,
+            "s02s05": 750,
+            "s03s00": 12,
+            "s03s01": 13,
+            "s03s02": 28,
+            "s03s03": 80,
+            "s04s00": 30,
+            "s04s01": 33,
+            "s04s02": 70,
+            "s05s00": 90,
+            "s05s01": 90,
+            "s05s02": 150
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 4.65,
+            "d": 3.3,
+            "h": 1.61
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 8.75,
+            "ad": 16,
+            "ah": 22,
+            "da": 10,
+            "dd": 5,
+            "dh": 4,
+            "ha": 37,
+            "hd": 16,
+            "hh": 2.55
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 1.98,
+            "d": 3.2,
+            "h": 3.12
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "9dee4b8a-5cf7-4ddd-ba70-3148d8d34f81",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 9.5,
+            "s1": 4.2,
+            "s2": 3.1,
+            "s3": 3.7,
+            "s4": 6,
+            "s5": 12.5,
+            "s6": 22,
+            "s7": 40
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+      "match_num": "周六006",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "托特纳姆热刺",
+      "away_team_name": "伯恩茅斯",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-367.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8678.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 80,
+            "s-1sd": 300,
+            "s-1sh": 60,
+            "s00s00": 14,
+            "s00s01": 10.5,
+            "s00s02": 16,
+            "s00s03": 35,
+            "s00s04": 120,
+            "s00s05": 400,
+            "s01s00": 8,
+            "s01s01": 6,
+            "s01s02": 8.5,
+            "s01s03": 20,
+            "s01s04": 60,
+            "s01s05": 200,
+            "s02s00": 11,
+            "s02s01": 6.75,
+            "s02s02": 10.5,
+            "s02s03": 25,
+            "s02s04": 80,
+            "s02s05": 300,
+            "s03s00": 20,
+            "s03s01": 14,
+            "s03s02": 21,
+            "s03s03": 40,
+            "s04s00": 50,
+            "s04s01": 35,
+            "s04s02": 50,
+            "s05s00": 150,
+            "s05s01": 100,
+            "s05s02": 150
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 2.92,
+            "d": 3.25,
+            "h": 2.05
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 5.1,
+            "ad": 13,
+            "ah": 21,
+            "da": 7,
+            "dd": 5.5,
+            "dh": 5.1,
+            "ha": 24,
+            "hd": 13,
+            "hh": 3.4
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+          "pool_code": "hhad",
+          "goal_line": "-1",
+          "outcomes": {
+            "a": 1.56,
+            "d": 3.8,
+            "h": 4.25
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "e9e2ea47-f021-4fd6-8edf-cc098f8368f9",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 14,
+            "s1": 5.5,
+            "s2": 3.55,
+            "s3": 3.45,
+            "s4": 5,
+            "s5": 8.5,
+            "s6": 15,
+            "s7": 23
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+      "match_num": "周六007",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "伊普斯维奇",
+      "away_team_name": "布伦特福德",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9902.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9937.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 26,
+            "s-1sd": 200,
+            "s-1sh": 90,
+            "s00s00": 19,
+            "s00s01": 8.75,
+            "s00s02": 8.5,
+            "s00s03": 12,
+            "s00s04": 24,
+            "s00s05": 60,
+            "s01s00": 15,
+            "s01s01": 7,
+            "s01s02": 6.5,
+            "s01s03": 10,
+            "s01s04": 19,
+            "s01s05": 50,
+            "s02s00": 26,
+            "s02s01": 12,
+            "s02s02": 11.5,
+            "s02s03": 17,
+            "s02s04": 35,
+            "s02s05": 80,
+            "s03s00": 70,
+            "s03s01": 35,
+            "s03s02": 30,
+            "s03s03": 40,
+            "s04s00": 200,
+            "s04s01": 100,
+            "s04s02": 100,
+            "s05s00": 650,
+            "s05s01": 500,
+            "s05s02": 350
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 1.52,
+            "d": 3.85,
+            "h": 4.5
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:57:18"
+        },
+        {
+          "jc_match_id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 2.4,
+            "ad": 15,
+            "ah": 32,
+            "da": 4.25,
+            "dd": 6.5,
+            "dh": 10.5,
+            "ha": 18,
+            "hd": 15,
+            "hh": 7.5
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+          "pool_code": "hhad",
+          "goal_line": "+1",
+          "outcomes": {
+            "a": 2.6,
+            "d": 3.45,
+            "h": 2.15
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:57:24"
+        },
+        {
+          "jc_match_id": "ddcf34ce-36d1-4f9c-bec1-f8a3282f6c30",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 19,
+            "s1": 6.5,
+            "s2": 3.9,
+            "s3": 3.45,
+            "s4": 4.6,
+            "s5": 7.25,
+            "s6": 12,
+            "s7": 16
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "cc05ffd7-a0b4-406e-8bda-e1392d402d9e",
+      "match_num": "周六008",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "普雷斯顿",
+      "away_team_name": "德比郡",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8411.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10170.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "7466c5fc-230b-41ef-8e44-8c924a32f11e",
+      "match_num": "周六009",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "斯托克城",
+      "away_team_name": "雷克斯汉姆",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10194.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9841.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b5fdc973-3219-43f3-8a04-14f6f5807701",
+      "match_num": "周六010",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "西汉姆联",
+      "away_team_name": "诺维奇",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8654.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9850.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b3c21847-2a4f-476e-9af3-2379f6e5469c",
+      "match_num": "周六011",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "伍尔弗汉普顿",
+      "away_team_name": "斯旺西",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-380.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10003.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b4af5bb6-08ad-4907-a3a3-18c69fda0b4e",
+      "match_num": "周六012",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "加的夫城",
+      "away_team_name": "米尔沃尔",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-347.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10004.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b2bbb7b8-ab37-406e-8359-2f18b704308c",
+      "match_num": "周六013",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "布莱克本",
+      "away_team_name": "伯明翰",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8655.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8658.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "8866313b-f681-4550-8058-0fc292dfc0c3",
+      "match_num": "周六014",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "林肯城",
+      "away_team_name": "西布罗姆维奇",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8430.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8659.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "33faee7f-e0e0-4b65-acd3-aca279de6e3a",
+      "match_num": "周六015",
+      "business_date": "2026-12-26",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "查尔顿",
+      "away_team_name": "南安普敦",
+      "match_date": "2026-12-26",
+      "match_time": "23:00:00",
+      "kickoff_at": "2026-12-26T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8451.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8466.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+      "match_num": "周六016",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "赫尔城",
+      "away_team_name": "利物浦",
+      "match_date": "2026-12-27",
+      "match_time": "01:30:00",
+      "kickoff_at": "2026-12-26T17:30:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8667.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8650.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 18,
+            "s-1sd": 300,
+            "s-1sh": 150,
+            "s00s00": 20,
+            "s00s01": 8.5,
+            "s00s02": 7,
+            "s00s03": 9,
+            "s00s04": 16,
+            "s00s05": 36,
+            "s01s00": 19,
+            "s01s01": 8.75,
+            "s01s02": 6.5,
+            "s01s03": 9,
+            "s01s04": 16,
+            "s01s05": 35,
+            "s02s00": 36,
+            "s02s01": 16,
+            "s02s02": 14,
+            "s02s03": 17,
+            "s02s04": 30,
+            "s02s05": 70,
+            "s03s00": 120,
+            "s03s01": 45,
+            "s03s02": 45,
+            "s03s03": 50,
+            "s04s00": 500,
+            "s04s01": 200,
+            "s04s02": 150,
+            "s05s00": 850,
+            "s05s01": 650,
+            "s05s02": 650
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 1.34,
+            "d": 4.5,
+            "h": 5.9
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 1.9,
+            "ad": 17,
+            "ah": 45,
+            "da": 4,
+            "dd": 7.5,
+            "dh": 14.5,
+            "ha": 22,
+            "hd": 17,
+            "hh": 11
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+          "pool_code": "hhad",
+          "goal_line": "+1",
+          "outcomes": {
+            "a": 2.06,
+            "d": 3.65,
+            "h": 2.64
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "dda735cc-6ed5-4414-85b9-baeee65b7f1c",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 20,
+            "s1": 6.25,
+            "s2": 3.9,
+            "s3": 3.5,
+            "s4": 4.4,
+            "s5": 7.2,
+            "s6": 13,
+            "s7": 17
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+      "match_num": "周六017",
+      "business_date": "2026-12-26",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "纽卡斯尔联",
+      "away_team_name": "曼彻斯特城",
+      "match_date": "2026-12-27",
+      "match_time": "04:00:00",
+      "kickoff_at": "2026-12-26T20:00:00+00:00",
+      "match_status": "2",
+      "raw": {
+        "matchStatusName": "已开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10261.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8456.png",
+      "jc_market_snapshots": [
+        {
+          "jc_match_id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+          "pool_code": "crs",
+          "goal_line": null,
+          "outcomes": {
+            "s-1sa": 23,
+            "s-1sd": 125,
+            "s-1sh": 60,
+            "s00s00": 22,
+            "s00s01": 10.5,
+            "s00s02": 10,
+            "s00s03": 15.5,
+            "s00s04": 30,
+            "s00s05": 80,
+            "s01s00": 16.5,
+            "s01s01": 7.5,
+            "s01s02": 6.75,
+            "s01s03": 10,
+            "s01s04": 20,
+            "s01s05": 50,
+            "s02s00": 26,
+            "s02s01": 10.5,
+            "s02s02": 10,
+            "s02s03": 15,
+            "s02s04": 28,
+            "s02s05": 70,
+            "s03s00": 55,
+            "s03s01": 27,
+            "s03s02": 24,
+            "s03s03": 30,
+            "s04s00": 150,
+            "s04s01": 75,
+            "s04s02": 70,
+            "s05s00": 550,
+            "s05s01": 200,
+            "s05s02": 200
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+          "pool_code": "had",
+          "goal_line": null,
+          "outcomes": {
+            "a": 1.62,
+            "d": 3.8,
+            "h": 3.86
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:06:42"
+        },
+        {
+          "jc_match_id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+          "pool_code": "hafu",
+          "goal_line": null,
+          "outcomes": {
+            "aa": 2.52,
+            "ad": 14,
+            "ah": 25,
+            "da": 4.7,
+            "dd": 7,
+            "dh": 9.5,
+            "ha": 17,
+            "hd": 14,
+            "hh": 6.5
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        },
+        {
+          "jc_match_id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+          "pool_code": "hhad",
+          "goal_line": "+1",
+          "outcomes": {
+            "a": 2.85,
+            "d": 3.6,
+            "h": 1.96
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 20:06:47"
+        },
+        {
+          "jc_match_id": "c189be69-54b0-4a03-8b72-a1b15a1633a4",
+          "pool_code": "ttg",
+          "goal_line": null,
+          "outcomes": {
+            "s0": 22,
+            "s1": 7.25,
+            "s2": 4.1,
+            "s3": 3.6,
+            "s4": 4.3,
+            "s5": 6.5,
+            "s6": 11,
+            "s7": 14
+          },
+          "captured_at": "2026-12-24T13:38:40.271098+00:00",
+          "official_update_time": "2026-12-24 09:30:09"
+        }
+      ],
+      "_jcMarketsComplete": true,
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
