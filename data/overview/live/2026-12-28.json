@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "business_date": "2026-12-28",
+  "match_count": 4,
+  "rows": [
+    {
+      "id": "d9859892-4d38-47d6-b080-6e0de21d6d92",
+      "match_num": "周一001",
+      "business_date": "2026-12-28",
+      "league_name": "澳超",
+      "league_short_name": "澳超",
+      "home_team_name": "悉尼FC",
+      "away_team_name": "麦克阿瑟FC",
+      "match_date": "2026-12-28",
+      "match_time": "16:00:00",
+      "kickoff_at": "2026-12-28T08:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-5327.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-19340.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "04802b84-46c8-4638-ae59-03c8cde8edd9",
+      "match_num": "周一002",
+      "business_date": "2026-12-28",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "马里迪莫",
+      "away_team_name": "布拉加",
+      "match_date": "2026-12-29",
+      "match_time": "02:00:00",
+      "kickoff_at": "2026-12-28T18:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10212.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10264.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "a04375a7-2b67-4c51-baf6-3a9458534b9f",
+      "match_num": "周一003",
+      "business_date": "2026-12-28",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "吉维森特",
+      "away_team_name": "阿罗卡",
+      "match_date": "2026-12-29",
+      "match_time": "02:45:00",
+      "kickoff_at": "2026-12-28T18:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9764.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-158085.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "bb0b9bef-b745-4be6-a50b-3cf1eccc27dc",
+      "match_num": "周一004",
+      "business_date": "2026-12-28",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "波尔图",
+      "away_team_name": "葡萄牙国民",
+      "match_date": "2026-12-29",
+      "match_time": "04:45:00",
+      "kickoff_at": "2026-12-28T20:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9773.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10214.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
