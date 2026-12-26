@@ -1,24 +1,20 @@
 {
   "league_code": "ENG_PL",
   "season": "2026/27",
-  "run_at": "2026-12-26T17:01:03.186Z",
+  "run_at": "2026-12-26T19:33:00.585Z",
   "discovered_fixtures": 380,
-  "discovered_finished": 165,
-  "verified_past_finished": 165,
+  "discovered_finished": 166,
+  "verified_past_finished": 166,
   "source_invalid_finished_time": [],
   "source_premature_finished": [],
-  "in_scope_finished": 165,
+  "in_scope_finished": 166,
   "excluded_out_of_scope_count": 0,
   "excluded_out_of_scope_source_match_ids": [],
   "excluded_confirmed_abandoned_source_match_ids": [],
-  "baseline_finished_matches": 160,
-  "new_finished_matches": 5,
+  "baseline_finished_matches": 165,
+  "new_finished_matches": 1,
   "added_source_match_ids": [
-    "5795575",
-    "5795578",
-    "5795579",
-    "5795581",
-    "5795584"
+    "5795580"
   ],
   "removed_source_match_ids": [],
   "retained_verified_finished_source_match_ids": [],
@@ -26,7 +22,7 @@
   "discarded_previous_future_ids": [],
   "discarded_previous_abandoned_ids": [],
   "unverified_removed_source_match_ids": [],
-  "mapped_finished": 165,
+  "mapped_finished": 166,
   "unmapped_count": 0,
   "unmapped": [],
   "status": "PROMOTED",
@@ -36,5 +32,5 @@
   "collection_failures": 0,
   "quality_tier": "LIMITED",
   "avg_team_depth_coverage_pct": 57.3,
-  "published_blob_sha": "95ff1eca4442d766d02ad8e322cb136dc8098337"
+  "published_blob_sha": "b95493474b3ba13088a4248cda0c0e35a3f3c57d"
 }
