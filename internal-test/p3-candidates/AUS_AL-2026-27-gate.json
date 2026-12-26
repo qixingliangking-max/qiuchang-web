@@ -3,12 +3,12 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 46,
-  "collected_matches": 46,
+  "input_matches": 47,
+  "collected_matches": 47,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
-  "aggregate_players": 280,
+  "aggregate_players": 282,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
@@ -46,12 +46,12 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "纽卡斯尔喷气机",
-      "matches": 6
+      "matches": 7
     },
     {
       "type": "LIMITED_SAMPLE",
       "team": "西悉尼流浪者",
-      "matches": 8
+      "matches": 9
     },
     {
       "type": "LIMITED_SAMPLE",
