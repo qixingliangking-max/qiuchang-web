@@ -1,7 +1,7 @@
 {
   "league_code": "ENG_CH",
   "season": "2026/27",
-  "run_at": "2026-12-26T19:32:13.945Z",
+  "run_at": "2026-12-27T05:31:30.448Z",
   "discovered_fixtures": 552,
   "discovered_finished": 276,
   "verified_past_finished": 276,
@@ -23,12 +23,5 @@
   "mapped_finished": 276,
   "unmapped_count": 0,
   "unmapped": [],
-  "status": "PROMOTED",
-  "gate_status": "PASS",
-  "collection_coverage_pct": 100,
-  "strict_errors": 0,
-  "collection_failures": 0,
-  "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 83.3,
-  "published_blob_sha": "1d48e4159a51ae9a7c442d935e40007bd4df25ac"
+  "status": "NO_NEW_FINISHED"
 }
