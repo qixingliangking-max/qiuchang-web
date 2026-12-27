@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T05:32:45.978Z",
+  "run_at": "2026-12-27T17:59:07.658Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 22,
   "paused_leagues": [
@@ -9,8 +9,8 @@
     "BRA_SA",
     "NOR_ES"
   ],
-  "promoted_leagues": 1,
-  "noop_leagues": 21,
+  "promoted_leagues": 4,
+  "noop_leagues": 18,
   "blocked_leagues": 0,
   "results": [
     {
@@ -31,16 +31,16 @@
     {
       "league_code": "AUS_AL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 47,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 49,
       "baseline_finished_matches": 47,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 2,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
@@ -63,8 +63,8 @@
       "season": "2026/27",
       "status": "PROMOTED",
       "last_report_status": "PROMOTED",
-      "discovered_finished": 167,
-      "baseline_finished_matches": 166,
+      "discovered_finished": 168,
+      "baseline_finished_matches": 167,
       "new_finished_matches": 1,
       "gate_status": "PASS",
       "collection_coverage_pct": 100,
@@ -181,16 +181,16 @@
     {
       "league_code": "ITA_SB",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 181,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 188,
       "baseline_finished_matches": 181,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 7,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
@@ -256,16 +256,16 @@
     {
       "league_code": "POR_PL",
       "season": "2026/27",
-      "status": "NO_NEW_FINISHED",
-      "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 134,
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 135,
       "baseline_finished_matches": 134,
-      "new_finished_matches": 0,
-      "gate_status": null,
-      "collection_coverage_pct": null,
+      "new_finished_matches": 1,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
       "unmapped_count": 0,
-      "strict_errors": null,
-      "collection_failures": null,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
