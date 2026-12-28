@@ -3,12 +3,12 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 95,
-  "collected_matches": 95,
+  "input_matches": 96,
+  "collected_matches": 96,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 32,
-  "aggregate_players": 896,
+  "aggregate_players": 902,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
@@ -36,7 +36,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "利雅得胜利",
-      "matches": 5
+      "matches": 6
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -161,7 +161,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "迪拜祈祷",
-      "matches": 5
+      "matches": 6
     },
     {
       "type": "LIMITED_SAMPLE",
