@@ -1216,7 +1216,16 @@
       "home_team": "圣克拉拉",
       "away_team": "阿马多拉之星",
       "match_date": "2026-12-27",
-      "kickoff_at": "2026-12-27T15:30:00.000Z"
+      "kickoff_at": "2026-12-27T15:30:00Z"
+    },
+    {
+      "source_match_id": "5887720",
+      "page_url": "/match/5887720",
+      "match_id": "fotmob:5887720",
+      "home_team": "马里迪莫",
+      "away_team": "布拉加",
+      "match_date": "2026-12-28",
+      "kickoff_at": "2026-12-28T18:00:00.000Z"
     }
   ]
 }
