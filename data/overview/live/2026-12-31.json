@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "business_date": "2026-12-31",
+  "match_count": 1,
+  "rows": [
+    {
+      "id": "45177655-81c6-4eed-a526-ea5a7039c1eb",
+      "match_num": "周四001",
+      "business_date": "2026-12-31",
+      "league_name": "澳超",
+      "league_short_name": "澳超",
+      "home_team_name": "中央海岸水手",
+      "away_team_name": "墨尔本城",
+      "match_date": "2026-12-31",
+      "match_time": "16:00:00",
+      "kickoff_at": "2026-12-31T08:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-5325.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-11143.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
