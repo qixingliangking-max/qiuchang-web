@@ -451,7 +451,16 @@
       "home_team": "悉尼FC",
       "away_team": "麦克阿瑟FC",
       "match_date": "2026-12-28",
-      "kickoff_at": "2026-12-28T08:00:00.000Z"
+      "kickoff_at": "2026-12-28T08:00:00Z"
+    },
+    {
+      "source_match_id": "1000017607",
+      "page_url": "/match/1000017607",
+      "match_id": "fotmob:1000017607",
+      "home_team": "墨尔本胜利",
+      "away_team": "惠灵顿凤凰",
+      "match_date": "2026-12-29",
+      "kickoff_at": "2026-12-29T08:45:00.000Z"
     }
   ]
 }

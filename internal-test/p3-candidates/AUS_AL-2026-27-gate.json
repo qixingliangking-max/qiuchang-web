@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 50,
-  "collected_matches": 50,
+  "input_matches": 51,
+  "collected_matches": 51,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -36,7 +36,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "惠灵顿凤凰",
-      "matches": 8
+      "matches": 9
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -71,10 +71,10 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "墨尔本胜利",
-      "matches": 8
+      "matches": 9
     }
   ],
   "gate_status": "PASS",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 9.9
+  "avg_team_depth_coverage_pct": 11.4
 }
