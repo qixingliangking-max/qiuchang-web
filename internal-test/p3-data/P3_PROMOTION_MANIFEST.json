@@ -219,14 +219,14 @@
       "quality_tier": "LIMITED",
       "teams": 18,
       "published_path": "internal-test/p3-data/POR_PL-2026-27.json",
-      "blob_sha": "abe64db3ded0b3560380fa377a070352e5ab05af",
+      "blob_sha": "7cca126dccea1e78ee00ef81c1e7a6c57f27c99b",
       "gate_status": "PASS",
       "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS_INCREMENTAL",
-      "avg_team_depth_coverage_pct": 50.5,
+      "avg_team_depth_coverage_pct": 51,
       "gate_report": "internal-test/p3-candidates/POR_PL-2026-27-gate.json",
       "model_read_rule": "P3_VALID + LOW_SAMPLE/LIMITED; structural P3 reading is allowed, but player/depth factors must remain limited-weight until FULL sample quality is reached.",
-      "last_incremental_refresh_at": "2026-12-28T20:20:23.322Z",
-      "finished_matches": 136
+      "last_incremental_refresh_at": "2026-12-29T00:33:55.446Z",
+      "finished_matches": 138
     },
     {
       "league_code": "ESP_LL",

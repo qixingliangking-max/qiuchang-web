@@ -1225,7 +1225,25 @@
       "home_team": "马里迪莫",
       "away_team": "布拉加",
       "match_date": "2026-12-28",
-      "kickoff_at": "2026-12-28T18:00:00.000Z"
+      "kickoff_at": "2026-12-28T18:00:00Z"
+    },
+    {
+      "source_match_id": "5887719",
+      "page_url": "/match/5887719",
+      "match_id": "fotmob:5887719",
+      "home_team": "吉维森特",
+      "away_team": "阿罗卡",
+      "match_date": "2026-12-28",
+      "kickoff_at": "2026-12-28T18:45:00Z"
+    },
+    {
+      "source_match_id": "5887722",
+      "page_url": "/match/5887722",
+      "match_id": "fotmob:5887722",
+      "home_team": "波尔图",
+      "away_team": "葡萄牙国民",
+      "match_date": "2026-12-28",
+      "kickoff_at": "2026-12-28T20:45:00Z"
     }
   ]
 }
