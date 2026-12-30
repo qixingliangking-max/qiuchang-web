@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "business_date": "2027-01-01",
+  "match_count": 9,
+  "rows": [
+    {
+      "id": "ccbc6bf3-8e32-4d7c-b28b-4a4fd4e2ab16",
+      "match_num": "周五001",
+      "business_date": "2027-01-01",
+      "league_name": "澳超",
+      "league_short_name": "澳超",
+      "home_team_name": "西悉尼漫步者",
+      "away_team_name": "麦克阿瑟FC",
+      "match_date": "2027-01-01",
+      "match_time": "16:00:00",
+      "kickoff_at": "2027-01-01T08:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-13696.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-19340.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "e3b2d1f0-76d9-4ab8-9b1a-797c5c83b121",
+      "match_num": "周五002",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "米尔沃尔",
+      "away_team_name": "伍尔弗汉普顿",
+      "match_date": "2027-01-01",
+      "match_time": "20:30:00",
+      "kickoff_at": "2027-01-01T12:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10004.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-380.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "88e1d9a5-c880-4502-bd86-9a23844cc1d0",
+      "match_num": "周五003",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "伯明翰",
+      "away_team_name": "朴次茅斯",
+      "match_date": "2027-01-01",
+      "match_time": "23:00:00",
+      "kickoff_at": "2027-01-01T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8658.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8462.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "195c5d0f-d493-4610-9c10-7992e4c1489a",
+      "match_num": "周五004",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "沃特福德",
+      "away_team_name": "女王公园巡游者",
+      "match_date": "2027-01-01",
+      "match_time": "23:00:00",
+      "kickoff_at": "2027-01-01T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9817.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10172.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "39012111-822d-454b-866f-ec13f7835aa8",
+      "match_num": "周五005",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "西布罗姆维奇",
+      "away_team_name": "斯托克城",
+      "match_date": "2027-01-01",
+      "match_time": "23:00:00",
+      "kickoff_at": "2027-01-01T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8659.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10194.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "b42a9ef9-f7de-4acc-b3c4-a59b078eae97",
+      "match_num": "周五006",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "雷克斯汉姆",
+      "away_team_name": "博尔顿",
+      "match_date": "2027-01-01",
+      "match_time": "23:00:00",
+      "kickoff_at": "2027-01-01T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9841.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8559.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "3f43a689-c037-4384-8759-b8ac452b5100",
+      "match_num": "周五007",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "德比郡",
+      "away_team_name": "布莱克本",
+      "match_date": "2027-01-01",
+      "match_time": "23:00:00",
+      "kickoff_at": "2027-01-01T15:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10170.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8655.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "cfa71a9d-4302-454b-b730-24c3a5d12209",
+      "match_num": "周五008",
+      "business_date": "2027-01-01",
+      "league_name": "英冠",
+      "league_short_name": "英冠",
+      "home_team_name": "伯恩利",
+      "away_team_name": "谢菲尔德联",
+      "match_date": "2027-01-02",
+      "match_time": "01:30:00",
+      "kickoff_at": "2027-01-01T17:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8191.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8657.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "8b36d89a-3666-4aec-b1ae-fd4be29c671f",
+      "match_num": "周五009",
+      "business_date": "2027-01-01",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "利兹联",
+      "away_team_name": "埃弗顿",
+      "match_date": "2027-01-02",
+      "match_time": "04:00:00",
+      "kickoff_at": "2027-01-01T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8463.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8668.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
