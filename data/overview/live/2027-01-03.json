@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "business_date": "2027-01-03",
+  "match_count": 18,
+  "rows": [
+    {
+      "id": "5f39383c-2505-44dc-a0f1-58e6cebb3c94",
+      "match_num": "周日001",
+      "business_date": "2027-01-03",
+      "league_name": "澳超",
+      "league_short_name": "澳超",
+      "home_team_name": "墨尔本胜利",
+      "away_team_name": "珀斯光荣",
+      "match_date": "2027-01-03",
+      "match_time": "14:00:00",
+      "kickoff_at": "2027-01-03T06:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-6230.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-5322.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "7ad5d36d-e4ad-44f8-8aea-407f5d672074",
+      "match_num": "周日002",
+      "business_date": "2027-01-03",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "国际米兰",
+      "away_team_name": "萨索洛",
+      "match_date": "2027-01-03",
+      "match_time": "19:30:00",
+      "kickoff_at": "2027-01-03T11:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8636.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-7943.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "148ecffa-661a-4c73-bff8-3126b1c372a6",
+      "match_num": "周日003",
+      "business_date": "2027-01-03",
+      "league_name": "西甲",
+      "league_short_name": "西甲",
+      "home_team_name": "比利亚雷亚尔",
+      "away_team_name": "塞维利亚",
+      "match_date": "2027-01-03",
+      "match_time": "21:00:00",
+      "kickoff_at": "2027-01-03T13:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10205.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8302.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "56597c10-3fa3-499b-90a6-7fa6f573b40b",
+      "match_num": "周日004",
+      "business_date": "2027-01-03",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "切尔西",
+      "away_team_name": "纽卡斯尔联",
+      "match_date": "2027-01-03",
+      "match_time": "22:00:00",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8455.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10261.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "56a5a271-b640-4e17-864a-de53053246af",
+      "match_num": "周日005",
+      "business_date": "2027-01-03",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "乌迪内斯",
+      "away_team_name": "亚特兰大",
+      "match_date": "2027-01-03",
+      "match_time": "22:00:00",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8600.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8524.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "7db0c418-c09a-49e4-a133-ff6929a349d2",
+      "match_num": "周日006",
+      "business_date": "2027-01-03",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "科莫",
+      "away_team_name": "莱切",
+      "match_date": "2027-01-03",
+      "match_time": "22:00:00",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10171.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9888.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "c4aed6fc-24cf-4470-b0bb-fc8cdb3158a8",
+      "match_num": "周日007",
+      "business_date": "2027-01-03",
+      "league_name": "法甲",
+      "league_short_name": "法甲",
+      "home_team_name": "勒芒",
+      "away_team_name": "里昂",
+      "match_date": "2027-01-03",
+      "match_time": "22:00:00",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8682.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9748.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f793c4bd-07de-42f6-9460-4f85530684eb",
+      "match_num": "周日008",
+      "business_date": "2027-01-03",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "摩雷伦斯",
+      "away_team_name": "维塞乌",
+      "match_date": "2027-01-03",
+      "match_time": "23:30:00",
+      "kickoff_at": "2027-01-03T15:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/espn-soccer-3696.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-1786.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "f53fcfc0-d173-4db7-b6e0-0fef0072900b",
+      "match_num": "周日009",
+      "business_date": "2027-01-03",
+      "league_name": "法甲",
+      "league_short_name": "法甲",
+      "home_team_name": "巴黎FC",
+      "away_team_name": "勒阿弗尔",
+      "match_date": "2027-01-04",
+      "match_time": "00:15:00",
+      "kickoff_at": "2027-01-03T16:15:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-6379.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9746.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "cd33aff8-dd21-4ff6-b629-23e9aae8e788",
+      "match_num": "周日010",
+      "business_date": "2027-01-03",
+      "league_name": "法甲",
+      "league_short_name": "法甲",
+      "home_team_name": "里尔",
+      "away_team_name": "斯特拉斯堡",
+      "match_date": "2027-01-04",
+      "match_time": "00:15:00",
+      "kickoff_at": "2027-01-03T16:15:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8639.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9848.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "3d216e5e-de65-43b6-93bc-b61dbc319309",
+      "match_num": "周日011",
+      "business_date": "2027-01-03",
+      "league_name": "英超",
+      "league_short_name": "英超",
+      "home_team_name": "曼彻斯特城",
+      "away_team_name": "托特纳姆热刺",
+      "match_date": "2027-01-04",
+      "match_time": "00:30:00",
+      "kickoff_at": "2027-01-03T16:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8456.png",
+      "_awayLogoUrl": "assets/team-logos/espn-soccer-367.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "58cee187-b20a-4e2f-8223-2a7ef4c43d8b",
+      "match_num": "周日012",
+      "business_date": "2027-01-03",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "帕尔马",
+      "away_team_name": "那不勒斯",
+      "match_date": "2027-01-04",
+      "match_time": "01:00:00",
+      "kickoff_at": "2027-01-03T17:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-10167.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9875.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "e3143662-b9ac-4161-9d2a-9805ffb27499",
+      "match_num": "周日013",
+      "business_date": "2027-01-03",
+      "league_name": "西甲",
+      "league_short_name": "西甲",
+      "home_team_name": "桑坦德竞技",
+      "away_team_name": "毕尔巴鄂竞技",
+      "match_date": "2027-01-04",
+      "match_time": "01:30:00",
+      "kickoff_at": "2027-01-03T17:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8696.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-8315.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "bae1f43a-6d9e-4acb-a76d-ccdff8b6d1b3",
+      "match_num": "周日014",
+      "business_date": "2027-01-03",
+      "league_name": "西甲",
+      "league_short_name": "西甲",
+      "home_team_name": "马拉加",
+      "away_team_name": "埃尔切",
+      "match_date": "2027-01-04",
+      "match_time": "01:30:00",
+      "kickoff_at": "2027-01-03T17:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9864.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-10268.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "10541e03-56f7-4c73-b0e5-d12c22cfef8e",
+      "match_num": "周日015",
+      "business_date": "2027-01-03",
+      "league_name": "意甲",
+      "league_short_name": "意甲",
+      "home_team_name": "博洛尼亚",
+      "away_team_name": "尤文图斯",
+      "match_date": "2027-01-04",
+      "match_time": "03:45:00",
+      "kickoff_at": "2027-01-03T19:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9857.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9885.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "127f7db4-572f-40d0-a366-54a4a8edc788",
+      "match_num": "周日016",
+      "business_date": "2027-01-03",
+      "league_name": "法甲",
+      "league_short_name": "法甲",
+      "home_team_name": "朗斯",
+      "away_team_name": "巴黎圣日尔曼",
+      "match_date": "2027-01-04",
+      "match_time": "03:45:00",
+      "kickoff_at": "2027-01-03T19:45:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-8588.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9847.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "6a76688b-142c-4c0d-9040-6f1eb727c2de",
+      "match_num": "周日017",
+      "business_date": "2027-01-03",
+      "league_name": "西甲",
+      "league_short_name": "西甲",
+      "home_team_name": "维戈塞尔塔",
+      "away_team_name": "拉科鲁尼亚",
+      "match_date": "2027-01-04",
+      "match_time": "04:00:00",
+      "kickoff_at": "2027-01-03T20:00:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-9910.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-9783.png",
+      "_jcScheduleSnapshot": true
+    },
+    {
+      "id": "743d15b9-a3a6-41c5-afa7-b8dddc53324e",
+      "match_num": "周日018",
+      "business_date": "2027-01-03",
+      "league_name": "葡超",
+      "league_short_name": "葡超",
+      "home_team_name": "吉马良斯",
+      "away_team_name": "里奥阿维",
+      "match_date": "2027-01-04",
+      "match_time": "04:30:00",
+      "kickoff_at": "2027-01-03T20:30:00+00:00",
+      "match_status": "1",
+      "raw": {
+        "matchStatusName": "待开售",
+        "sectionsNo999": "",
+        "sectionsNo1": ""
+      },
+      "_homeLogoUrl": "assets/team-logos/fotmob-7844.png",
+      "_awayLogoUrl": "assets/team-logos/fotmob-7841.png",
+      "_jcScheduleSnapshot": true
+    }
+  ]
+}
