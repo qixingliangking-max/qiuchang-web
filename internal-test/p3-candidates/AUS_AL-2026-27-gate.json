@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 52,
-  "collected_matches": 52,
+  "input_matches": 53,
+  "collected_matches": 53,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -13,11 +13,6 @@
   "strict_gate_ok": true,
   "strict_errors": [],
   "strict_warnings": [
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "中央海岸水手",
-      "matches": 9
-    },
     {
       "type": "LIMITED_SAMPLE",
       "team": "奥克兰FC",
@@ -66,7 +61,7 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "墨尔本城",
-      "matches": 8
+      "matches": 9
     },
     {
       "type": "LIMITED_SAMPLE",
