@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T00:58:31+08:00",
+  "updated_at": "2027-01-02T00:58:57+08:00",
   "dates": {
-    "2026-12-31": {
-      "file": "data/overview/live/2026-12-31.json",
-      "version": "56e211e8318087b3",
-      "match_count": 1
-    },
     "2027-01-01": {
       "file": "data/overview/live/2027-01-01.json",
       "version": "b2a4782b1add90cf",
@@ -21,6 +16,11 @@
       "file": "data/overview/live/2027-01-03.json",
       "version": "72f408a40afddab8",
       "match_count": 18
+    },
+    "2027-01-04": {
+      "file": "data/overview/live/2027-01-04.json",
+      "version": "724c80843c1ed9d2",
+      "match_count": 5
     }
   }
 }
