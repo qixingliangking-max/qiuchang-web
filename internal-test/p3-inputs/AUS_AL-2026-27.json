@@ -488,6 +488,15 @@
       "away_team": "阿德莱德联",
       "match_date": "2027-01-01",
       "kickoff_at": "2027-01-01T04:00:00.000Z"
+    },
+    {
+      "source_match_id": "1000017611",
+      "page_url": "/match/1000017611",
+      "match_id": "fotmob:1000017611",
+      "home_team": "西悉尼流浪者",
+      "away_team": "麦克阿瑟FC",
+      "match_date": "2027-01-01",
+      "kickoff_at": "2027-01-01T08:00:00.000Z"
     }
   ]
 }

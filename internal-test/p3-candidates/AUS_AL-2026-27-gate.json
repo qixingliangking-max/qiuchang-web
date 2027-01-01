@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 54,
-  "collected_matches": 54,
+  "input_matches": 55,
+  "collected_matches": 55,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -40,16 +40,6 @@
     },
     {
       "type": "LIMITED_SAMPLE",
-      "team": "西悉尼流浪者",
-      "matches": 9
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "麦克阿瑟FC",
-      "matches": 9
-    },
-    {
-      "type": "LIMITED_SAMPLE",
       "team": "墨尔本城",
       "matches": 9
     },
@@ -61,5 +51,5 @@
   ],
   "gate_status": "PASS",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 12.9
+  "avg_team_depth_coverage_pct": 13.6
 }

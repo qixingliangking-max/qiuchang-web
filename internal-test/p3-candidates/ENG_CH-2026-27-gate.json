@@ -3,17 +3,53 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 288,
-  "collected_matches": 288,
-  "collection_coverage_pct": 100,
-  "collection_failures": [],
+  "input_matches": 296,
+  "collected_matches": 289,
+  "collection_coverage_pct": 97.6,
+  "collection_failures": [
+    {
+      "status": "not_finished",
+      "source_match_id": "5837043",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837046",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837048",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837049",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837050",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837051",
+      "error": null
+    },
+    {
+      "status": "not_finished",
+      "source_match_id": "5837052",
+      "error": null
+    }
+  ],
   "teams": 24,
   "aggregate_players": 752,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
   "strict_warnings": [],
-  "gate_status": "PASS",
+  "gate_status": "FAIL",
   "quality_tier": "PILOT_FULL",
-  "avg_team_depth_coverage_pct": 83.7
+  "avg_team_depth_coverage_pct": 83.3
 }
