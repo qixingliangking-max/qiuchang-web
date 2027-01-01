@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 53,
-  "collected_matches": 53,
+  "input_matches": 54,
+  "collected_matches": 54,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -13,11 +13,6 @@
   "strict_gate_ok": true,
   "strict_errors": [],
   "strict_warnings": [
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "奥克兰FC",
-      "matches": 9
-    },
     {
       "type": "LIMITED_SAMPLE",
       "team": "布里斯班狮吼",
@@ -46,11 +41,6 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "西悉尼流浪者",
-      "matches": 9
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "阿德莱德联",
       "matches": 9
     },
     {
