@@ -487,7 +487,7 @@
       "home_team": "奥克兰FC",
       "away_team": "阿德莱德联",
       "match_date": "2027-01-01",
-      "kickoff_at": "2027-01-01T04:00:00.000Z"
+      "kickoff_at": "2027-01-01T04:00:00Z"
     },
     {
       "source_match_id": "1000017611",
@@ -496,7 +496,16 @@
       "home_team": "西悉尼流浪者",
       "away_team": "麦克阿瑟FC",
       "match_date": "2027-01-01",
-      "kickoff_at": "2027-01-01T08:00:00.000Z"
+      "kickoff_at": "2027-01-01T08:00:00Z"
+    },
+    {
+      "source_match_id": "1000017612",
+      "page_url": "/match/1000017612",
+      "match_id": "fotmob:1000017612",
+      "home_team": "惠灵顿凤凰",
+      "away_team": "纽卡斯尔喷气机",
+      "match_date": "2027-01-02",
+      "kickoff_at": "2027-01-02T04:00:00.000Z"
     }
   ]
 }

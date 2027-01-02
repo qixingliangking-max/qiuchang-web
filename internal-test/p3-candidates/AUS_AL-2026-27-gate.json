@@ -3,12 +3,12 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 55,
-  "collected_matches": 55,
+  "input_matches": 56,
+  "collected_matches": 56,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
-  "aggregate_players": 288,
+  "aggregate_players": 289,
   "schema_contract": "P3_V5_KOR_STABLE_SCHEMA_CONTRACT_R2_1",
   "strict_gate_ok": true,
   "strict_errors": [],
@@ -25,18 +25,13 @@
     },
     {
       "type": "LIMITED_SAMPLE",
-      "team": "惠灵顿凤凰",
-      "matches": 9
-    },
-    {
-      "type": "LIMITED_SAMPLE",
       "team": "珀斯光荣",
       "matches": 9
     },
     {
       "type": "LIMITED_SAMPLE",
       "team": "纽卡斯尔喷气机",
-      "matches": 7
+      "matches": 8
     },
     {
       "type": "LIMITED_SAMPLE",
@@ -51,5 +46,5 @@
   ],
   "gate_status": "PASS",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 13.6
+  "avg_team_depth_coverage_pct": 15.2
 }
