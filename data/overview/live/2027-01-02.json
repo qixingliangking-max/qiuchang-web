@@ -14,11 +14,11 @@
       "match_date": "2027-01-02",
       "match_time": "16:40:00",
       "kickoff_at": "2027-01-02T08:40:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:1",
+        "sectionsNo1": "0:1"
       },
       "_homeLogoUrl": "assets/team-logos/espn-soccer-5327.png",
       "_awayLogoUrl": "assets/team-logos/espn-soccer-5326.png",
@@ -137,11 +137,11 @@
       "match_date": "2027-01-02",
       "match_time": "19:30:00",
       "kickoff_at": "2027-01-02T11:30:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "2:1",
+        "sectionsNo1": "1:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8529.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-10233.png",
@@ -260,11 +260,11 @@
       "match_date": "2027-01-02",
       "match_time": "21:00:00",
       "kickoff_at": "2027-01-02T13:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "1:2",
+        "sectionsNo1": "1:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8370.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-9906.png",
@@ -383,11 +383,11 @@
       "match_date": "2027-01-02",
       "match_time": "22:00:00",
       "kickoff_at": "2027-01-02T14:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "5:2",
+        "sectionsNo1": "2:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-8535.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-8543.png",
@@ -506,11 +506,11 @@
       "match_date": "2027-01-02",
       "match_time": "22:00:00",
       "kickoff_at": "2027-01-02T14:00:00+00:00",
-      "match_status": "1",
+      "match_status": "已结束",
       "raw": {
-        "matchStatusName": "待开售",
-        "sectionsNo999": "",
-        "sectionsNo1": ""
+        "matchStatusName": "已结束",
+        "sectionsNo999": "2:1",
+        "sectionsNo1": "1:1"
       },
       "_homeLogoUrl": "assets/team-logos/fotmob-9804.png",
       "_awayLogoUrl": "assets/team-logos/fotmob-7881.png",
