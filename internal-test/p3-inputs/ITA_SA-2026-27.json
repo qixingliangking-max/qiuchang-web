@@ -1442,6 +1442,33 @@
       "away_team": "那不勒斯",
       "match_date": "2026-12-20",
       "kickoff_at": "2026-12-20T19:45:00Z"
+    },
+    {
+      "source_match_id": "5749802",
+      "page_url": "/match/5749802",
+      "match_id": "fotmob:5749802",
+      "home_team": "卡利亚里",
+      "away_team": "热那亚",
+      "match_date": "2027-01-02",
+      "kickoff_at": "2027-01-02T11:30:00.000Z"
+    },
+    {
+      "source_match_id": "5749804",
+      "page_url": "/match/5749804",
+      "match_id": "fotmob:5749804",
+      "home_team": "佛罗伦萨",
+      "away_team": "拉齐奥",
+      "match_date": "2027-01-02",
+      "kickoff_at": "2027-01-02T14:00:00.000Z"
+    },
+    {
+      "source_match_id": "5749808",
+      "page_url": "/match/5749808",
+      "match_id": "fotmob:5749808",
+      "home_team": "都灵",
+      "away_team": "威尼斯",
+      "match_date": "2027-01-02",
+      "kickoff_at": "2027-01-02T14:00:00.000Z"
     }
   ]
 }

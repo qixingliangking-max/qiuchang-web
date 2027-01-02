@@ -3,8 +3,8 @@
   "season": "2026/27",
   "build_mode": "P3_SAFE_BUILD_R2_GITHUB_ACTIONS",
   "source": "FotMob public match page",
-  "input_matches": 56,
-  "collected_matches": 56,
+  "input_matches": 57,
+  "collected_matches": 57,
   "collection_coverage_pct": 100,
   "collection_failures": [],
   "teams": 12,
@@ -16,11 +16,6 @@
     {
       "type": "LIMITED_SAMPLE",
       "team": "布里斯班狮吼",
-      "matches": 8
-    },
-    {
-      "type": "LIMITED_SAMPLE",
-      "team": "悉尼FC",
       "matches": 9
     },
     {
@@ -46,5 +41,5 @@
   ],
   "gate_status": "PASS",
   "quality_tier": "LIMITED",
-  "avg_team_depth_coverage_pct": 15.2
+  "avg_team_depth_coverage_pct": 15.9
 }
