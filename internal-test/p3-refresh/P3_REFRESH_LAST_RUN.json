@@ -1,5 +1,5 @@
 {
-  "run_at": "2027-01-01T21:48:43.835Z",
+  "run_at": "2027-01-02T02:57:03.901Z",
   "schedule_policy": "08:30 + 23:30 Asia/Shanghai",
   "total_leagues": 22,
   "paused_leagues": [
@@ -9,8 +9,8 @@
     "BRA_SA",
     "NOR_ES"
   ],
-  "promoted_leagues": 2,
-  "noop_leagues": 20,
+  "promoted_leagues": 1,
+  "noop_leagues": 21,
   "blocked_leagues": 0,
   "results": [
     {
@@ -46,31 +46,31 @@
     {
       "league_code": "ENG_CH",
       "season": "2026/27",
-      "status": "PROMOTED",
-      "last_report_status": "PROMOTED",
-      "discovered_finished": 300,
-      "baseline_finished_matches": 296,
-      "new_finished_matches": 4,
-      "gate_status": "PASS",
-      "collection_coverage_pct": 100,
-      "unmapped_count": 0,
-      "strict_errors": 0,
-      "collection_failures": 0,
-      "exit_code": 0
-    },
-    {
-      "league_code": "ENG_PL",
-      "season": "2026/27",
       "status": "NO_NEW_FINISHED",
       "last_report_status": "NO_NEW_FINISHED",
-      "discovered_finished": 180,
-      "baseline_finished_matches": 180,
+      "discovered_finished": 300,
+      "baseline_finished_matches": 300,
       "new_finished_matches": 0,
       "gate_status": null,
       "collection_coverage_pct": null,
       "unmapped_count": 0,
       "strict_errors": null,
       "collection_failures": null,
+      "exit_code": 0
+    },
+    {
+      "league_code": "ENG_PL",
+      "season": "2026/27",
+      "status": "PROMOTED",
+      "last_report_status": "PROMOTED",
+      "discovered_finished": 181,
+      "baseline_finished_matches": 180,
+      "new_finished_matches": 1,
+      "gate_status": "PASS",
+      "collection_coverage_pct": 100,
+      "unmapped_count": 0,
+      "strict_errors": 0,
+      "collection_failures": 0,
       "exit_code": 0
     },
     {
@@ -271,16 +271,16 @@
     {
       "league_code": "SAU_PL",
       "season": "2026/27",
-      "status": "PROMOTED",
-      "last_report_status": "PROMOTED",
+      "status": "NO_NEW_FINISHED",
+      "last_report_status": "NO_NEW_FINISHED",
       "discovered_finished": 150,
-      "baseline_finished_matches": 149,
-      "new_finished_matches": 1,
-      "gate_status": "PASS",
-      "collection_coverage_pct": 100,
+      "baseline_finished_matches": 150,
+      "new_finished_matches": 0,
+      "gate_status": null,
+      "collection_coverage_pct": null,
       "unmapped_count": 0,
-      "strict_errors": 0,
-      "collection_failures": 0,
+      "strict_errors": null,
+      "collection_failures": null,
       "exit_code": 0
     },
     {
